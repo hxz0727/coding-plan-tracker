@@ -1,7 +1,7 @@
 {
  "meta": {
   "title": "AI Coding Plan & Token Plan Tracker",
-  "updated": "2026-11-26",
+  "updated": "2026-11-30",
   "cadence": "Daily 09:05",
   "currency": "USD unless noted",
   "sources": [
@@ -488,6 +488,23 @@
      "WeChat daily deal roundup 2026-11-21: Zhipu ZCode switches to a WEEKEND BUILD card from 11/20 19:00 (500M tokens, active 23:00, cleared Monday 09:00); OpenCode free pool down to 12 models with a 11/23 closing date; GLM campaign USD 10 for USD 200 of GLM-5.3 usage expiring 11/22 on third-party readings.",
      "Aliyun Bailian Token Plan page checked 11/21: four tiers at CNY 39 / 79 / 139 / 312 for 20,000 / 45,000 / 80,000 / 200,000 credits, new-customer prices CNY 19.5 / 39.5 valid to 2026-11-30 23:59, usage packs CNY 100 per 20,000 credits (max five, non-refundable, no carry-over).",
      "GitHub Docs and changelog, GPT-6.2 Astra and Sol GA 2026-11-17: available to Copilot Pro+, Max, Business and Enterprise (Pro explicitly excluded), cache write listed separately at USD 10 and 2.50 per million, 1M context option limited to VS Code and CLI, long-context rates above 272K input."
+    ]
+   },
+   {
+    "date": "2026-11-30",
+    "items": [
+     "Tencent Cloud model pricing doc (updated 2026-11-27) re-read 11/30 plus limitdigest Hunyuan pricing guide: TokenHub metered Hy4 stays at 50% of list until 23:59:59 2026-12-31 Beijing time while Hy4 flash metered 50% ended 12:00 2026-11-30; the Token Plan credit 2.5x (30/90/1.5) and the Double-11 activity tiers (Auto 11 pts, K3 75%, K2.7-Code 80%, GLM-5.3 55%, Flash 70%) all ended 12:00 11/30 - one model, two discount tracks, two end dates.",
+     "Google Antigravity models documentation read 2026-11-29 via zglg.work / FourWeekMBA / claudegpt.si / agentsroom.dev: five models (Gemini 4 Argon, Gemini 3.8 Flash, Claude Opus 4.6, Claude Sonnet 4.6, GPT-OSS-120b) carry the footnote 'Will be removed on November 30, 2026'; Free and Google AI Plus drop from five reasoning models to one (Gemini 4 Hydrogen), Pro 10 to 5, Ultra 8 to 5, Enterprise 10 to 8; Claude 5.5 pair remains on paid Pro/Ultra; no official blog post.",
+     "Anthropic deprecation pages + qcode.cc read 2026-11-29: claude-sonnet-4-5-20250929 and the dateless alias retire 2026-11-30 (replacement claude-sonnet-5-5 at USD 2/10); Opus 4.8 speed:'fast' removed 11/30 (migrate to Opus 5.5 USD 4/20, Claude Code >= 2.1.280); Opus 4.5 clarified still Active on 11/24 - 'no earlier than' is a protection floor, not a shutdown date.",
+     "OpenAI deprecations + digintoai 11/29: /v1/prompts (reusable prompt objects), the Evals dashboard/API (read-only since 10/31) and Agent Builder shut down 11/30, ChatKit retained; gpt-5.6-sol promo USD 4/20 expires 11/30 back to USD 5/30 while gpt-6.2-sol standard is USD 2/10 - cheaper than the old model's promo price.",
+     "Google Black Friday two-stage schedule (Vikas Kansal on X + official banner, via 80aj/feedbbs 11/27 and smzdm tutorial): existing-subscriber 50% annual AI Pro at USD 99.99 (US) ended 11/27 noon Beijing; new customers opened 11/27 12:00-16:00 through 12/4 at USD 119.99/yr (pay 60%) per bittide daily report; conflicting claims of USD 99.99 for new users recorded as unverified; Ultra excluded, first year only; regional annuals TR 3,600 / JP 14,500 / TW 3,250 / GB 94.99.",
+     "Baidu Qianfan Double-12 details (via AI model discount daily 11/30): personal five tiers first-purchase 50% CNY 4.9/19.9/49.9/99.9/299.9 (Mini/Lite/Standard/Pro/Max, Standard tier added 11/23) through 12/21 23:59; existing-customer first renewal 60% at 39/69.9/139.9/459.9; selected-model off-peak 20% ends 11/30.",
+     "Telecom Xing4.1-Preview free on SiliconFlow through 12/15 (285B/17B activated, 1M context, input/output/cache all free, works with OpenCode/OpenClaw), then 20% tier 12/16-12/20; MiniMax Design 3,000 points for client download; Alipay teacher benefit grants 2,000 Qoder credits; Wuwen December code WUWEN_DEC_TOKEN_TICKET redeems 45M tokens (expires 12/9 11:51).",
+     "Zhipu ZCode four new features reported 11/29: Goal, Subagents, Remote Control, and idle-time tasks that run in off-peak windows without deducting Coding Plan credits; the off-peak 50% credit discount (outside weekday 14:00-18:00) is long-term.",
+     "Gemini December changes (codex789 / wentuo.ai / aicost.tech, read 11/29): Argon and Carbon intro USD 2/10 ends 11/30, doubling to USD 4/20 with cache USD 0.20 on 12/1 - above Neon's USD 3/15, creating a price inversion; Batch/Flex at 50% restores intro-price levels; Gemini 2.5 Pro/Flash stop standalone service and reroute 12/1, Omni 1.1 Flash reroutes 12/3, Gemini 3.8 Flash doubles 2027-01-01.",
+     "OpenAI shared pool goes live 12/1 for Plus/Pro/Business; absolute per-tier token allowances still unpublished as of 11/29; merged Chat+Work UI rolling out to a small Pro cohort since 11/24 (Tibo Sottiaux); user backlash covered by Huxiu / Tencent News 11/26; GitHub openai/codex #58742 at 1,357 participants.",
+     "Tencent Hy group-buy verified against the official rules page on the evening of 11/28: bonus is one extra month of the same tier per member (auto-issued renewal order), the CNY-30 coupon requires CNY 238 combined actual payment (coupon excludes Token Plan itself); the circulating '800 yuan' threshold is wrong; four daily prices 28/78/238/468 unchanged; group orders non-refundable; ends 11/30 23:59:59; Hy Token Plan four tiers remain sold out (day 7).",
+     "Anthropic price-sheet verification by third parties 11/29 (cleartechy / aicost.tech): Claude Fable 5.2 ships at USD 8/40 per million (20% below Fable 5.1's 10/50 flagship tier), Mythos 5.2 restricted to verified organizations, Opus 5.5 USD 4/20, Sonnet 5.5 USD 2/10."
     ]
    }
   ],
@@ -4956,6 +4973,14 @@
    "output_usd_per_M": 0.5,
    "date": "2026-11-24",
    "note": "Cached input USD 0.015 per million; OpenRouter starting at USD 0.08 input / 0.35 output. 26.4B total / 3.4B active (5.4B equivalent with loops), 1M context on weights but 256K on the hosted endpoint, native text+image input. Apache 2.0 weights. New floor for the pay-as-you-go coding segment this month; compares with GLM-5.4 which has no published API price and is subscription-only for now."
+  },
+  {
+   "model": "Anthropic Claude Fable 5.2 (released 2026-11-09)",
+   "api_price_published": "2026-11-09",
+   "input_usd_per_M": 8.0,
+   "output_usd_per_M": 40.0,
+   "date": "2026-11-30",
+   "note": "Third-party verification 11/29 (cleartechy, aicost.tech): Fable 5.2 ships at USD 8/40 per million tokens, 20% below the Fable 5.1 flagship tier (USD 10/50); cached input USD 0.20; Claude Mythos 5.2 shipped the same day but is restricted to verified organizations. Ladder below: Opus 5.5 USD 4/20, Sonnet 5.5 USD 2/10. Sonnet 4.5 retired 11/30."
   }
  ],
  "upcoming_deadlines": [
@@ -7448,6 +7473,96 @@
    "event": "Zhipu GLM-5.3-Flash 50% credit discount ends",
    "status": "active",
    "days_remaining": 28
+  },
+  {
+   "date": "2026-12-01",
+   "event": "OpenAI shared token pool goes live (Plus/Pro/Business); watch whether absolute per-tier allowances get published",
+   "status": "active",
+   "days_remaining": 1
+  },
+  {
+   "date": "2026-12-01",
+   "event": "Gemini 4 Argon/Carbon intro price doubles: USD 2/10 to USD 4/20, cache USD 0.10 to 0.20",
+   "status": "active",
+   "days_remaining": 1
+  },
+  {
+   "date": "2026-12-01",
+   "event": "Gemini 2.5 Pro/Flash stop standalone service, auto-reroute to new IDs at new rates",
+   "status": "active",
+   "days_remaining": 1
+  },
+  {
+   "date": "2026-12-03",
+   "event": "Gemini Omni 1.1 Flash reroute",
+   "status": "active",
+   "days_remaining": 3
+  },
+  {
+   "date": "2026-12-04",
+   "event": "Google Black Friday new-customer window ends (US USD 119.99/yr)",
+   "status": "active",
+   "days_remaining": 4
+  },
+  {
+   "date": "2026-12-07",
+   "event": "Tencent Hy4 preview offline; Volcengine glm-5.4 coefficient 3.6 ends",
+   "status": "active",
+   "days_remaining": 7
+  },
+  {
+   "date": "2026-12-08",
+   "event": "Kimi research support program first batch deadline",
+   "status": "active",
+   "days_remaining": 8
+  },
+  {
+   "date": "2026-12-11",
+   "event": "OpenAI API six snapshot models retired (gpt-5 / 5-mini / 5-nano / 5-pro / o3 / o3-pro)",
+   "status": "active",
+   "days_remaining": 11
+  },
+  {
+   "date": "2026-12-14",
+   "event": "GitHub Copilot six models retired (Fable 5, Haiku 4.5, Gemini 3.8 Flash, Argon, Grok 4.6, Kimi K3)",
+   "status": "active",
+   "days_remaining": 14
+  },
+  {
+   "date": "2026-12-15",
+   "event": "SiliconFlow Xing4.1-Preview free window ends (20% tier 12/16-12/20)",
+   "status": "active",
+   "days_remaining": 15
+  },
+  {
+   "date": "2026-12-21",
+   "event": "Baidu Qianfan Double-12 five-tier first-purchase 50% ends",
+   "status": "active",
+   "days_remaining": 21
+  },
+  {
+   "date": "2026-12-21",
+   "event": "Anthropic expected to join Nasdaq 100",
+   "status": "active",
+   "days_remaining": 21
+  },
+  {
+   "date": "2026-12-24",
+   "event": "Zhipu GLM-5.3-Flash 50% credit discount ends",
+   "status": "active",
+   "days_remaining": 24
+  },
+  {
+   "date": "2026-12-31",
+   "event": "Tencent TokenHub metered Hy4 50% discount ends (23:59:59 Beijing)",
+   "status": "active",
+   "days_remaining": 31
+  },
+  {
+   "date": "2027-01-01",
+   "event": "Gemini 3.8 Flash intro price doubles (USD 0.75/3.75 to USD 1.50/7.50)",
+   "status": "active",
+   "days_remaining": 32
   }
  ],
  "latest_news": [
@@ -9928,6 +10043,71 @@
    "date": "2026-11-26",
    "head": "Black Friday still barely exists in this category, and the reason is structural",
    "detail": "Google's 50% offer for existing AI/storage subscribers on AI Plus and annual AI Pro ends today (11/26), new customers start 11/27, Ultra is excluded; GitHub keeps list prices at USD 10/39/100 and only discounts 30% of model cost inside Fusion through 11/30; ChatGPT, Claude, Cursor, Windsurf and Mistral show nothing. Vendors this year grow by putting more into the same allowance (OpenAI merging pools, Anthropic attaching 24/7 surfaces) rather than by discounting, because discounts enter comparison tables and allowances do not."
+  },
+  {
+   "date": "2026-11-30",
+   "head": "November 30 closes out six parallel deadlines - the busiest single expiry day of the quarter",
+   "detail": "At 12:00 Beijing, Tencent ended its Double-11 activity tiers in one sweep (Hy4 Token Plan credits at 2.5x of list, Hy4 flash metered at 50%, Kimi-K2.7-Code at 80%, Auto unified at 11 points, K3 75%, GLM-5.3 55%, Flash 70%); at 23:59 six windows closed together: Alibaba Bailian Double-11 venue (new-customer CNY 9 Coding Plan, savings plans, usage packs, spend-rebate, enterprise gift packs, 70M free tokens), Alibaba night discounts, SCNet free AIGC and new-customer programs, Qiniu Conatus 100M daily tokens, Volcengine Seedream 450 images, Qianfan ERNIE-5.5-Flash-Preview day/night pricing. Anthropic retired Sonnet 4.5 (incl. dateless alias) and removed Opus 4.8 fast mode; OpenAI shut /v1/prompts, made Evals read-only and closed Agent Builder while GPT-5.6 Sol promo (USD 4/20) lapsed back to USD 5/30; Google Antigravity removed five models. The scheduled Gemini doubling slipped to 12/1."
+  },
+  {
+   "date": "2026-11-30",
+   "head": "Tencent Hy4 discount fork is now official: metered 50% runs to 12/31, Token Plan 2.5x ended 11/30",
+   "detail": "Tencent's model pricing doc updated 2026-11-27 (confirmed by limitdigest) keeps metered Hy4 at 50% of list until 23:59:59 2026-12-31 Beijing time, while Hy4 flash metered 50% ended 12:00 11/30 and the Token Plan credit 2.5x (30/90/1.5 points) expired with the Double-11 tiers. Same model, two discount tracks, two end dates - comparison shoppers must now split every discount by carrier and end date. Enterprise Hy4 50% to 12/31 unaffected."
+  },
+  {
+   "date": "2026-11-30",
+   "head": "Antigravity removes five models on 11/30; free tier drops from five reasoning models to one",
+   "detail": "Per the models documentation footnote \"Will be removed on November 30, 2026\": Gemini 4 Argon, Gemini 3.8 Flash, Claude Opus 4.6, Claude Sonnet 4.6 and GPT-OSS-120b all leave. Free and Google AI Plus users keep only Gemini 4 Hydrogen; Google AI Pro drops 10 to 5 models, Ultra 8 to 5, Enterprise 10 to 8. Claude 5.5 pair remains on paid Pro/Ultra and Enterprise (admin opt-in). No accompanying blog post; quantified by FourWeekMBA and @CodeByNZ on 11/29."
+  },
+  {
+   "date": "2026-11-30",
+   "head": "OpenAI 11/30: three tool shutdowns plus a promo expiry that argues for migration",
+   "detail": "/v1/prompts (reusable prompt objects), the Evals dashboard/API (read-only since 10/31) and Agent Builder shut down; ChatKit stays. GPT-5.6 Sol promotional USD 4/20 expires back to USD 5/30 - while successor gpt-6.2-sol lists at USD 2/10 standard, half the old model's promo price. The first time a price table itself tells users to abandon the old SKU. 12/11 API retirement of six snapshots (gpt-5 / 5-mini / 5-nano / 5-pro / o3 / o3-pro) remains on track."
+  },
+  {
+   "date": "2026-11-30",
+   "head": "Anthropic: Sonnet 4.5 retires, Opus 4.8 fast mode removed, Opus 4.5 clarified alive",
+   "detail": "claude-sonnet-4-5-20250929 and dateless claude-sonnet-4-5 stop responding 11/30 (replacement claude-sonnet-5-5, USD 2/10); Opus 4.8 requests with speed:\"fast\" error out from 11/30 (migrate to Opus 5.5 USD 4/20, Claude Code >= 2.1.280). Separately, Opus 4.5 was still Active on 11/24 - the \"no earlier than\" column is a protection floor, not a shutdown date. Third-party 11/29 verification adds Fable 5.2 at USD 8/40 (20% below Fable 5.1) and Mythos 5.2 restricted to verified organizations."
+  },
+  {
+   "date": "2026-11-27",
+   "head": "Google Black Friday runs two stages: existing 50% ended 11/27 noon, new customers get 40% off to 12/4",
+   "detail": "Existing subscribers (any Google One / AI paid plan) could buy annual AI Pro at USD 99.99 (US, ~USD 8.33/mo) until 11/27 12:00 Beijing. New customers opened 11/27 12:00-16:00 through 12/4 at USD 119.99/yr (pay 60%) per the bittide daily report and smzdm walkthrough - which also warns that opening a monthly plan first burns the new-customer eligibility. Conflicting claims of USD 99.99 for new users are recorded as unverified. Ultra excluded; first year only. Regional annuals: TR 3,600 / JP 14,500 / TW 3,250 / GB 94.99."
+  },
+  {
+   "date": "2026-11-23",
+   "head": "Baidu Qianfan Double-12 details: CNY 4.9 Mini becomes the market's lowest paid Coding Plan entry price",
+   "detail": "Personal five tiers at 50% first purchase through 12/21 23:59: Mini 4.9 / Lite 19.9 / Standard 49.9 (tier added 11/23) / Pro 99.9 / Max 299.9; existing-customer first renewal at 60%: 39/69.9/139.9/459.9. Mini includes 1,400 points plus 1,000 Baidu AI searches. Selected-model off-peak 20% ends 11/30."
+  },
+  {
+   "date": "2026-11-29",
+   "head": "Zhipu ZCode adds four features; idle-time tasks run without deducting Coding Plan credits",
+   "detail": "Goal, Subagents, Remote Control, and idle-time tasks (run in off-peak windows, no credit deduction) reported 11/29. Combined with the long-term off-peak 50% credit discount (outside weekday 14:00-18:00), Zhipu upgrades \"off-peak\" from a passive discount to active scheduling."
+  },
+  {
+   "date": "2026-11-30",
+   "head": "New listings: Xing4.1-Preview free to 12/15, MiniMax Design points, Alipay teacher benefit, Wuwen December code",
+   "detail": "Telecom Xing4.1-Preview free on SiliconFlow through 12/15 (285B/17B activated, 1M context, input/output/cache all free, OpenCode/OpenClaw compatible; SuperCLUE agent eval 96.2, third place), then 20% tier 12/16-12/20. MiniMax Design grants 3,000 points for client download. Alipay teacher benefit grants 2,000 Qoder credits (with Alibaba Cloud). Wuwen AI December code WUWEN_DEC_TOKEN_TICKET redeems 45M tokens (expires 12/9 11:51) plus 35M daily automatic."
+  },
+  {
+   "date": "2026-12-01",
+   "head": "Gemini 12/1: Argon/Carbon double and become pricier than Neon - intro pricing creates an inversion",
+   "detail": "Gemini 4 Argon and Carbon intro USD 2/10 (cache USD 0.10) end 11/30 and double to USD 4/20 (cache USD 0.20) on 12/1 - above Gemini 4 Neon's standing USD 3/15, so the \"budget\" tier is now the expensive one. Batch/Flex at 50% restores intro-price levels for offline work. Gemini 2.5 Pro/Flash stop standalone service and reroute 12/1; Omni 1.1 Flash reroutes 12/3; Gemini 3.8 Flash doubles 2027-01-01 (USD 0.75/3.75 to 1.50/7.50)."
+  },
+  {
+   "date": "2026-11-30",
+   "head": "OpenAI shared pool goes live 12/1; absolute allowances still unpublished; backlash escalates",
+   "detail": "Plus/Pro/Business merge Chat, Work and Codex allowances into one token-metered pool from December; Instant chat exempt. As of 11/29 OpenAI has not published absolute token volumes for any tier. The merged Chat+Work UI reached a small Pro cohort starting 11/24 (Tibo Sottiaux); Huxiu and Tencent News (11/26) covered users threatening to cancel; GitHub openai/codex #58742 stands at 1,357 participants."
+  },
+  {
+   "date": "2026-11-28",
+   "head": "Tencent Hy group-buy verified: 1-month bonus, CNY 238 coupon threshold; four tiers still sold out (day 7)",
+   "detail": "A rules-page audit on the evening of 11/28 confirms: bonus is one extra month of the same tier per member (auto-issued renewal order, 3-5 min); the CNY-30 coupon requires CNY 238 combined actual payment and excludes Token Plan itself - the circulating \"800 yuan\" threshold is wrong. Daily prices 28/78/238/468 unchanged; group orders non-refundable; same-real-name accounts cannot join each other; ends 11/30 23:59:59. Hy Token Plan four tiers remained sold out through 11/30 (day 7), with the group-buy substituting for restocking."
+  },
+  {
+   "date": "2026-11-27",
+   "head": "PPIO three-model sunset reached 11/27 with no extension notice; Tmall price-protection window closed 11/28",
+   "detail": "deepseek-ocr-2, autoglm-phone-9b-multilingual and minimax-m1-80k reached their scheduled 11/27 offline date; no extension or retraction announcement found, recorded as executed pending re-verification. Tmall price protection lapsed 11/28 23:59 as scheduled."
   }
  ],
  "trends": [
@@ -10467,6 +10647,10 @@
   {
    "date": "2026-11-26",
    "trend": "Quota x1.5 and coefficient x1.5 can both be true on the same page, and only the bill reveals which one wins. Zhipu raised the GLM-5.4 weekly quota by 50% on 11/23 and, per its 11/26 community correction, also uses 6.9 input / 1.7 cached / 16 output per 10k tokens versus GLM-5.3's 4.6 / 1.1 / 16 - a 1.5x input coefficient that cancels the quota. Agent workloads then multiply it: a controlled test gives 22.6x more input tokens when the agent is free to iterate (7.0x steps x 3.2x context), and Zhipu accepted a real-world range of 5x-17x, landing the observed burn near 3.3x. Portable rules: whenever a vendor announces 'quota xN', look for a matching coefficient change (third instance this quarter after Tencent's credit system and Alibaba's Credits); a 'more careful' model is punished by its own behaviour under agent load; and the vendor's own usage guidance beats any benchmark for predicting cost."
+  },
+  {
+   "date": "2026-11-30",
+   "trend": "Expiry day has become a routing problem, not a renewal decision. On 11/30 three different fates for expiring discounts played out simultaneously: Tencent forked one model into two discount tracks with different end dates (TokenHub metered Hy4 50% extended to 12/31 per the 11/27 doc update, while the Token Plan 2.5x credits track died with the Double-11 tiers); OpenAI let GPT-5.6 Sol's promo lapse to USD 5/30 while successor gpt-6.2-sol lists at USD 2/10 - the price table itself now argues for migration, and Gemini's 12/1 doubling (Argon/Carbon USD 4/20 above Neon USD 3/15) is the same logic; Antigravity simply cleared five models from its free tier, cutting non-paying users to one reasoning model. Meanwhile Qianfan's Double-12 pushed the market's lowest paid entry price to CNY 4.9 and Zhipu upgraded off-peak from discount to scheduling (idle tasks that don't deduct credits). Watch: whether OpenAI publishes per-tier absolute token allowances when the shared pool goes live 12/1, Tencent's Hy restock price after seven sold-out days, and Gemini subscriber migration after the inversion."
   }
  ]
 }
