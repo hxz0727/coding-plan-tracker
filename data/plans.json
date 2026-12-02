@@ -1,10 +1,21 @@
 {
  "meta": {
   "title": "AI Coding Plan & Token Plan Tracker",
-  "updated": "2026-11-30",
+  "updated": "2026-12-02",
   "cadence": "Daily 09:05",
   "currency": "USD unless noted",
   "sources": [
+   {
+    "date": "2026-12-02",
+    "items": [
+     "Google Gemini API pricing page (aicost.tech / aiproleague read 2026-12-01): Gemini 4 Carbon and Argon double from USD 2/10 to USD 4/20 per million on 2026-12-01, cached input USD 0.10 to USD 0.20, no grandfather clause; standard workload (10M in + 2M out) goes USD 40 to USD 80; Origin / claudegpt.si 12/1: Neon stays USD 3/15 and wins 8 of 10 shared benchmarks, ~32% cheaper per task, AA index 62 (xhigh) vs Carbon 60 (high), output speed 86 vs 51 tok/s; Value Division re-rank Carbon #16 to #31, Argon #21 to #33, Neon #27 to #25; Gemini 3.8/3.6 Flash intro USD 0.75/3.75 until 12/31 then double 2027-01-01; Gemini 3.5 Flash removed from pricing page.",
+     "OpenAI Help Center 'Understanding ChatGPT and Codex usage limits' plus Huxiu 12/1 and caip.org.cn / news.qiniu.com 11/25-12/1: shared token pool for ChatGPT/Work/Codex on Plus/Pro/Business took effect 2026-12-01, Instant chat exempt, absolute token totals still unpublished; product lead Tibo (Thibault Sottiaux) admitted a GPT-6.2 billing error that gave most users extra credit; after the fix Astra/Sol hit their limits 40%/25% faster, with one banked reset granted to Go/Plus/Pro/Business and no clawback. Reddit anti-merge post 300+ comments, GitHub openai/codex #58742 1,357 people; support says desktop keeps Chat/Work entries and Codex separate view, ChatGPT Classic available during initial rollout.",
+     "WeChat roundup 'mainstream API, Token Plan lowest-price overview' 12/1 edition: DeepSeek Android App 2.10.0 adds a per-turn usage button showing token cost at API rates (off-peak input CNY 1 / output CNY 4 per million), web frontend has quota cap/recovery logic; operating entity added tier-1/tier-2 telecom business scope 11/24; no official plan name/price/date yet. Qwen4-35B-A3B config leaked from a pulled SGLang AMD repo PR 11/30 (35B total, ~3B active, 256 routed experts 8+1, 40 layers, 1M context, native multimodal + MTP); not official. Qianfan Double-12 (11/23-12/21) first-purchase 5 off, off-peak 2 off extended to 12/31; Zhipu GLM-5.3-Flash 50% off 11/24-12/24; SCNet MaaS fair through 12/31 with four tiers CNY 30/110/265/764 and new-user CNY 27/106/278/821.",
+     "Qiniu Cloud 12/1 'GLM-5.4 pricing breakdown across platforms': pay-as-you-go same price at six platforms, subscription folds unit cost to 50%; GLM Coding Plan continuous monthly Lite CNY 94.4 / Pro CNY 430.4 / Max CNY 862.4, all support GLM-5.4; credit coefficients input 4.6 / cached 1.1 / output 16, peak 14:00-18:00 weekdays, off-peak 50% offset; at 95% cache-hit Lite ~310M-630M tokens/month at CNY 0.15-0.30 per million; limited to 20+ listed coding tools; four typical usage scenarios save 13%-37% vs list PAYG. Note two competing coefficient sets (this 4.6/1.1/16 vs 11/26 official community 6.9/1.7/16) not reconciled.",
+     "Tencent Cloud year-end carnival page and idcspy 12/2: through 2026-12-31 23:59:59, Token Plan from CNY 28/month (Lite 560 credits, Standard 78/1560, Pro 238/4760, Max 468/9360), Hy4 flash 50% off (CNY 0.5 in / 2 out / 0.02 cache), two-person group adds 1 month and CNY 238 spend gives both a CNY 30 coupon; WorkBuddy CNY 198/month; each master account holds at most 2 Token Plans (1 general + 1 Hy) sharing one API key, personal plan generates only 1 API key.",
+     "limitdex.com snapshot 2026-12-01/02 (39 plans across 10 tools, checked against official pricing pages): cheapest paid individual Cursor Plus / OpenAI Codex Go / Grok Plus USD 8; Claude Pro USD 20 (17 annual), Copilot Pro USD 10, Antigravity AI Pro USD 20, Windsurf/Devin Pro USD 20, Replit Core USD 20 (18 annual), Lovable Pro USD 25; top individual Claude/Cursor Ultra USD 200, Copilot Max USD 100, Codex Pro USD 100/200/500; free tier at Claude/Cursor/Copilot/Codex/Grok/Antigravity/Windsurf/Lovable; only Copilot (1 credit = USD 0.01: Pro USD 15/mo, Pro+ USD 70, Max USD 200), Lovable and Bolt publish concrete allowances; Claude/Cursor/Codex/Grok/Antigravity/Windsurf/Replit publish no fixed allowance. cnblogs / juejin 12/2026 selection reviews: Fable 5.2 USD 8/40, Opus 5.5 USD 4/20, Sonnet 5.5 USD 2/10, Carbon USD 4/20, Hydrogen USD 1.50/7.50, 3.8 Flash USD 0.75/3.75 through 12/31."
+    ]
+   },
    {
     "date": "2026-11-26",
     "items": [
@@ -4241,6 +4252,62 @@
     }
    ],
    "notes": "Sells access to a basket of model families (Claude, GPT/Codex, GLM, Kimi, DeepSeek) through one credential with client guides for Claude Code, Codex, Kimi Code, OpenClaw and OpenCode, rather than selling one vendor's model. All four tiers expose the same model range; only credits differ. No per-token conversion published. After expiry unused credits are void and repurchasing does not restore old balances; normal API concurrency and rate limits still apply."
+  },
+  {
+   "name": "DeepSeek consumer plan (announced, not on sale)",
+   "owner": "DeepSeek / Hangzhou DeepSeek AI",
+   "billing": "per-turn usage display in Android App 2.10.0; API-equivalent rates, off-peak CNY 1 input / CNY 4 output per million; web frontend has quota cap and recovery logic",
+   "plans": [
+    {
+     "name": "Consumer plan (name/price/TBD)",
+     "price": "not announced",
+     "credits": "per-turn token cost shown after each reply"
+    }
+   ]
+  },
+  {
+   "name": "Tencent Cloud year-end Token Plan activity",
+   "owner": "Tencent Cloud",
+   "billing": "through 2026-12-31 23:59:59; each master account (incl. sub-accounts) holds at most 2 Token Plans: 1 general + 1 Hy, sharing one API key; personal plan generates only 1 API key; Model ID auto-routes deduction",
+   "plans": [
+    {
+     "name": "Lite",
+     "price": "CNY 28/month",
+     "credits": "560 credits (~70 Q&A turns)"
+    },
+    {
+     "name": "Standard",
+     "price": "CNY 78/month",
+     "credits": "1,560 credits (~200 Q&A turns)"
+    },
+    {
+     "name": "Pro",
+     "price": "CNY 238/month",
+     "credits": "4,760 credits"
+    },
+    {
+     "name": "Max",
+     "price": "CNY 468/month",
+     "credits": "9,360 credits"
+    }
+   ]
+  },
+  {
+   "name": "limitdex cross-vendor reference (39 plans / 10 tools)",
+   "owner": "limitdex.com",
+   "billing": "third-party daily snapshot of official pricing pages; plans quoted verbatim or 'not published'",
+   "plans": [
+    {
+     "name": "Cheapest paid individual",
+     "price": "USD 8/month (Cursor Plus, OpenAI Codex Go, Grok Plus)",
+     "credits": "Claude Pro USD 20 (17 annual), Copilot Pro USD 10, Antigravity AI Pro USD 20"
+    },
+    {
+     "name": "Only vendors publishing concrete allowances",
+     "price": "GitHub Copilot (1 credit = USD 0.01): Pro USD 15/mo, Pro+ USD 70, Max USD 200",
+     "credits": "Lovable and Bolt also state numbers; 7 others publish no fixed allowance"
+    }
+   ]
   }
  ],
  "model_token_prices_per_MTok": [
@@ -4981,6 +5048,36 @@
    "output_usd_per_M": 40.0,
    "date": "2026-11-30",
    "note": "Third-party verification 11/29 (cleartechy, aicost.tech): Fable 5.2 ships at USD 8/40 per million tokens, 20% below the Fable 5.1 flagship tier (USD 10/50); cached input USD 0.20; Claude Mythos 5.2 shipped the same day but is restricted to verified organizations. Ladder below: Opus 5.5 USD 4/20, Sonnet 5.5 USD 2/10. Sonnet 4.5 retired 11/30."
+  },
+  {
+   "model": "Google Gemini 4 Carbon (price doubled 2026-12-01)",
+   "api_price_published": "2026-10-28",
+   "input_usd_per_M": 4.0,
+   "output_usd_per_M": 20.0,
+   "date": "2026-12-01",
+   "note": "Intro price USD 2/10 ended 11/30; from 12/01 USD 4/20, cached input USD 0.20, no grandfather clause. Standard workload 10M in + 2M out goes USD 40 to USD 80. Cached input still 95% cheaper than fresh input. Subscription: Google AI Ultra only (rolling out)."
+  },
+  {
+   "model": "Google Gemini 4 Argon (price doubled 2026-12-01)",
+   "api_price_published": "2026-10-13",
+   "input_usd_per_M": 4.0,
+   "output_usd_per_M": 20.0,
+   "date": "2026-12-01",
+   "note": "Same schedule as Carbon, USD 2/10 to USD 4/20 on 12/01, cached USD 0.10 to USD 0.20. Neither Carbon nor Argon has a free tier."
+  },
+  {
+   "model": "Google Gemini 4 Neon (unchanged, value leader)",
+   "api_price_published": "2026-11-18",
+   "input_usd_per_M": 3.0,
+   "output_usd_per_M": 15.0,
+   "date": "2026-12-01",
+   "note": "No intro price, stays USD 3/15 on 12/01. Wins 8 of 10 benchmarks shared with Carbon, ~32% cheaper per task, AA index 62 (xhigh) vs Carbon 60 (high), output 86 vs 51 tok/s. In Google AI Pro and Ultra model menu; no free API tier."
+  },
+  {
+   "model": "Zhipu GLM-5.4 (subscription-folded unit cost)",
+   "api_price_published": "2026-11-23",
+   "date": "2026-12-01",
+   "note": "Qiniu Cloud 12/1: PAYG same price at six platforms; GLM Coding Plan (continuous monthly Lite CNY 94.4 / Pro 430.4 / Max 862.4) folds unit cost to ~CNY 0.15-0.30 per million at 95% cache hit; coefficients 4.6 in / 1.1 cached / 16 out, off-peak 50%; Lite ~310M-630M tokens/month. Two competing coefficient sets with 11/26 official 6.9/1.7/16 not reconciled; no standalone API price on most platforms (subscription only)."
   }
  ],
  "upcoming_deadlines": [
@@ -7563,6 +7660,78 @@
    "event": "Gemini 3.8 Flash intro price doubles (USD 0.75/3.75 to USD 1.50/7.50)",
    "status": "active",
    "days_remaining": 32
+  },
+  {
+   "date": "2026-12-04",
+   "event": "Google Black Friday new-customer offer ends (US USD 119.99/year, 60% paid; Ultra excluded)",
+   "status": "active",
+   "days_remaining": 2
+  },
+  {
+   "date": "2026-12-07",
+   "event": "Volcano Engine glm-5.4 deduction coefficient 3.6 (20% off) promotion ends",
+   "status": "active",
+   "days_remaining": 5
+  },
+  {
+   "date": "2026-12-07",
+   "event": "ERNIE-5.5-Flash-Preview Qianfan discount ends (day 50% / night 25%)",
+   "status": "active",
+   "days_remaining": 5
+  },
+  {
+   "date": "2026-12-07",
+   "event": "Tencent Hy4 preview model offline",
+   "status": "active",
+   "days_remaining": 5
+  },
+  {
+   "date": "2026-12-11",
+   "event": "OpenAI retires six API snapshots (gpt-5/5-mini/5-nano/5-pro/o3/o3-pro)",
+   "status": "active",
+   "days_remaining": 9
+  },
+  {
+   "date": "2026-12-14",
+   "event": "GitHub Copilot retires six models (Fable 5, Haiku 4.5, Gemini 3.8 Flash, Argon, Grok 4.6, Kimi K3)",
+   "status": "active",
+   "days_remaining": 12
+  },
+  {
+   "date": "2026-12-15",
+   "event": "Kimi K3.1-Pro 10% off ends (12:00); SCNet MaaS ice-price flash sale ends",
+   "status": "active",
+   "days_remaining": 13
+  },
+  {
+   "date": "2026-12-15",
+   "event": "Xing4.1-Preview free tier on SiliconFlow ends; 20% off 12/16-12/20",
+   "status": "active",
+   "days_remaining": 13
+  },
+  {
+   "date": "2026-12-21",
+   "event": "Qianfan Double-12 first-purchase 5 off / renewal 6 off ends; Nasdaq 100 inclusion of Anthropic",
+   "status": "active",
+   "days_remaining": 19
+  },
+  {
+   "date": "2026-12-24",
+   "event": "Zhipu GLM-5.3-Flash 50% off in Coding Plan ends (11/24-12/24)",
+   "status": "active",
+   "days_remaining": 22
+  },
+  {
+   "date": "2026-12-31",
+   "event": "Tencent year-end carnival + Hy4 metered 50% off end; Gemini 3.8/3.6 Flash intro (USD 0.75/3.75) ends; Jiyuan rhythm add-on pack ends",
+   "status": "active",
+   "days_remaining": 29
+  },
+  {
+   "date": "2027-01-01",
+   "event": "Gemini 3.8/3.6 Flash intro price doubles (USD 0.75/3.75 to USD 1.50/7.50)",
+   "status": "active",
+   "days_remaining": 30
   }
  ],
  "latest_news": [
@@ -10108,6 +10277,56 @@
    "date": "2026-11-27",
    "head": "PPIO three-model sunset reached 11/27 with no extension notice; Tmall price-protection window closed 11/28",
    "detail": "deepseek-ocr-2, autoglm-phone-9b-multilingual and minimax-m1-80k reached their scheduled 11/27 offline date; no extension or retraction announcement found, recorded as executed pending re-verification. Tmall price protection lapsed 11/28 23:59 as scheduled."
+  },
+  {
+   "date": "2026-12-01",
+   "head": "Gemini 4 Carbon/Argon double to USD 4/20 on 12/01 with no grandfather; Neon value rank rises without changing price",
+   "detail": "Intro price USD 2/10 ended 11/30. From 12/01 Carbon and Argon are USD 4/20 input/output and cached input USD 0.20. Standard workload 10M in + 2M out goes from USD 40 to USD 80. AI Pro League Value Division re-rank: Carbon #16 to #31, Argon #21 to #33, Neon (unchanged USD 3/15) #27 to #25. Neon wins 8 of 10 shared benchmarks, ~32% cheaper per task, AA index 62 (xhigh) vs 60, output 86 vs 51 tok/s. Carbon subscription only for Ultra (rolling out); Neon selectable in AI Pro/Ultra menu."
+  },
+  {
+   "date": "2026-12-01",
+   "head": "OpenAI shared Chat/Work/Codex pool takes effect 12/01; GPT-6.2 billing error fix makes Astra/Sol hit limits 40%/25% faster",
+   "detail": "Plus/Pro/Business share one token-metered pool, Instant chat exempt, on-exhaustion wait/upgrade/buy credits, remaining in Settings > Usage. Product lead Tibo admitted a GPT-6.2 billing error giving most users extra credit; after the fix Astra/Sol hit limits 40%/25% faster (still better than GPT-6 Astra / GPT-6.1 Sol), one banked reset granted to Go/Plus/Pro/Business, no clawback. Absolute token totals still unpublished. Reddit anti-merge post 300+ comments, GitHub #58742 1,357 people."
+  },
+  {
+   "date": "2026-12-01",
+   "head": "DeepSeek Android App 2.10.0 exposes per-turn usage cost: first sign of a consumer paid plan",
+   "detail": "A 'per-turn usage' button shows token cost after each reply at API rates (off-peak CNY 1 input / CNY 4 output per million); web frontend has quota cap, recovery and 'continue after sharing' logic. Operating entity added tier-1/tier-2 telecom business scope 11/24. Official plan name, price and launch date not announced; recorded as 'billing infrastructure present, not on sale'."
+  },
+  {
+   "date": "2026-11-30",
+   "head": "Qwen4-35B-A3B config leaked from pulled SGLang AMD repo PR",
+   "detail": "Community found a deleted SGLang AMD adaptation PR on 11/30: 35B total, ~3B active per token, 256 routed experts (8 active + 1 shared), 40 layers, 1M context, native multimodal and MTP. Qwen said on 11/16 that smaller models in the Qwen4 series would be open-sourced, but the name, config and date are not official. Recorded as a leak, not in the on-sale list."
+  },
+  {
+   "date": "2026-12-01",
+   "head": "Qiniu Cloud breaks down GLM-5.4 pricing: subscription folds unit cost to 5-off level",
+   "detail": "PAYG same price at six platforms. GLM Coding Plan continuous monthly Lite CNY 94.4 / Pro 430.4 / Max 862.4 all support GLM-5.4; coefficients input 4.6 / cached 1.1 / output 16, peak 14:00-18:00 weekdays, off-peak 50% offset; at 95% cache hit Lite ~310M-630M tokens/month at CNY 0.15-0.30 per million; 20+ coding tools only; four typical usage scenarios save 13%-37%. Two competing coefficient sets (this vs 11/26 official 6.9/1.7/16) not reconciled; most platforms list GLM-5.4 as subscription-only."
+  },
+  {
+   "date": "2026-12-02",
+   "head": "Tencent Cloud year-end carnival: Token Plan from CNY 28/month through 12/31",
+   "detail": "Four tiers Lite CNY 28 / Standard 78 / Pro 238 / Max 468 with 560/1560/4760/9360 credits; Hy4 flash 50% off, two-person group adds 1 month, CNY 238 spend gives both a CNY 30 coupon; WorkBuddy CNY 198/month. Each master account (incl. sub-accounts) holds at most 2 Token Plans (1 general + 1 Hy), sharing one API key/URL with Model ID auto-routing; personal plan generates only 1 API key. Hy4 flash was free in WorkBuddy until 11/30."
+  },
+  {
+   "date": "2026-12-01",
+   "head": "limitdex snapshot: 39 plans / 10 tools, only Copilot publishes a concrete allowance",
+   "detail": "Cheapest paid individual USD 8 (Cursor Plus / Codex Go / Grok Plus); Claude Pro USD 20 (17 annual), Copilot Pro USD 10, Antigravity AI Pro USD 20, Windsurf/Devin Pro USD 20, Replit Core USD 20 (18 annual), Lovable Pro USD 25. Top individual USD 200 (Claude/Cursor Ultra, Grok Ultra, Antigravity Ultra, Windsurf Max), Copilot Max USD 100, Codex Pro USD 100/200/500. Free tier at 8 tools. Only Copilot (1 credit = USD 0.01), Lovable and Bolt publish numbers; Claude/Cursor/Codex/Grok/Antigravity/Windsurf/Replit publish no fixed allowance."
+  },
+  {
+   "date": "2026-12-01",
+   "head": "Qianfan Double-12 off-peak 2-off extended to 12/31; SCNet MaaS fair and Zhipu 50% off still live",
+   "detail": "Qianfan Double-12 (11/23-12/21) point-plan first-purchase 5 off (Mini 4.9 / Lite 19.9 / Standard 49.9 / Pro 99.9 / Max 299.9), renewal 6 off; designated models off-peak 2 off extended to 12/31 23:59 (DeepSeek-V4.1-Flash/V4-Pro-0813/GLM-5.3 22:00-08:00); ERNIE-5.5-Flash-Preview day 5 off / night 2.5 off through 12/7. SCNet MaaS fair through 12/31, four tiers CNY 30/110/265/764, new-user CNY 27/106/278/821, GLM-5 ten-million-token pack CNY 1 flash sale, ice-price sale to 12/15. Zhipu GLM-5.3-Flash 50% off 11/24-12/24; Jiyuan add-on pack ends 12/31."
+  },
+  {
+   "date": "2026-12-01",
+   "head": "Volcano Engine deepseek-v4.1-flash coefficient cut to 0.75; K3.1-Pro adds 10% off",
+   "detail": "deepseek-v4.1-flash deduction coefficient 0.75 from 11/25 (50% off then 60% off, ~CNY 0.15/0.15) through 2027-01-31; kimi-k3.1-pro coefficient 7 with 50% off through 2027-01-31, plus a separate 10% off 11/24-12/15 12:00; Kimi K3 cache-write counted into plan credits from 11/20."
+  },
+  {
+   "date": "2026-12-02",
+   "head": "Year-end selection reviews fix the 2026-12 price ladder across three families",
+   "detail": "cnblogs / juejin year-end reviews: GPT-6.2 Astra USD 8/40 and Sol USD 2/10 (2x above 272K), Fable 5.2 USD 8/40, Opus 5.5 USD 4/20, Sonnet 5.5 USD 2/10, Carbon USD 4/20, Hydrogen USD 1.50/7.50, 3.8 Flash USD 0.75/3.75 through 12/31. Claude Code version line: v2.1.317 (11/3) adds /schedule cloud tasks and pre-send email confirmation; Haiku 5.5 default since 2.1.293, Sonnet 5.5 default since 2.1.284."
   }
  ],
  "trends": [
@@ -10651,6 +10870,14 @@
   {
    "date": "2026-11-30",
    "trend": "Expiry day has become a routing problem, not a renewal decision. On 11/30 three different fates for expiring discounts played out simultaneously: Tencent forked one model into two discount tracks with different end dates (TokenHub metered Hy4 50% extended to 12/31 per the 11/27 doc update, while the Token Plan 2.5x credits track died with the Double-11 tiers); OpenAI let GPT-5.6 Sol's promo lapse to USD 5/30 while successor gpt-6.2-sol lists at USD 2/10 - the price table itself now argues for migration, and Gemini's 12/1 doubling (Argon/Carbon USD 4/20 above Neon USD 3/15) is the same logic; Antigravity simply cleared five models from its free tier, cutting non-paying users to one reasoning model. Meanwhile Qianfan's Double-12 pushed the market's lowest paid entry price to CNY 4.9 and Zhipu upgraded off-peak from discount to scheduling (idle tasks that don't deduct credits). Watch: whether OpenAI publishes per-tier absolute token allowances when the shared pool goes live 12/1, Tencent's Hy restock price after seven sold-out days, and Gemini subscriber migration after the inversion."
+  },
+  {
+   "date": "2026-12-02",
+   "trend": "Price rises have moved off the price list into denominators and expiry dates. On 12/01 two 'same price but more expensive' events landed together: Gemini used intro-price expiry to lift Carbon/Argon from USD 2/10 to USD 4/20 (a visible rise, no grandfather), while OpenAI used a GPT-6.2 billing-error fix to make Astra/Sol hit limits 40%/25% faster (price list untouched, monthly fee unchanged). Neither shows up in a month-fee comparison. Operational rule: check intro-price expiry dates (Carbon/Argon already expired, 3.8 Flash 12/31), check whether billing calibration is being 'fixed' (a billing-error credit usually means you were undercharged before), and check whether the denominator is published (limitdex 12/1: only Copilot publishes a concrete allowance among 39 plans/10 tools). Domestic side moves the opposite way - not raising price but changing form: DeepSeek goes from PAYG to consumer (per-turn usage display), Tencent pushes Token Plan to CNY 28/month, Qiniu folds GLM-5.4 to CNY 0.15-0.30/million. 'How much does the same monthly fee buy' is replacing 'how much is the monthly fee' as the first selection question."
+  },
+  {
+   "date": "2026-12-02",
+   "trend": "The strongest model is no longer the best value, and the price list now says so. Gemini 4 Carbon is dearer than Neon (USD 4/20 vs 3/15) while losing 8 of 10 shared benchmarks and costing 32% more per task; the Value Division drops Carbon #16 to #31 while Neon rises #27 to #25 without changing price. This is the cleanest documented case of a frontier tier being undercut by a mid tier on both price and benchmarks, and it is produced entirely by an intro-price expiry. Combined with OpenAI's undisclosed absolute token pool, the practical takeaway for coding agents is: default to the mid tier (Neon / Sol / MAI Code 2 Flash / GLM-5.3-Flash) and reserve the frontier tier for long-horizon tasks that actually need it."
   }
  ]
 }
