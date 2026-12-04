@@ -1,10 +1,21 @@
 {
   "meta": {
     "title": "AI Coding Plan & Token Plan Tracker",
-    "updated": "2026-12-03",
+    "updated": "2026-12-04",
     "cadence": "Daily 09:05",
     "currency": "USD unless noted",
     "sources": [
+      {
+        "date": "2026-12-04",
+        "items": [
+          "Anthropic ANT 12/3 close $121.04 (+8.28%) all-time high, intraday $123.20, $21.4B turnover; Nasdaq 12/3 announced fast-track inclusion into Nasdaq-100 effective 12/21 open, annual reconstitution list 12/11 after close (Investing.com 12/3, China Securities Journal/Shanghai Securities News 12/3, 15-analyst mean target $140.79).",
+          "Zhipu GLM-5.4 standard pay-as-you-go API opened 12/2 on BigModel: input CNY8 / output CNY28 / cache-hit CNY2 / cache-create CNY8, identical to GLM-5.3, 1M context, text/image/video/file input; subscription unchanged at 4.6/1.1/16 credits per 10k, 1.5x weekly quota; GLM-5.3-Flash 50% off extended to 12/24 (AI model优惠速报 12/4, saibodan 12/4 verification).",
+          "Three-vendor 12/4 cross-check (freshsynapse, re-verified 12/4): $20 anchor intact — Claude Ultra $200 (10x, no 5h limit, $200/mo API credits), ChatGPT Pro $100/$200/$500 with equal API credits, Google AI Ultra $99.99 (5x)/$199.99 (20x); Plus chat moved to GPT-6.2 Sol 11/23; Google Gemini Tasks free in 190 countries 12/3; OpenAI Dots rolling to Plus 12/2.",
+          "Alibaba Bailian Token Plan combos and night discount (developer.aliyun.com 1794051/1793627): AI coding bundle (Token Plan + Qoder CN) CNY44.40/64.40/308, Agent bundle (+OpenClaw image) CNY89.50/209, coupons 199-35/99-15/20-10; night 22:00-08:00 qwen3.8-max/flash 4x, DeepSeek 5x to 12/31.",
+          "WhenReset radar (tsalon.tech 12/4 14:49): Codex 0d23h since last global reset, median gap ~2 days; Claude banked 90 days, 0 resets in 30 days; Grok 24 days; Gemini/Antigravity 3 days, 7 resets in 30 days.",
+          "12/4 freebenefit list (smzdm): Qiniu Conatus 100M/day, Xiongan international TOKEN 100M personal/1B enterprise, iFlytek X2.6 1B to 12/20; pricing aggregator snapshots 12/4 (Volcengine Ultra CNY999, SCNet Lite CNY20, Tencent Coding Lite CNY40/Token Lite CNY39, Zhipu Lite CNY118)."
+        ]
+      },
       {
         "date": "2026-12-03",
         "items": [
@@ -4343,6 +4354,12 @@
   ],
   "model_token_prices_per_MTok": [
     {
+      "model": "Zhipu GLM-5.4 (PAYG, 12/2)",
+      "api_price_published": "2026-12-02",
+      "date": "2026-12-04",
+      "note": "BigModel standard pay-as-you-go API opened 12/2, prices in CNY per million: input CNY8 / output CNY28 / cache-hit CNY2 / cache-create CNY8 — exactly identical to GLM-5.3. 1M context, text/image/video/file input. Ends flagship subscription-only exclusivity (was Modark Ark exclusive). Subscription side unchanged: GLM Coding Plan 4.6 in / 1.1 cached / 16 out credits per 10k tokens, 1.5x weekly quota, Loop Transformer up to 200 tok/s. GLM-5.3-Flash 50% activity extended to 12/24 (1.15/0.28/4 per 10k). No official inference benchmarks, no open weights."
+    },
+    {
       "model": "Anthropic ANT share price (public market, not an API price)",
       "date": "2026-12-02",
       "input_usd_per_mtok": null,
@@ -5140,8 +5157,8 @@
     {
       "model": "Zhipu GLM-5.4 (subscription-folded unit cost)",
       "api_price_published": "2026-11-23",
-      "date": "2026-12-01",
-      "note": "Qiniu Cloud 12/1: PAYG same price at six platforms; GLM Coding Plan (continuous monthly Lite CNY 94.4 / Pro 430.4 / Max 862.4) folds unit cost to ~CNY 0.15-0.30 per million at 95% cache hit; coefficients 4.6 in / 1.1 cached / 16 out, off-peak 50%; Lite ~310M-630M tokens/month. Two competing coefficient sets with 11/26 official 6.9/1.7/16 not reconciled; no standalone API price on most platforms (subscription only)."
+      "date": "2026-12-04",
+      "note": "Qiniu Cloud 12/1: PAYG same price at six platforms; GLM Coding Plan (continuous monthly Lite CNY 94.4 / Pro 430.4 / Max 862.4) folds unit cost to ~CNY 0.15-0.30 per million at 95% cache hit; coefficients 4.6 in / 1.1 cached / 16 out, off-peak 50%; Lite ~310M-630M tokens/month. Two competing coefficient sets with 11/26 official 6.9/1.7/16 not reconciled; Standalone PAYG API opened 12/2 at CNY8 in / CNY28 out / CNY2 cache-hit / CNY8 cache-create (same as GLM-5.3) — see separate GLM-5.4 PAYG entry price on most platforms (subscription only)."
     }
   ],
   "upcoming_deadlines": [
@@ -7862,9 +7879,104 @@
       "event": "Gemini 3.8/3.6 Flash intro price doubles (USD 0.75/3.75 to USD 1.50/7.50)",
       "status": "active",
       "days_remaining": 30
+    },
+    {
+      "date": "2026-12-04",
+      "event": "Google Black Friday new-customer tier ends ($119.99/yr, 60% prepay)",
+      "status": "active",
+      "days_remaining": 0
+    },
+    {
+      "date": "2026-12-07",
+      "event": "Volcengine glm-5.4 discount coefficient (3.6) expires",
+      "status": "active",
+      "days_remaining": 3
+    },
+    {
+      "date": "2026-12-07",
+      "event": "Tencent Cloud Hy4 preview offline",
+      "status": "active",
+      "days_remaining": 3
+    },
+    {
+      "date": "2026-12-07",
+      "event": "Cursor @Cursor handle changes to @Build across Slack/GitHub/Linear/Jira",
+      "status": "active",
+      "days_remaining": 3
+    },
+    {
+      "date": "2026-12-10",
+      "event": "Tencent Cloud DeepSeek-V4-Flash offline",
+      "status": "active",
+      "days_remaining": 6
+    },
+    {
+      "date": "2026-12-20",
+      "event": "iFlytek Spark X2.6 1B free token offer ends",
+      "status": "active",
+      "days_remaining": 16
+    },
+    {
+      "date": "2026-12-21",
+      "event": "Anthropic ANT inclusion into Nasdaq-100 effective at open",
+      "status": "active",
+      "days_remaining": 17
+    },
+    {
+      "date": "2026-12-24",
+      "event": "Zhipu GLM-5.3-Flash 50% discount ends (CODING PLAN)",
+      "status": "active",
+      "days_remaining": 20
+    },
+    {
+      "date": "2026-12-30",
+      "event": "Kingsoft Cloud kimi-k2.7-code series service stops 18:00",
+      "status": "active",
+      "days_remaining": 26
+    },
+    {
+      "date": "2026-12-31",
+      "event": "Kimi K2 series fully offline by end of December",
+      "status": "active",
+      "days_remaining": 27
     }
   ],
   "latest_news": [
+    {
+      "date": "2026-12-04",
+      "head": "Pricing aggregator 12/4 snapshots lay out subscription-to-token folded costs.",
+      "detail": "Volcengine Ultra CNY999/mo (500M tokens, 9 models, 95% cache ratio, DeepSeek-V4.1-Flash ~CNY64 per million); SCNet Coding Plan Lite CNY20/Pro CNY100 (MiniMax-M2.5); Tencent Coding Plan Lite CNY40/Pro CNY200, Token Plan Lite CNY39 (35M tokens)/Standard CNY99 (100M); Zhipu GLM Coding Lite CNY118 (Pro CNY538/Max CNY1078, annual 7x discount ~CNY82.6/mo; 12/4 brief lists Max CNY1018 as a second figure). Folded prices mostly above official pay-as-you-go — subscription buys quota certainty and concurrency, not a unit-price discount."
+    },
+    {
+      "date": "2026-12-04",
+      "head": "WhenReset radar at 12/4 14:49 quantifies reset cadence for the first time: Codex median ~2 days, Gemini 3 days, Grok 24 days, Claude 90 days.",
+      "detail": "OpenAI Codex 0d23h since last global reset (most recent 12/3 15:47 \"ChatGPT 4th anniversary delayed reset\"), 2 resets / 3 card grants in 30 days, median gap ~2 days. Anthropic Claude banked reset 90 days since last global reset, 0 resets / 2 grants in 30 days. xAI Grok global direct reset 24 days. Google Gemini/Antigravity global direct reset 3 days, 7 resets in 30 days. Global/scoped resets and reset cards do not equal an individual quota refill."
+    },
+    {
+      "date": "2026-12-04",
+      "head": "Alibaba Bailian Token Plan combo bundles and night-discount details published.",
+      "detail": "Four tiers: Lite first-purchase CNY19.5/20k, Essential CNY39.5/45k, Standard CNY139/80k, Pro CNY312/200k credits. AI coding bundle (Token Plan + Qoder CN) CNY44.40/64.40/308; Agent bundle (+ lightweight server OpenClaw image) CNY89.50/209. Coupons 199-35 / 99-15 / 20-10 valid 14 days. Night 22:00-08:00 personal: qwen3.8-max/flash 4x credits, deepseek-v4-pro/v4.1-flash 5x; team DeepSeek 5x, to 12/31, auto-applied. Caveat: usually only one promotion type per order; coupons and bundles are mutually exclusive; night discount lowers credit burn rate, not the subscription fee."
+    },
+    {
+      "date": "2026-12-04",
+      "head": "12/4 daily brief (286 items, list prices flat for a 45th day): theme is channel completion plus sunset countdown.",
+      "detail": "AtomGit AtomCode CodingPlan daily limited free slots (third-party: Lite 1000/day-30d at 800 req/5h on DeepSeek-V4-Flash+Qwen3-VL; Pro trial 100/day-7d on GLM-5.2; Pro long-term 100/day-30d via merged PR); ZCode nightly pack also logged. Kimi K2 series confirmed fully offline by end of December, Kingsoft Cloud stopping kimi-k2.7-code first at 12/30 18:00. New deadlines: 12/20 iFlytek 1B, 12/30 18:00 Kingsoft K2 sunset. Lowest paid tier stays Qianfan Mini CNY4.9; next Tencent Coding Plan Lite CNY7.9 first month."
+    },
+    {
+      "date": "2026-12-04",
+      "head": "Three-vendor 12/4 cross-check: the $20 anchor holds across ChatGPT, Claude and Gemini, but what $20 buys has been completely rebuilt.",
+      "detail": "Claude added Ultra at $200 (10x Pro weekly, no 5h limit for verified accounts, $200/mo API credits) above Max $100; ChatGPT Pro splits into $100/$200/$500 with API credits equal to tier price and no 5h limit; Google AI Ultra splits into $99.99 (5x) and $199.99 (20x). Plus chat moved to GPT-6.2 Sol on 11/23; Google made Gemini Tasks free in 190 countries 12/3 and OpenAI started rolling Dots to Plus 12/2; free tiers widened (ChatGPT Free unlimited text GPT-6, Gemini Free includes Hydrogen, Claude Free adds memory/web search/file creation)."
+    },
+    {
+      "date": "2026-12-04",
+      "head": "Zhipu opened a standard pay-as-you-go API for GLM-5.4 on 12/2, ending the model’s subscription-only exclusivity.",
+      "detail": "BigModel price: input CNY8 / output CNY28 / cache-hit CNY2 / cache-create CNY8 per million, exactly matching GLM-5.3; 1M context with text/image/video/file input. Subscription side unchanged: 4.6 in / 1.1 cached / 16 out credits per 10k inside Coding Plan, 1.5x weekly quota, up to 200 tok/s. GLM-5.3-Flash 50%-off activity confirmed extended to 12/24 (1.15/0.28/4 per 10k). No official inference benchmarks or weights released yet."
+    },
+    {
+      "date": "2026-12-04",
+      "head": "Anthropic ANT closed 12/3 at $121.04 (+8.28%), an all-time high, and Nasdaq officially announced fast-track inclusion into the Nasdaq-100 effective 12/21 open.",
+      "detail": "Intraday high $123.20 on $21.4B turnover; +45.8% vs $83 IPO price and +64% vs the 11/25 low of $73.85. Annual reconstitution list to be published 12/11 after close, making 12/11 (Russell 1000) and 12/21 (Nasdaq-100) two passive-buy nodes. 15-analyst mean target $140.79 (range $90-$300). Claude API and subscription prices have not changed a line since the 11/19 listing."
+    },
     {
       "date": "2026-12-03",
       "head": "OpenAI ran a global usage reset on 12/2 but the refill did not undo the GPT-6.2 billing fix: a fixed allowance now covers ~71% (Astra) / 80% (Sol) of prior work.",
@@ -11057,6 +11169,10 @@
     {
       "date": "2026-12-02",
       "trend": "The strongest model is no longer the best value, and the price list now says so. Gemini 4 Carbon is dearer than Neon (USD 4/20 vs 3/15) while losing 8 of 10 shared benchmarks and costing 32% more per task; the Value Division drops Carbon #16 to #31 while Neon rises #27 to #25 without changing price. This is the cleanest documented case of a frontier tier being undercut by a mid tier on both price and benchmarks, and it is produced entirely by an intro-price expiry. Combined with OpenAI's undisclosed absolute token pool, the practical takeaway for coding agents is: default to the mid tier (Neon / Sol / MAI Code 2 Flash / GLM-5.3-Flash) and reserve the frontier tier for long-horizon tasks that actually need it."
+    },
+    {
+      "date": "2026-12-04",
+      "trend": "The price of a company and the price of its models have fully decoupled, and judging a subscription now needs a reset-cadence table alongside the price list. On 12/3 Anthropic shares jumped 8.28% to an all-time high $121.04 and Nasdaq announced fast-track Nasdaq-100 inclusion effective 12/21, while Claude API and subscription prices have not moved a line since listing; Zhipu opened a standard pay-as-you-go API for GLM-5.4 at CNY8/CNY28 (matching 5.3), ending flagship subscription-only exclusivity, while Kimi K2 was confirmed fully offline by end-December. Three rules: (1) treat capital events as non-price signals; (2) check whether a pay-as-you-go channel exists as a retreat anchor; (3) read reset cadence — Codex median 2 days, Gemini 3, Grok 24, Claude 90 — since how often the meter zeroes matters more than the nominal size. All three $20 anchors held but their contents were rebuilt (Claude Ultra $200, ChatGPT Pro three tiers, Google AI Ultra two tiers, Gemini Tasks/Dots into $20)."
     }
   ]
 }
