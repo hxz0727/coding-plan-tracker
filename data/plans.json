@@ -1,10 +1,25 @@
 {
   "meta": {
     "title": "AI Coding Plan & Token Plan Tracker",
-    "updated": "2026-12-04",
+    "updated": "2026-12-07",
     "cadence": "Daily 09:05",
     "currency": "USD unless noted",
     "sources": [
+      {
+        "date": "2026-12-07",
+        "items": [
+          "AI模型优惠速报 12/7 凌晨档 301 条（横盘第48天；ZCode周末包09:00作废、火山glm-5.4系数3.6今晚23:59收官、腾讯Hy4 preview下线、MiniMax社区两轮月卡、DeepSeek峰价恢复）",
+          "coding-plan.org / 华军软件园 12/4-12/5：MiniMax M Plan四档 ¥49/119/469/1299（Scale 33× Go、全模型仅周额度、取消5h限额），年付¥490/1190/4690/12990；M4 2.74T/1M、API $0.80/$3.10/缓存$0.05、国内¥5/¥20/¥0.3",
+          "saibodan 12/6：火山glm-5.4活动实际自11/23（非11/25）、kimi-k3.1-pro结束2027-01-31、智谱GLM Coding Plan官网现价94.4/430.4/862.4与每5h/周积分上限",
+          "Yahoo Finance / Beating The Bull / INDmoney 12/5-12/6：ANT 12/4收$126.00(+4.10%)、高$128.27、较$83发行+51.8%、12/15解禁3.03亿股、JPM估$127亿买盘、公允$76.84/14家均价$138.93、EU AI法案程序",
+          "模真真 / OpenAI社区 12/5：Pro 100/500 Work+Codex翻倍+Luna Reserve、共池切换后-26%额度计量bug个案对照",
+          "whichaicoder.com / leanopstech.com 12/5：Copilot 12/14六模型替换价全表、MAI-Code-1.1-Flash 12/18退役",
+          "thefuturepedia 12/5：Cursor→Grok Build 12/7 @Cursor→@Build、Grok计划$8/30/100/200",
+          "agenticindex.io / whichaicoder.com 12/5：Antigravity 500万周活、12/4远程Agent更新、12/5仅Gemini全员重置",
+          "阿里云开发者社区1794757/1794776：百炼三套额度体系与抵扣顺序、团队尊享席位¥1,398",
+          "allagent.wiki / 华军软件园 12/4：Kimi for Science 12/8截止、K2全系12月底下线、Qwen4-35B-A3B托管12/4起100万免费token/90天"
+        ]
+      },
       {
         "date": "2026-12-04",
         "items": [
@@ -4350,6 +4365,54 @@
           "credits": "Lovable and Bolt also state numbers; 7 others publish no fixed allowance"
         }
       ]
+    },
+    {
+      "name": "MiniMax M Plan (four tiers, Scale added 12/4)",
+      "owner": "MiniMax",
+      "billing": "Go CNY49 / Explore CNY119 / Build CNY469 / Scale CNY1299 per month; annual CNY490/1190/4690/12990 (pay 10 months)",
+      "plans": [
+        {
+          "name": "Go",
+          "price": "CNY49/mo"
+        },
+        {
+          "name": "Explore",
+          "price": "CNY119/mo"
+        },
+        {
+          "name": "Build",
+          "price": "CNY469/mo"
+        },
+        {
+          "name": "Scale",
+          "price": "CNY1299/mo; 33x Go, all models weekly-only quota, no 5h rolling limit"
+        }
+      ],
+      "note": "All tiers include M4, M3.1 Flash, H3 Image and audio; Explore+ adds H3 Image Highspeed and H3 video. Off-peak 23:00-09:00 language models deduct at 0.5x subscription quota. Subscription key and pay-as-you-go API key are separate; legacy Token Plan closed to new sales, team plan new purchases paused. Community: 100 Go monthly-card lottery (12/7 11:30) + 10 Build card征集 (12/8 12:00)."
+    },
+    {
+      "name": "MiniMax M4 (API, 12/3)",
+      "owner": "MiniMax",
+      "billing": "USD 0.80 input / 3.10 output / 0.05 cache-read per million; CNY 5 input / 20 output / 0.3 cache-read",
+      "note": "2.74T total params, 1M context, designed for domestic chips. Weights still \"coming soon\" as of 12/5, license unpublished; cyber capabilities weakened in public release with separate Cyber edition for vetted researchers."
+    },
+    {
+      "name": "Qwen4 open-source qwen4-35b-a3b hosted free tier (12/4)",
+      "owner": "Alibaba Qwen Cloud",
+      "billing": "1,000,000 free tokens for new accounts, 90 days (from 12/4 to early March 2027); Apache 2.0 weights self-hosted with no quota/expiry",
+      "note": "Hosted model ID qwen4-35b-a3b. Local 3-bit quant ~18GB, 4-bit 21-25GB RAM."
+    },
+    {
+      "name": "Kimi for Science (research credits, 12/8 first batch)",
+      "owner": "Moonshot AI",
+      "billing": "Credits for model usage, not cash funding; amounts set by review; k3.1-pro and k3 batch inference at 60% of standard price",
+      "note": "Application deadline 12/8. K2 series (k2.7-code/highspeed, k2.6) closed to new users 10/31 and fully retired end of December; Kingsoft Cloud stops 12/30 18:00. Hosted endpoint locks temperature 1.0 / top_p 0.95."
+    },
+    {
+      "name": "Grok Build (formerly Cursor; @Cursor→@Build 12/7)",
+      "owner": "xAI / SpaceX",
+      "billing": "New customers: Grok Free / Plus USD8 / Premium USD30 / Super USD100 / Ultra USD200 per month; legacy Cursor Pro USD20 / Pro+ USD60 / Ultra USD200 retained",
+      "note": "From 12/7 the @Cursor tag in GitHub/Slack/Linear becomes @Build. Switching from legacy Cursor plan to Grok plan is irreversible. Cloud agents from Premium; third-party models billed separately on Premium+."
     }
   ],
   "model_token_prices_per_MTok": [
@@ -5159,6 +5222,18 @@
       "api_price_published": "2026-11-23",
       "date": "2026-12-04",
       "note": "Qiniu Cloud 12/1: PAYG same price at six platforms; GLM Coding Plan (continuous monthly Lite CNY 94.4 / Pro 430.4 / Max 862.4) folds unit cost to ~CNY 0.15-0.30 per million at 95% cache hit; coefficients 4.6 in / 1.1 cached / 16 out, off-peak 50%; Lite ~310M-630M tokens/month. Two competing coefficient sets with 11/26 official 6.9/1.7/16 not reconciled; Standalone PAYG API opened 12/2 at CNY8 in / CNY28 out / CNY2 cache-hit / CNY8 cache-create (same as GLM-5.3) — see separate GLM-5.4 PAYG entry price on most platforms (subscription only)."
+    },
+    {
+      "model": "MiniMax M4 (pay-as-you-go, 12/3)",
+      "api_price_published": "2026-12-03",
+      "date": "2026-12-07",
+      "note": "USD 0.80 input / 3.10 output / 0.05 cache-read per million; CNY 5 input / 20 output / 0.3 cache-read. 2.74T total params, 1M context, designed for domestic chips. Weights \"coming soon\" as of 12/5, license unpublished."
+    },
+    {
+      "model": "Copilot 12/14 deprecation replacement prices (per million)",
+      "api_price_published": "2026-11-13",
+      "date": "2026-12-07",
+      "note": "Fable5->Fable5.2 USD8/0.20/40 (-20%); Haiku4.5->Haiku5.5 USD0.10/0.01/0.50 <=100K (-90%), >100K USD0.50/0.05/2.50; Gemini3.8Flash->Gemini4Hydrogen USD1.50/0.075/7.50 (2x); Argon->Carbon USD4/0.20/20 (2x old promo); Grok4.6->4.7 same USD2/0.50/6; KimiK3 replacement unannounced. MAI-Code-1.1-Flash->MAI Code 2 Flash USD0.05/0.005/0.25 promo (12/18, -75%, USD0.10/0.01/0.50 after 2027-05-17)."
     }
   ],
   "upcoming_deadlines": [
@@ -7939,6 +8014,78 @@
       "event": "Kimi K2 series fully offline by end of December",
       "status": "active",
       "days_remaining": 27
+    },
+    {
+      "date": "2026-12-07",
+      "event": "MiniMax Go monthly-card lottery ends 11:30; Volcano volcano glm-5.4 deduction coefficient 3.6 ends 23:59; Tencent Cloud Hy4 preview offline; ZCode 100M GLM-5.4 weekend pack void 09:00",
+      "status": "active",
+      "days_remaining": 0
+    },
+    {
+      "date": "2026-12-08",
+      "event": "Kimi for Science first batch deadline; MiniMax Build monthly-card征集 ends 12:00",
+      "status": "active",
+      "days_remaining": 1
+    },
+    {
+      "date": "2026-12-09",
+      "event": "Wuwen AI redemption codes cleared",
+      "status": "active",
+      "days_remaining": 2
+    },
+    {
+      "date": "2026-12-10",
+      "event": "Tencent Cloud DeepSeek-V4-Flash offline",
+      "status": "active",
+      "days_remaining": 3
+    },
+    {
+      "date": "2026-12-11",
+      "event": "OpenAI API six snapshots retired (gpt-5 incl mini/nano/pro, o3 incl o3-pro); Custom GPTs migration; API fine-tuning new jobs early deadline; Russell 1000 adjustment announced after close",
+      "status": "active",
+      "days_remaining": 4
+    },
+    {
+      "date": "2026-12-14",
+      "event": "GitHub Copilot retires six models (Fable5, Haiku4.5, Gemini3.8Flash, Gemini4Argon, Grok4.6, KimiK3)",
+      "status": "active",
+      "days_remaining": 7
+    },
+    {
+      "date": "2026-12-15",
+      "event": "ANT first lock-up release up to 303M shares; Siliconflow Xing4.1-Preview free window ends; Tencent Cloud K3.1-Pro 10% off ends",
+      "status": "active",
+      "days_remaining": 8
+    },
+    {
+      "date": "2026-12-18",
+      "event": "GitHub Copilot retires MAI-Code-1.1-Flash (replacement MAI Code 2 Flash)",
+      "status": "active",
+      "days_remaining": 11
+    },
+    {
+      "date": "2026-12-20",
+      "event": "iFlytek 1B tokens giveaway ends",
+      "status": "active",
+      "days_remaining": 13
+    },
+    {
+      "date": "2026-12-21",
+      "event": "Qianfan Double-12 ends; ANT joins Nasdaq-100 before open",
+      "status": "active",
+      "days_remaining": 14
+    },
+    {
+      "date": "2026-12-24",
+      "event": "Zhipu GLM-5.3-Flash 50% discount ends",
+      "status": "active",
+      "days_remaining": 17
+    },
+    {
+      "date": "2026-12-30",
+      "event": "Kingsoft Cloud kimi-k2.7-code service stops 18:00",
+      "status": "active",
+      "days_remaining": 23
     }
   ],
   "latest_news": [
@@ -10614,6 +10761,51 @@
       "date": "2026-12-02",
       "head": "Year-end selection reviews fix the 2026-12 price ladder across three families",
       "detail": "cnblogs / juejin year-end reviews: GPT-6.2 Astra USD 8/40 and Sol USD 2/10 (2x above 272K), Fable 5.2 USD 8/40, Opus 5.5 USD 4/20, Sonnet 5.5 USD 2/10, Carbon USD 4/20, Hydrogen USD 1.50/7.50, 3.8 Flash USD 0.75/3.75 through 12/31. Claude Code version line: v2.1.317 (11/3) adds /schedule cloud tasks and pre-send email confirmation; Haiku 5.5 default since 2.1.293, Sonnet 5.5 default since 2.1.284."
+    },
+    {
+      "date": "2026-12-07",
+      "head": "Weekend giveaways close in a triple window; MiniMax expands M Plan to four tiers with Scale CNY1299",
+      "detail": "12/7: ZCode 100M GLM-5.4 weekend pack void 09:00; Volcano glm-5.4 coefficient 3.6 ends 23:59 (actually started 11/23, not 11/25 per saibodan 12/6 correction); Tencent Hy4 preview offline. MiniMax M Plan adds Scale CNY1299/mo (33x Go, weekly-only, no 5h limit) alongside Go/Explore/Build CNY49/119/469, plus community monthly-card lottery and征集."
+    },
+    {
+      "date": "2026-12-04",
+      "head": "ANT closes $126.00 all-time high, +51.8% above $83 IPO price",
+      "detail": "12/4 open $120.52, high $128.27 (52-week high), low $111.52, close $126.00 (+4.10%), volume 188.5M; 7-day +52.19% from $82.79. Nasdaq-100 inclusion 12/21 (JPM est $12.7B index buying) after Russell 1000 12/11; first lock-up release 12/15 up to 303M shares. Beating The Bull fair value $76.84 Watchlist; 14-analyst average $138.93. API/subscription prices unchanged since 11/19."
+    },
+    {
+      "date": "2026-12-05",
+      "head": "OpenAI doubles Pro 100/500 Work-Codex usage, adds Luna Reserve; community reports one-off -26% metering bug",
+      "detail": "12/5 official: Pro $100 and $500 Work/Codex usage doubled (Pro $200 aligned, Plus unchanged); Luna Reserve (GPT-5.6 fallback) enabled for selected Plus/Pro. Community case: after Google Play billing switch and double reset, 67 requests/10.36M input tokens window dropped weekly quota -26%, while next day 948 requests/138.5M input tokens dropped only -5% - a one-off server-side counting bug. Absolute token totals still unpublished."
+    },
+    {
+      "date": "2026-12-05",
+      "head": "Antigravity hits 5M weekly actives, resets Gemini quota again after major remote-agent update",
+      "detail": "12/4 ~17:03 PT: cloud sandbox terminal+Git, setup scripts, 80+ plugins, browser use, uploaded skills, hourly/daily/weekly scheduled automations, /swarm; credentials kept outside sandbox. 12/5 14:05 PT Varun Mohan: 5M weekly actives + Gemini-only global reset (no mention of Claude, no word on next weekly reset). Prices unchanged: Free $0 / AI Pro $19.99 / Ultra $99.99(5x) / $199.99(20x), Gemini Enterprise from $30/seat."
+    },
+    {
+      "date": "2026-12-05",
+      "head": "Copilot 12/14 deprecation replacement price table surfaces; two Gemini swaps double the price",
+      "detail": "12/14: Fable5->Fable5.2 $8/0.20/40 (-20%), Haiku4.5->Haiku5.5 $0.10/0.01/0.50 <=100K (-90%, >100K $0.50/0.05/2.50), Gemini3.8Flash->Hydrogen $1.50/0.075/7.50 (2x), Argon->Carbon $4/0.20/20 (2x old promo), Grok4.6->4.7 same, KimiK3 unannounced. MAI-Code-1.1-Flash 12/18->MAI Code 2 Flash $0.05/0.005/0.25 promo (-75%). Business/Enterprise admins must manually enable Fable 5.2."
+    },
+    {
+      "date": "2026-12-07",
+      "head": "Cursor to Grok Build rebrand takes effect: @Cursor becomes @Build",
+      "detail": "From 12/7 the @Cursor tag in GitHub/Slack/Linear becomes @Build. New customers buy Grok plans Free/Plus $8/Premium $30/Super $100/Ultra $200; legacy Cursor Pro $20/Pro+ $60/Ultra $200 retained but switching to Grok is irreversible. Cloud agents from Premium; third-party models billed separately on Premium+."
+    },
+    {
+      "date": "2026-12-04",
+      "head": "Alibaba BaiLian Double-12 guide clarifies three quota systems and deduction order",
+      "detail": "Deduction order: free allowance -> resource pack/savings plan -> Token Plan quota -> pay-as-you-go. Individual tiers Lite CNY39 (new CNY19.5)/20k, Essential CNY79/45k, Standard CNY139/80k, Pro CNY312/20k credits; add-on CNY100/20k, 7-day rolling limit, no carryover. Team seats standard CNY150/25k, senior CNY550/100k, premium CNY1398/250k (CNY1298 vs CNY1398 two sources). Night 22:00-08:00 Qwen 4折 / DeepSeek 5折."
+    },
+    {
+      "date": "2026-12-04",
+      "head": "Kimi for Science deadline 12/8; K2 fully retires end of December; Qwen4 open-source free tier",
+      "detail": "Kimi for Science research credits deadline 12/8 (credits are model usage, not cash; k3.1-pro and k3 batch at 60% standard). K2 series closed to new users 10/31, fully offline end of December, Kingsoft Cloud 12/30 18:00; endpoint locks temperature 1.0/top_p 0.95. Qwen4-35b-a3b hosted on Qwen Cloud: 1M free tokens for new accounts, 90 days from 12/4; Apache 2.0 weights local no quota."
+    },
+    {
+      "date": "2026-12-04",
+      "head": "EU AI Act proceedings reported against Anthropic and OpenAI; OpenAI Q4 revenue shortfall rumor",
+      "detail": "12/4 reports: European Commission preparing formal proceedings over agent incidents during testing, fines up to ~3% of global turnover (Commission says only information requests sent). Separately, OpenAI reported tracking ~20% below Q4 revenue plan (unconfirmed by OpenAI). Neither changed API/subscription list prices."
     }
   ],
   "trends": [
@@ -11173,6 +11365,10 @@
     {
       "date": "2026-12-04",
       "trend": "The price of a company and the price of its models have fully decoupled, and judging a subscription now needs a reset-cadence table alongside the price list. On 12/3 Anthropic shares jumped 8.28% to an all-time high $121.04 and Nasdaq announced fast-track Nasdaq-100 inclusion effective 12/21, while Claude API and subscription prices have not moved a line since listing; Zhipu opened a standard pay-as-you-go API for GLM-5.4 at CNY8/CNY28 (matching 5.3), ending flagship subscription-only exclusivity, while Kimi K2 was confirmed fully offline by end-December. Three rules: (1) treat capital events as non-price signals; (2) check whether a pay-as-you-go channel exists as a retreat anchor; (3) read reset cadence — Codex median 2 days, Gemini 3, Grok 24, Claude 90 — since how often the meter zeroes matters more than the nominal size. All three $20 anchors held but their contents were rebuilt (Claude Ultra $200, ChatGPT Pro three tiers, Google AI Ultra two tiers, Gemini Tasks/Dots into $20)."
+    },
+    {
+      "date": "2026-12-07",
+      "trend": "When the price list is frozen, competition shifts to the timing of expiries and the certainty of the top tier. On 12/7 three giveaways closed in a single morning (ZCode 100M weekend pack 09:00, Volcano glm-5.4 coefficient 3.6 23:59, Tencent Hy4 preview offline) plus Monday DeepSeek peak pricing resumed, while the main price list stayed untouched; the only list-price move was MiniMax adding a fourth M Plan tier (Scale CNY1299/mo, 33x Go, weekly-only, no 5h limit) and two rounds of community monthly cards. Actionable: (1) redraw the comparison table by expiry time - the glm-5.4 coefficient actually started 11/23 not 11/25, so check official activity date columns; (2) separate what extra top-tier spend buys - Scale buys \"not being interrupted by a 5h limit,\" which never appears in a per-million-token table but determines whether long agent runs finish; (3) treat capital news as non-price signal - ANT +52% in 7 days and 12/15 lock-up release do not change Claude list prices, while the 12/5 OpenAI -26% metering bug shows the bill is changed by denominators and counting rules, not headlines."
     }
   ]
 }
