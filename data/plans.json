@@ -1,10 +1,22 @@
 {
  "meta": {
   "title": "AI Coding Plan & Token Plan Tracker",
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "cadence": "Daily 09:05",
   "currency": "USD unless noted",
   "sources": [
+   {
+    "date": "2026-12-10",
+    "items": [
+     "公众号「AI 模型优惠速报」12/10 凌晨档 303 条（按量价横盘第 51 天、近 24h 零新上线官方活动：腾讯云 DeepSeek-V4-Flash 原厂直供 12-10 00:00 正式下线、旧 ID 未迁移报错；合肥高新星火卡 12-10 申领截止；补录两条持续折扣——火山方舟 minimax-m4 Coding Plan 8 折系数 1.6 至 12-21、腾讯云 Token Plan 13 模型新一轮 6.5 折 K3.1-Pro 9 折→6.5 折至 12-15 12:00）",
+     "火山方舟官方 Agent/Coding Plan 折扣文档 12-10 核验：minimax-m4 12-08 00:00 至 12-21 23:59:59 系数 1.6（现有系数 2 基础上 8 折）、到点自动生效；kimi-k3.1-pro 系数 7→3.5 五折配额 200% 至 2027-01-31；kimi-k2.8-preview 系数 8→4.8 六折转长期；glm-5.4 Coding Plan 侧延期至 2027-01-31 与 Agent Plan 侧系数 3.6 已收官并存",
+     "火山方舟 Agent Plan 个人版 ¥40/2万 · ¥200/10万 · ¥500/25万 · ¥1,000/50万 AFP；企业版 Team ¥240/1,200/3,000/6,000（2 席起、每席 4/20/50/100 万 AFP、Max 支持视频）；邀请首订 Small/Medium 额外 9.5 折至 12-31",
+     "OpenAI 官方定价页 / help.openai.com 12/9 复核：Codex Free/$8/$20/$100·200·500/Business $25 seat；GPT-6.2 Sol $2/$0.10/$10、Astra $8/$0.40/$40；Plus 每 5h 估算 Sol 17-180、Astra 6-50、Luna 350-3000；Pro 无 5h 限额；网页/iOS/Google Play 三渠道账单独立",
+     "aiplantracker / aiplandiff / aipricing.guru / aipricecompare / aipricecompare 12/9：Claude Free/$20(年付$200)/$100(5x+$100 API credits)/$200(10x 无5h+$200 API)、Fable 5.2 仅 Max/Ultra ≤50% 周额度、Sonnet 4.6 12/8 退 chat/Cowork 模型选择器；Gemini $4.99/$19.99/$99.99–199.99、Carbon $4/$20、Neon $3/$15、Hydrogen $1.5/$7.5",
+     "新浪财经 / 东方财富 / Investing.com / 历史行情 12/9：ANT 收 $118.47(+1.43%)、盘中高 $121.55/低 $114.36、11/19→12/9 区间 +42.73%、52 周高 $128.27(12/4)/低 $73.85(11/25)、市值约 $1.54–1.58 万亿、Q3 营收 $169.56 亿(+1,126.92%)/净亏 $232.91 亿；12/15 解禁 3.03 亿股、12/21 纳入 Nasdaq-100（NDX 12/9 收 26,852.44 +0.60%）",
+     "速报订阅套餐表 12/10：百度千帆老客首次续费 6 折 Lite 39/Standard 69.9/Pro 139.9/Max 459.9（加赠 74%、至 12-21）；智谱 GLM Coding Plan 官网月付 8 折 94.4/430.4/862.4（官网未写结束时间）；Qoder CN 新客 19.9 含 2,000 Credits 至 12-31；Qwen3.8-Max 夜间 4 折 22:00–08:00 至 12-31；MiniMax M Plan 23:00–09:00 0.5× 扣；阶跃 step-5-preview Model Lab 长期免费并发 1；阿里 decision-model-preview 免费至 12-14 下线"
+    ]
+   },
    {
     "date": "2026-12-09",
     "items": [
@@ -4475,6 +4487,36 @@
    "owner": "ByteDance Volcengine",
    "billing": "Coding Plan side: glm-5.4 discount extended to 2027-01-31 (unit price unpublished). Agent Plan side: coefficient 3.6 closed 12/07 23:59",
    "note": "Two official documents give two different end dates for the same model. Treat the console's live display as authoritative. Verified 12/08 against the official discount doc."
+  },
+  {
+   "name": "Volcengine Ark minimax-m4 Coding Plan discount (12/10 backfill)",
+   "owner": "Volcengine Ark",
+   "billing": "subscription coding-plan discount: coefficient 1.6 = 8折 on existing coefficient 2, 2026-12-08 00:00 to 2026-12-21 23:59:59, auto-applied no application needed; third-party 12/9 verified",
+   "note": "Backfilled 12/10 as a still-running activity that was previously missing; calls inside coding tools classified under code-programming; console-displayed value authoritative."
+  },
+  {
+   "name": "Volcengine Ark Agent Plan full tier table (12/10)",
+   "owner": "Volcengine Ark",
+   "billing": "individual Small CNY40/20k AFP, Medium CNY200/100k, Large CNY500/250k, Max CNY1,000/500k; enterprise Team CNY240/1,200/3,000/6,000, 2-seat minimum, per-seat 40k/200k/500k/1M AFP, Team Max supports video",
+   "note": "First paired capture of absolute AFP values and per-seat folding; invite first-order Small/Medium extra 5% off to 12-31 (72h, no re-use for invite-code creators); individual and enterprise invite entries independent."
+  },
+  {
+   "name": "Tencent Cloud Token Plan 13-model 6.5折 (12/10 backfill)",
+   "owner": "Tencent Cloud",
+   "billing": "new round 6.5折 on 13 models; kimi-k3.1-pro reduced from prior 9折 to 6.5折, ends 2026-12-15 12:00; general tiers CNY39/99/299/599, Hy activity CNY28/78/238/468",
+   "note": "Backfilled 12/10; kimi-k3.1-pro discount deepens rather than expiring — rare move by Tencent during flat-price period."
+  },
+  {
+   "name": "Anthropic Claude pricing 12/9 recheck (Fable 5.2 / Sonnet 4.6 selector)",
+   "owner": "Anthropic",
+   "billing": "Free $0 / Pro $20 (annual $200, ~$17/mo) / Max $100 (5x Pro + $100/mo API credits) / Ultra $200 (10x weekly, no 5h for verified accounts, $200 API credits); Fable 5.2 only in Max/Ultra (<=50% weekly)",
+   "note": "Sonnet 4.6 left chat and Cowork model selector on 12/8 (Claude Code/API unaffected); three billing channels (Stripe web/iOS/Google Play) are independent — cancel old auto-renew before switching."
+  },
+  {
+   "name": "StepFun step-5-preview / Alibaba decision-model-preview free tier (12/10)",
+   "owner": "StepFun / Alibaba Cloud",
+   "billing": "StepFun step-5-preview: Model Lab long-term free, concurrency 1 (reasoning/math); Alibaba decision-model-preview: free, no Credits consumed, decision-scenario dedicated, third-party 12/6 flags 12-14 retirement; Zhipu GLM-Z1-Flash returns to free tier",
+   "note": "step-5-preview marked 'long-term' but concurrency 1 — low-frequency reasoning only; decision-model-preview retirement subject to official announcement."
   }
  ],
  "model_token_prices_per_MTok": [
@@ -5314,6 +5356,24 @@
    "api_price_published": "2026-12-09",
    "date": "2026-12-09",
    "note": "CNY39/780, CNY99/1980, CNY299/5980, CNY599/11980 credits per month. Hy promo tiers CNY28/560, CNY78/1560, CNY238/4760, CNY468/9360. Credits are not tokens."
+  },
+  {
+   "model": "Volcengine minimax-m4 (Coding Plan 8折, 12/10 backfill)",
+   "api_price_published": "2026-12-08",
+   "date": "2026-12-10",
+   "note": "Subscription-side discount: coefficient 1.6 = 8折 on existing coefficient 2, 2026-12-08 00:00 to 2026-12-21 23:59:59, auto-applied. Standalone API price not published here. Third-party 12/9 verified same terms; console-displayed value authoritative."
+  },
+  {
+   "model": "Volcengine kimi-k3.1-pro / kimi-k2.8-preview coefficients (12/10)",
+   "api_price_published": "2026-10-24",
+   "date": "2026-12-10",
+   "note": "kimi-k3.1-pro: coefficient 7->3.5 (5折), quota 200%, 2026-10-24 to 2027-01-31, Small-tier folded estimate; kimi-k2.8-preview: coefficient 8->4.8 (6折) moved to 'long-term, ongoing'."
+  },
+  {
+   "model": "Claude / Codex / Gemini 12/9 list-price recheck",
+   "api_price_published": "2026-12-09",
+   "date": "2026-12-10",
+   "note": "Subscriptions unchanged: Claude Free/$20/$100/$200; Codex Free/$8/$20/$100·200·500/Business $25; Gemini $4.99/$19.99/$99.99–199.99. API: GPT-6.2 Sol $2/$0.10/$10, Astra $8/$0.40/$40; Gemini Carbon $4/$20, Neon $3/$15, Hydrogen $1.5/$7.5. $20 anchor unchanged across all three."
   }
  ],
  "upcoming_deadlines": [
@@ -8214,6 +8274,84 @@
    "event": "Volcengine kimi-k3.1-pro coefficient 7 / 50% off ends",
    "status": "active",
    "days_remaining": 53
+  },
+  {
+   "date": "2026-12-10",
+   "event": "Tencent Cloud DeepSeek-V4-Flash OEM direct supply formally offline 00:00 (old model ID errors if not migrated)",
+   "status": "executed",
+   "days_remaining": "0"
+  },
+  {
+   "date": "2026-12-10",
+   "event": "Hefei Gaoxin Xinghuo card application deadline (removed from campus plan table)",
+   "status": "executed",
+   "days_remaining": "0"
+  },
+  {
+   "date": "2026-12-11",
+   "event": "OpenAI six snapshots retirement (gpt-5 incl mini/nano/pro, o3 incl o3-pro -> gpt-6.1-sol/terra/luna) + Custom GPTs migration + fine-tuning new-creation early cutoff",
+   "status": "scheduled",
+   "days_remaining": "1"
+  },
+  {
+   "date": "2026-12-12",
+   "event": "Qoder CN MiniMax M4 5-day free window ends 24:00 (0 multiplier, daily reset no carryover, overage 0.16x)",
+   "status": "scheduled",
+   "days_remaining": "2"
+  },
+  {
+   "date": "2026-12-14",
+   "event": "Alibaba Qianfan decision-model-preview offline (third-party flag, pending official)",
+   "status": "scheduled",
+   "days_remaining": "4"
+  },
+  {
+   "date": "2026-12-15",
+   "event": "Tencent Cloud Token Plan 13-model 6.5折 ends 12:00 (kimi-k3.1-pro 9折->6.5折); also Xing4.1-Preview free window closes, Tianyi 1B coupon closes, SCNet flash sale ends",
+   "status": "scheduled",
+   "days_remaining": "5"
+  },
+  {
+   "date": "2026-12-15",
+   "event": "Anthropic ANT first lockup expiry up to 303M shares",
+   "status": "scheduled",
+   "days_remaining": "5"
+  },
+  {
+   "date": "2026-12-21",
+   "event": "Baidu Qianfan Double-12 ends; Anthropic ANT included in Nasdaq-100 before open",
+   "status": "scheduled",
+   "days_remaining": "11"
+  },
+  {
+   "date": "2026-12-24",
+   "event": "Zhipu GLM-5.3-Flash 50% discount ends",
+   "status": "scheduled",
+   "days_remaining": "14"
+  },
+  {
+   "date": "2026-12-30",
+   "event": "Kingsoft Cloud kimi-k2.7-code offline 18:00; Kimi K2 series full retirement end of month",
+   "status": "scheduled",
+   "days_remaining": "20"
+  },
+  {
+   "date": "2026-12-31",
+   "event": "Ten events same day incl. Gemini 3.8/3.6 Flash intro ends, Alibaba Token Plan new-user 5折, Tencent Hy4 credits 5折, Volcengine Agent Plan invite first-order",
+   "status": "scheduled",
+   "days_remaining": "21"
+  },
+  {
+   "date": "2027-01-01",
+   "event": "Gemini 3.8/3.6 Flash prices double",
+   "status": "scheduled",
+   "days_remaining": "22"
+  },
+  {
+   "date": "2027-01-31",
+   "event": "Volcengine glm-5.4 Coding Plan discount and kimi-k3.1-pro 5折 expire",
+   "status": "scheduled",
+   "days_remaining": "52"
   }
  ],
  "latest_news": [
@@ -10974,6 +11112,51 @@
    "date": "2026-12-05",
    "head": "Codex and Claude tier pricing aligned by third-party tracker; December shared pool confirmed",
    "detail": "Codex Go USD8 / Plus USD20 / Pro 100 USD100 / Pro 200 USD200 / Pro 500 USD500; Claude Pro USD20 / Max USD100 / Ultra USD200. Claude Fable 5.2 and GPT-6.2 Astra/Sol added 12/05 with Quick 2x and Ultrafast 6x consumption multipliers. From December, ChatGPT and Codex share one token-metered allowance on Plus/Pro/Business, Instant excluded."
+  },
+  {
+   "date": "2026-12-10",
+   "head": "Flat-price day 51: price list shrinks for second straight round as Tencent takes DeepSeek-V4-Flash offline and no new official activity launches.",
+   "detail": "WeChat daily speed report 303 items. Tencent Cloud DeepSeek-V4-Flash OEM direct supply formally offline 00:00 (套餐行保留只改时态; old model ID errors); Hefei Gaoxin Xinghuo card application closes. No new official activity in the last 24h. Official pay-as-you-go list prices flat for 51 days."
+  },
+  {
+   "date": "2026-12-10",
+   "head": "Two backfilled running discounts: Volcengine minimax-m4 8折 and Tencent Token Plan 13-model 6.5折.",
+   "detail": "Volcengine minimax-m4: coefficient 1.6 = 8折 on coefficient 2, 12-08 00:00 to 12-21 23:59:59, auto-applied, third-party 12/9 verified. Tencent Token Plan 13-model new round 6.5折, kimi-k3.1-pro cut from 9折 to 6.5折, ends 12-15 12:00 — a discount deepening rather than expiry."
+  },
+  {
+   "date": "2026-12-10",
+   "head": "Volcengine Agent Plan full individual + enterprise tier table captured with absolute AFP values.",
+   "detail": "Individual Small CNY40/20k AFP, Medium CNY200/100k, Large CNY500/250k, Max CNY1,000/500k. Enterprise Team CNY240/1,200/3,000/6,000, 2-seat minimum, per-seat 40k/200k/500k/1M AFP, Team Max supports video. Invite first-order Small/Medium extra 5% off to 12-31."
+  },
+  {
+   "date": "2026-12-10",
+   "head": "Volcengine coefficient panorama: kimi-k3.1-pro 0.7 to 2027-01-31, kimi-k2.8-preview 0.96 'long-term', glm-5.4 two-document split persists.",
+   "detail": "kimi-k3.1-pro coefficient 7->3.5 5折 quota 200% to 2027-01-31; kimi-k2.8-preview 8->4.8 6折 moved to long-term/ongoing; glm-5.4 Coding Plan side extended to 2027-01-31 while Agent Plan side coefficient 3.6 ended 12-07 23:59. Two documents, two conclusions, console display authoritative."
+  },
+  {
+   "date": "2026-12-10",
+   "head": "Three sub-CNY20 offers compared: Qianfan renewal 6折, Zhipu 8折 list price, Qoder CN new-user 19.9 — credit units not interchangeable.",
+   "detail": "Qianfan double-12 renewal 6折: Lite 39/Standard 69.9/Pro 139.9/Max 459.9 (+74% credits, to 12-21). Zhipu GLM Coding Plan list 118/538/1,078, monthly current 94.4/430.4/862.4 (~8折, no stated end). Qoder CN new-user 19.9 incl 2,000 Credits, +3,000 via 30-day check-in, +1,000 on renewal."
+  },
+  {
+   "date": "2026-12-10",
+   "head": "Three vendors' 12/9 pricing pages rechecked: USD20 anchor unchanged, changes are in entitlements and boundaries.",
+   "detail": "Claude Free/$20/$100(5x+$100 API)/$200(10x no 5h, $200 API); Fable 5.2 only Max/Ultra <=50% weekly; Sonnet 4.6 left chat/Cowork selector 12/8. Codex Free/$8/$20/$100·200·500/Business $25; Sol $2/$10, Astra $8/$40; Pro no 5h. Gemini $4.99/$19.99/$99.99–199.99; Carbon $4/$20, Neon $3/$15. Three billing channels independent."
+  },
+  {
+   "date": "2026-12-10",
+   "head": "ANT closes $118.47 (+1.43%) on 12/9, up 42.73% since 11/19; lockup expiry 12/15 and Nasdaq-100 inclusion 12/21 next.",
+   "detail": "12/7 $115.68(-8.19%), 12/8 $116.80(+0.97%), 12/9 $118.47(+1.43%), intraday high $121.55/low $114.36. 11/19->12/9 +42.73% (from $83.0). 52-week high $128.27(12/4), low $73.85(11/25). Market cap ~$1.54–1.58T. Q3 revenue $16.956B(+1,126.92%), net loss $2.3291B. First lockup up to 303M shares 12/15; Nasdaq-100 inclusion before open 12/21 (NDX 12/9 26,852.44 +0.60%). API and subscription prices unchanged."
+  },
+  {
+   "date": "2026-12-10",
+   "head": "Free tier additions: StepFun step-5-preview long-term free, Alibaba decision-model-preview off 12-14, Zhipu GLM-Z1-Flash returns.",
+   "detail": "step-5-preview Model Lab long-term free but concurrency 1 (reasoning/math); decision-model-preview free, no Credits, decision-scenario, third-party flags 12-14 retirement; Zhipu GLM-Z1-Flash returns to free unlimited tier."
+  },
+  {
+   "date": "2026-12-10",
+   "head": "Time-of-day discount map: MiniMax 0.5x night, Qoder Qwen3.8-Max 4折, Zhipu off-peak 5折, Qianfan 4/5折; DeepSeek peak pricing as usual on Thursday.",
+   "detail": "MiniMax M Plan 23:00–09:00 language models at 0.5x subscription allowance (third-party tools/credit packs excluded, no end date). Qoder Qwen3.8-Max 22:00–08:00 at 4折 Credits to 12-31. Zhipu off-peak 5折 + idle tasks free. Qianfan night 22:00+ Qwen 4折/DeepSeek 5折. DeepSeek weekday peak 9–12/14–18 doubled — move batch jobs after 22:00."
   }
  ],
  "trends": [
@@ -11541,6 +11724,10 @@
   {
    "date": "2026-12-09",
    "trend": "Day 50 of a frozen list price: the only visible tier change was a 5-day free window for a new model, while four expiring giveaways were struck and one discount was quietly restored. Qoder CN's MiniMax M4 window (12/08-12/12, 0x rate, daily reset, no carryover, 0.16x overage, daily amount unpublished) is the sole new official offer. Four rows expired the same day (Kimi for Science, MiniMax Build card draw, Wuwen redeem codes, Volcengine Agent Plan first-two-month pricing back to list). Volcengine glm-5.4 was restored on the Coding Plan side through 2027-01-31 while the Agent Plan coefficient closed 12/07 - one vendor, two documents, two conclusions. Overseas the week's real move was billing ownership, not price: Antigravity 2.39.0 lets personal accounts plug in their own Gemini API key so local sessions bill at Developer API rates instead of plan quota, and OpenCode Go raised Step 5 limits (USD60/180) while adding two free models. Actionable: (1) when a free window does not publish a daily amount, cost it at the published overage rate (0.16x) rather than assuming zero; (2) always record list price, current price and whether long-cycle discounts still exist, since Zhipu keeps a listed 118/538/1078 while charging 94.4/430.4/862.4 and has removed quarterly/annual discounts from its overview page; (3) bring-your-own-key changes the Ultra math - if local usage moves to pay-as-you-go, the top subscription tier is being bought for cloud agents only."
+  },
+  {
+   "date": "2026-12-10",
+   "trend": "Flat-price day 51: with 'new launches' at a standstill and the price list shrinking for a second straight round, real pricing moves hide in backfilled discounts and time-of-day windows. (1) Split every activity as limited-term / long-term / two-document — kimi-k3.1-pro 0.7 to 2027-01-31, kimi-k2.8-preview 0.96 'long-term', glm-5.4 Coding side extended to 2027-01-31 while Agent side 3.6 already ended: same model, two documents, two conclusions, only console display is authoritative. (2) Draw a 24-hour discount map — MiniMax 0.5x 23:00–09:00, Qoder Qwen3.8-Max night 4折, Zhipu off-peak 5折, Qianfan night 4折/5折, while DeepSeek weekday peak 9–12/14–18 doubles; moving heavy jobs to night beats switching vendors. (3) Do not treat capital news as a price signal — ANT $118.47 +42.73% with 12/15 lockup and 12/21 Nasdaq-100, while all three vendors' 12/9 pages kept the USD20 anchor unchanged; only entitlements and boundaries moved (Sonnet 4.6 out of chat/Cowork selector, Fable 5.2 Max/Ultra only, three billing channels independent)."
   }
  ]
 }
