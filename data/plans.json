@@ -1,10 +1,21 @@
 {
  "meta": {
   "title": "AI Coding Plan & Token Plan Tracker",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "cadence": "Daily 09:05",
   "currency": "USD unless noted",
   "sources": [
+   {
+    "date": "2026-12-11",
+    "items": [
+     "AI模型优惠速报12/11凌晨档304条：横盘第52天，近24h零新活动；补录智谱拼好模受邀新购首单95折",
+     "智谱官方GLM Coding Plan页12/11：现价94.4/430.4/862.4，连续包季8折/包年7折重新可见，纠正12/7下架判断；全档GLM-5.4/5.3/5.3-Flash",
+     "火山官方统一折扣页12/10：Agent/Coding个人版均适用，glm-5.4系数3.6延至2027-01-31，旧发布页12/7截止过时；Agent活动页仍挂Small/Medium限时9.9元起最高2个月，纠正12/9结束判断",
+     "阿里云官方个人版文档12/8：新客19.5/39.5有效期至2027-01-01 00:00，非12/31；四档39/79/139/312，2/4.5/8/20万Credits，用量包100元/2万",
+     "腾讯云官方活动页12/10 15:31：12/4至12/15 12:00共13模型活动，Hy4 5折、K3.1-Pro 6.5折、GLM-5.3 4折、GLM-5.4 8折、DS-V4.1-Flash-1017 3折",
+     "Copilot 12/14退役多源复核：Fable5.2降20%、Haiku5.5短上下文降90%、Hydrogen翻倍、Carbon/Grok4.7同价、KimiK3替代未定"
+    ]
+   },
    {
     "date": "2026-12-10",
     "items": [
@@ -8352,9 +8363,69 @@
    "event": "Volcengine glm-5.4 Coding Plan discount and kimi-k3.1-pro 5折 expire",
    "status": "scheduled",
    "days_remaining": "52"
+  },
+  {
+   "date": "2026-12-11",
+   "event": "OpenAI Custom GPTs retired; migrate to apps/projects",
+   "status": "effective",
+   "days_remaining": "0"
+  },
+  {
+   "date": "2026-12-12",
+   "event": "Qoder CN MiniMax M4 free campaign ends 24:00",
+   "status": "scheduled",
+   "days_remaining": "1"
+  },
+  {
+   "date": "2026-12-14",
+   "event": "Copilot six-model retirement: Fable5, Haiku4.5, Gemini3.8Flash, Argon, Grok4.6, KimiK3",
+   "status": "scheduled",
+   "days_remaining": "3"
+  },
+  {
+   "date": "2026-12-15",
+   "event": "Tencent 13-model Token Plan campaign ends 12:00",
+   "status": "scheduled",
+   "days_remaining": "4"
+  },
+  {
+   "date": "2027-01-01",
+   "event": "Alibaba Token Plan new-user prices expire 00:00; Gemini 3.8/3.6 Flash price increase",
+   "status": "scheduled",
+   "days_remaining": "21"
   }
  ],
  "latest_news": [
+  {
+   "date": "2026-12-11",
+   "head": "OpenAI Custom GPTs retire on December 11.",
+   "detail": "All ChatGPT plans are affected except FedRAMP and approved Enterprise workspaces deferred to 2027-02-28. Past conversations remain, while active GPTs migrate to apps/projects. No new Codex list-price change was verified; shared-pool absolute token totals remain undisclosed."
+  },
+  {
+   "date": "2026-12-11",
+   "head": "Copilot December 14 swaps reduce some costs and double others.",
+   "detail": "Fable 5 to 5.2 is 20% cheaper on input/output; Haiku 4.5 to 5.5 is 90% cheaper at up to 100K input and 50% cheaper above it; Gemini 3.8 Flash to Hydrogen doubles input/output; Argon to Carbon and Grok 4.6 to 4.7 are unchanged; Kimi K3 replacement is unannounced. Individual annual subscribers keep Haiku 4.5."
+  },
+  {
+   "date": "2026-12-11",
+   "head": "Tencent confirms its 13-model Token Plan campaign.",
+   "detail": "Official page updated Dec 10 15:31 confirms Dec 4 00:00 to Dec 15 12:00: Hy4 50%, Kimi K3.1 Pro 65%, GLM-5.3 40%, GLM-5.4 80%, DeepSeek-V4.1-Flash-1017 30%. The earlier 5.5-discount GLM-5.3 figure belongs to the previous campaign."
+  },
+  {
+   "date": "2026-12-11",
+   "head": "Alibaba extends new-user Token Plan pricing to January 1.",
+   "detail": "Official docs set the CNY19.5 Lite / CNY39.5 Essential new-user prices to expire at 2027-01-01 00:00 UTC+8, not Dec 31. Standard tiers remain CNY39/79/139/312 for 20k/45k/80k/200k Credits. Add-on packs cost CNY100 per 20k Credits, maximum five held."
+  },
+  {
+   "date": "2026-12-11",
+   "head": "Volcengine corrects two earlier expiry conclusions.",
+   "detail": "The unified official discount page (updated Dec 10) explicitly covers both Agent and Coding personal plans and extends GLM-5.4 coefficient 3.6 through 2027-01-31. The old feature-release page showing Dec 7 is stale. The official Agent Plan activity page still advertises Small/Medium from CNY9.9 for at most two discounted months, so the Dec 9 claim that the promotion had ended is withdrawn; eligibility and checkout price remain authoritative."
+  },
+  {
+   "date": "2026-12-11",
+   "head": "Zhipu invite campaign offers 5% off the first purchase.",
+   "detail": "Official GLM Coding Plan page shows monthly prices CNY94.4/430.4/862.4 and again displays quarterly 20% off / annual 30% off, correcting the Dec 7 third-party claim that long-cycle options had been removed. The Pinhaomo invite gives invited first-time buyers 5% off; stacking with other discounts is checkout-dependent. All tiers support GLM-5.4/5.3/5.3-Flash."
+  },
   {
    "date": "2026-12-04",
    "head": "Pricing aggregator 12/4 snapshots lay out subscription-to-token folded costs.",
@@ -11160,6 +11231,10 @@
   }
  ],
  "trends": [
+  {
+   "date": "2026-12-11",
+   "trend": "At 52 days of flat list prices, stale secondary summaries became the main source of false changes: official pages restored Zhipu quarterly/annual options, extended Volcengine GLM-5.4 and kept Agent 9.9 promotions alive, and moved Alibaba new-user expiry to Jan 1. Treat the official activity/discount page as the source of truth and preserve withdrawn claims only as dated history."
+  },
   {
    "date": "2026-12-03",
    "trend": "With list prices flat for 44 days, competition moved from price to the governance and admission of the allowance: who may reset first and whose subscription may be borrowed. OpenAI's 12/2 global reset refilled the meter but did not enlarge it (a fixed allowance now covers ~71%/80% of prior work after the GPT-6.2 billing fix); Google rewrote Antigravity terms to allow ACP/sub-agent/headless use and took a first step toward opening Gemini subscriptions to third-party Agents (found in Hermes code, Ultra-only suspected, unconfirmed); Anthropic's ANT stock retook its debut-day open while Claude prices stayed frozen. Actionable: when judging a plan this month, ask not only 'how much' but 'how often does the vendor reset and which entry points share the pool' and 'can this subscription be legally called from the third-party tool I use'."
