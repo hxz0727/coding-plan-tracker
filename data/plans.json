@@ -1,10 +1,23 @@
 {
  "meta": {
   "title": "AI Coding Plan & Token Plan Tracker",
-  "updated": "2026-12-11",
+  "updated": "2026-12-14",
   "cadence": "Daily 09:05",
   "currency": "USD unless noted",
   "sources": [
+   {
+    "date": "2026-12-14",
+    "items": [
+     "公众号AI模型优惠速报12/14凌晨档：按量价横盘第55天，近24h零新活动，逐家核查12家平台口径与上期一致",
+     "Qoder CN MiniMax M4 5天限免已于12-12 24:00收官；阿里百炼decision-model-preview 12-14停服（无缓冲期，替代decision-model）；硅基流动免费14款；周一DeepSeek峰谷价",
+     "GPT-6.3 Astra（OpenAI 12/11发布，距6.2仅24天）：API $8/$0.40/$40不变，Plus/Pro/Business Astra额度3×、标准/快速速度+25%，原生音视频理解+持续模式，Terminal-Bench 4.1 67.3%超Fable 5.2 65.8%、单任务$4.4，幻觉率64%(+5pp)，奥特曼致歉，2027H1 IPO信号@$1.25T",
+     "GitHub Copilot 12/14六模型退役生效：Fable5→5.2($8/$0.20/$40,-20%/缓存-80%)、Haiku4.5→5.5(≤100K $0.10/$0.01/$0.50,-90%)、3.8Flash→Hydrogen(翻倍$1.50/$0.075/$7.50)、Argon→Carbon同价、Grok4.6→4.7同价、KimiK3无替代；年付个人保留Haiku4.5、企业默认启用替代",
+     "Anthropic ANT 12/11收$121.64(+4.68%)、区间+46.55%、市值约$1.63万亿；12/14九家券商首次覆盖全买入目标$148-175、33买入0卖出、汇丰持有$90；12/15解禁3.03亿股、12/21纳入Nasdaq-100",
+     "CNESA 12/11/12/13速报：Anthropic四档在架价目逐项一致(Fable5.2 $8/$40缓存读$0.20、Opus5.5 $4/$20、Sonnet5.5 $2/$10、Haiku5.5≤100K $0.10/$0.50)、11款旧型号入Legacy；阿里百炼12/1-12/10连上12条目、约200历史模型12/30停新购2027-03-01停服",
+     "火山官方统一折扣页12/11：Auto 0.5至2027-03-31、minimax-m4 1.6至12/21、glm-5.4 3.6至2027-01-31、deepseek-v4.1-flash 0.75至2027-01-31；doubao-embedding-vision停新购",
+     "Gemini/Antigravity 12/8-12/11复核：$0免费档仅Hydrogen、Pro$19.99、Ultra$99.99/$199.99、Neon$3/$15、Carbon$4/$20；Argon与3.8Flash仅Gemini Enterprise列"
+    ]
+   },
    {
     "date": "2026-12-11",
     "items": [
@@ -4528,9 +4541,21 @@
    "owner": "StepFun / Alibaba Cloud",
    "billing": "StepFun step-5-preview: Model Lab long-term free, concurrency 1 (reasoning/math); Alibaba decision-model-preview: free, no Credits consumed, decision-scenario dedicated, third-party 12/6 flags 12-14 retirement; Zhipu GLM-Z1-Flash returns to free tier",
    "note": "step-5-preview marked 'long-term' but concurrency 1 — low-frequency reasoning only; decision-model-preview retirement subject to official announcement."
+  },
+  {
+   "name": "GitHub Copilot (December 2026 model refresh)",
+   "owner": "GitHub / Microsoft",
+   "billing": "Per-token via GitHub AI Credits, 1 credit = $0.01; individual annual plans retain Claude Haiku 4.5",
+   "note": "Six models retired across all Copilot surfaces on 2026-12-14 (announced 11/13): Fable 5→5.2 ($10/$1/$50 → $8/$0.20/$40), Haiku 4.5→5.5 (≤100K $1/$0.10/$5 → $0.10/$0.01/$0.50; >100K $0.50/$0.05/$2.50), Gemini 3.8 Flash→4 Hydrogen ($0.75/$0.075/$3.75 → $1.50/$0.075/$7.50, doubled), Gemini 4 Argon→4 Carbon (same $4/$0.20/$20), Grok 4.6→4.7 (same $2/$0.50/$6), Kimi K3→TBA (was $3/$0.30/$15). Business/Enterprise auto-enable suggested replacements unless admin disabled global default or a model explicitly; annual individual subscribers keep Haiku 4.5. Verify pinned model names in configs/CI."
   }
  ],
  "model_token_prices_per_MTok": [
+  {
+   "model": "OpenAI GPT-6.3 Astra (12/11 launch)",
+   "api_price_published": "2026-12-11",
+   "date": "2026-12-14",
+   "note": "Per million tokens: input $8 / cached input $0.40 / output $40 — identical to GPT-6.2 Astra (official: 'prices unchanged'). 105万 context (922k max input / 128k max output), knowledge cutoff 2026-05-18. Plus/Pro/Business subscription Astra allowance raised to 3× GPT-6.2; API standard & fast mode speed +25%. First native audio/video understanding; Persistent mode in Codex/Responses API (can work autonomously for hours or over a day). Terminal-Bench 4.1 67.3% vs Fable 5.2 65.8% & Gemini 4 Neon 61.2%, per-task $4.4 (<1/10 of Fable 5.2's $49.98). Caveats: AA-Omniscience hallucination 64% (+5pp vs 6.2), AA Coding Agent Index only #5 behind Antigravity+Neon and Claude+Fable 5.2."
+  },
   {
    "model": "Zhipu GLM-5.4 (PAYG, 12/2)",
    "api_price_published": "2026-12-02",
@@ -8393,9 +8418,77 @@
    "event": "Alibaba Token Plan new-user prices expire 00:00; Gemini 3.8/3.6 Flash price increase",
    "status": "scheduled",
    "days_remaining": "21"
+  },
+  {
+   "date": "2026-12-14",
+   "event": "Alibaba Bailian decision-model-preview stops service (preview: 14 days after shutdown notice, no buffer; migrate to decision-model)",
+   "status": "effective",
+   "days_remaining": "0"
+  },
+  {
+   "date": "2026-12-15 12:00",
+   "event": "Tencent Cloud Token Plan 13-model discount ends (K3.1-Pro 6.5折, Hy4 5折, GLM-5.3 4折, GLM-5.4 8折, DS-V4.1-Flash-1017 3折)",
+   "status": "scheduled",
+   "days_remaining": "1"
+  },
+  {
+   "date": "2026-12-15",
+   "event": "Siliconeflow Xing4.1-Preview free window closes (12/16-12/20 20% price); Tianyi 10亿 coupon registration closes; SCNet flash sale ends",
+   "status": "scheduled",
+   "days_remaining": "1"
+  },
+  {
+   "date": "2026-12-15",
+   "event": "Anthropic first lockup expiration ~303 million shares",
+   "status": "scheduled",
+   "days_remaining": "1"
+  },
+  {
+   "date": "2026-12-18",
+   "event": "GitHub Copilot MAI-Code-1.1-Flash retires",
+   "status": "scheduled",
+   "days_remaining": "4"
+  },
+  {
+   "date": "2026-12-20",
+   "event": "iFlytek 10亿 free token deadline",
+   "status": "scheduled",
+   "days_remaining": "6"
+  },
+  {
+   "date": "2026-12-21",
+   "event": "Qianfan Double-12 ends; Anthropic ANT added to Nasdaq-100 at open",
+   "status": "scheduled",
+   "days_remaining": "7"
+  },
+  {
+   "date": "2026-12-30",
+   "event": "Alibaba Bailian ~200 legacy models stop new purchases (service ends 2027-03-01); Kingsoft Cloud kimi-k2.7-code stops 18:00",
+   "status": "scheduled",
+   "days_remaining": "16"
   }
  ],
  "latest_news": [
+  {
+   "date": "2026-12-14",
+   "head": "OpenAI launches GPT-6.3 Astra on 11th anniversary, 24 days after 6.2.",
+   "detail": "List prices unchanged ($8/$0.40/$40 per million tokens) but Plus/Pro/Business Astra allowance raised to 3× and API speed +25%. Adds native audio/video understanding and Persistent mode (Codex/Responses API, can run over a day). Terminal-Bench 4.1 67.3% vs Fable 5.2 65.8%, per-task $4.4 vs $49.98, but hallucination up 5pp to 64%. Altman publicly apologized for 6.2; OpenAI signals 2027 H1 IPO at $1.25T valuation with raise cut to $200B max."
+  },
+  {
+   "date": "2026-12-14",
+   "head": "GitHub Copilot retires six models across all surfaces today.",
+   "detail": "Fable 5→5.2, Haiku 4.5→5.5, Gemini 3.8 Flash→4 Hydrogen, Gemini 4 Argon→4 Carbon, Grok 4.6→4.7, Kimi K3→TBA. Replacements cut Fable/Haiku prices sharply (Haiku ≤100K -90%) but double 3.8 Flash→Hydrogen; Argon/Grok same price. Annual individual subscribers keep Haiku 4.5; Business/Enterprise auto-enable replacements unless admin disabled. Hardcoded model pins break silently — grep configs and CI."
+  },
+  {
+   "date": "2026-12-14",
+   "head": "Anthropic banks nine buy ratings as lockup expiry and Nasdaq-100 inclusion near.",
+   "detail": "ANT closed $121.64 (+4.68%) on 12/11, +46.55% from $83 IPO, market cap ~$1.63T. On 12/14, at least nine underwriters initiated coverage all with buy-equivalent ratings, target $148-175 (Morgan Stanley most bullish); 33 buy / 0 sell, HSBC hold at $90. First lockup expiry ~303M shares on 12/15, Nasdaq-100 inclusion at open 12/21. Claude API/subscription prices unchanged."
+  },
+  {
+   "date": "2026-12-14",
+   "head": "Flat-price day 55: no new official活动和 12 platform summaries unchanged.",
+   "detail": "Daily deal report checked 12 core platforms — no new official promos in 24h. Qoder CN MiniMax M4 5-day free trial ended 12/12 24:00; Alibaba Bailian decision-model-preview stopped service 12/14; Siliconeflow still lists 14 free models. Monday DeepSeek back to weekday peak/off-peak pricing."
+  },
   {
    "date": "2026-12-11",
    "head": "OpenAI Custom GPTs retire on December 11.",
@@ -11231,6 +11324,10 @@
   }
  ],
  "trends": [
+  {
+   "date": "2026-12-14",
+   "trend": "Flat-price day 55 saw 'more for the same price' executed by a flagship for the first time: GPT-6.3 Astra kept $8/$0.40/$40 unchanged while tripling Plus/Pro/Business Astra allowance and adding a public apology — competing on 'how much you can run for the same money' rather than unit price. The same week Copilot's six-model retirement produced a replacement table where cuts and doublings coexist (Fable/Haiku cheaper, Hydrogen doubled, Kimi K3 unbacked), confirming model swaps are now the default way to rewrite effective unit price beyond the monthly fee. Practical rule: judge a subscription on three lines at once — list price, allowance at that price, and the replacement model's cache price — and grep hardcoded model pins before retirement day."
+  },
   {
    "date": "2026-12-11",
    "trend": "At 52 days of flat list prices, stale secondary summaries became the main source of false changes: official pages restored Zhipu quarterly/annual options, extended Volcengine GLM-5.4 and kept Agent 9.9 promotions alive, and moved Alibaba new-user expiry to Jan 1. Treat the official activity/discount page as the source of truth and preserve withdrawn claims only as dated history."
