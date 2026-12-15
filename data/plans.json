@@ -1,10 +1,23 @@
 {
  "meta": {
   "title": "AI Coding Plan & Token Plan Tracker",
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "cadence": "Daily 09:05",
   "currency": "USD unless noted",
   "sources": [
+   {
+    "date": "2026-12-15",
+    "items": [
+     "公众号AI模型优惠速报12/15凌晨档303条：横盘第56天，MiniMax M Plan全档接入自部署DS-V4.1-Flash（刊例价+数倍用量、闲时五折覆盖所有订阅与积分包、任意Agent可用）+四路同日收口（腾讯13模型/Hy4 5折12:00、硅基Xing4.1免费23:59、天翼10亿券、超算秒杀）",
+     "DeepSeek-V4.1-Flash-1214（12/14）：网页/App/API同步切换、MIT权重开源(HF+ModelScope)、763B/16B、英伟达+昇腾950DT共训；TB4.1 39.2→61.1、OSWorld 74.9→83.3、SWE 4.9→13.1、THU数学42.7→65.7；+Computer Use/并行工具；价格不变、继续用deepseek-flash",
+     "MiniMax M Plan×DS-V4.1-Flash（12/13官宣）：API价与DeepSeek官方刊例完全一致(闲¥1/峰¥2入、闲¥4/峰¥8出)，M Plan额外给数倍用量；DS Flash闲时五折覆盖所有订阅与付费积分包、任意Agent工具可用，与MiniMax自家0.5×两套规则；结束日另行公告",
+     "百炼decision-model-preview 12/14停服删行→改decision-model；硅基流动免费模型按12/14双第三方核验现页约11款(上期14款)；周二DeepSeek峰谷价9-12/14-18",
+     "海外$20锚点12/14-15复核不变：ChatGPT Plus $20/Claude Pro $20(年付$200)/Google AI Pro $19.99；Z.ai GLM Coding Lite $12.60(年付)Value×9.5榜第1；Gemini4 Hydrogen/Neon/Carbon、Ultra三方Agent试点至2027-01-09、Antigravity 2.40.0",
+     "Anthropic ANT 12/14盘前跌近3%(彭博社)、3.03亿股12/15解禁、12/21纳指纳入而Claude订阅/API价自挂牌未动；Claude Max集体诉讼(9/10旧闻)",
+     "火山统一折扣页12/15复核：Auto 0.5至2027-03-31、minimax-m4 1.6至12-21、glm-5.4 3.6至2027-01-31、kimi-k3.1-pro 0.7至2027-01-31",
+     "B站AI早报12.15：Codex负责人Tibo辟谣GPT-6.3 Astra 3×用量对所有推理档位有效；Pro 100月卡送出600份"
+    ]
+   },
    {
     "date": "2026-12-14",
     "items": [
@@ -4547,6 +4560,18 @@
    "owner": "GitHub / Microsoft",
    "billing": "Per-token via GitHub AI Credits, 1 credit = $0.01; individual annual plans retain Claude Haiku 4.5",
    "note": "Six models retired across all Copilot surfaces on 2026-12-14 (announced 11/13): Fable 5→5.2 ($10/$1/$50 → $8/$0.20/$40), Haiku 4.5→5.5 (≤100K $1/$0.10/$5 → $0.10/$0.01/$0.50; >100K $0.50/$0.05/$2.50), Gemini 3.8 Flash→4 Hydrogen ($0.75/$0.075/$3.75 → $1.50/$0.075/$7.50, doubled), Gemini 4 Argon→4 Carbon (same $4/$0.20/$20), Grok 4.6→4.7 (same $2/$0.50/$6), Kimi K3→TBA (was $3/$0.30/$15). Business/Enterprise auto-enable suggested replacements unless admin disabled global default or a model explicitly; annual individual subscribers keep Haiku 4.5. Verify pinned model names in configs/CI."
+  },
+  {
+   "name": "MiniMax M Plan × DeepSeek-V4.1-Flash (12/13 integration)",
+   "owner": "MiniMax / DeepSeek",
+   "billing": "M Plan subscription (Go ¥49/Explore ¥119/Build ¥469/Scale ¥1,299, annual pay 10 months) now includes self-hosted DS-V4.1-Flash at DeepSeek list price (off-peak ¥1/¥2 in, ¥4/¥8 out per million) plus several times the usage; DeepSeek Flash off-peak 50% covers all subscriptions and paid credit packs, usable in any Agent tool",
+   "note": "Announced evening 12-13 via official docs. Two separate discount systems: (1) DeepSeek Flash off-peak 50% = workday off-peak 9-12/14-18 excluded + weekends/holidays all day, covers all subscriptions/credit packs/any Agent tool; (2) MiniMax own language models 23:00-09:00 at 0.5x inside MiniMax Code only (third-party tools at full rate, credit packs excluded). End date for DS-Flash integration TBA. Source: 12/15 AI模型优惠速报."
+  },
+  {
+   "name": "DeepSeek-V4.1-Flash-1214 (12/14 open-weight release)",
+   "owner": "DeepSeek",
+   "billing": "List price unchanged: peak input ¥2 / output ¥8 per million, off-peak ¥1 / ¥4, cache-hit price retained; call name deepseek-flash unchanged",
+   "note": "Released 12-14, web/App/API switched simultaneously, MIT weights on Hugging Face + ModelScope. 763B total / 16B active, jointly trained by NVIDIA + Ascend 950DT (first time dual-architecture named in a flagship release note). Official model card: Terminal-Bench 4.1 39.2→61.1, OSWorld V2.1 74.9→83.3, SWE-sweep 4.9→13.1, THU-ResearchMath 42.7→65.7; adds native Computer Use + parallel tool calls. Benchmarks are vendor self-tests (coding via Claude Code harness); third-party retest pending. Source: 腾讯云开发者社区/同花顺/CSDN/新浪财经/AGI Pulse 12-14."
   }
  ],
  "model_token_prices_per_MTok": [
@@ -5410,6 +5435,18 @@
    "api_price_published": "2026-12-09",
    "date": "2026-12-10",
    "note": "Subscriptions unchanged: Claude Free/$20/$100/$200; Codex Free/$8/$20/$100·200·500/Business $25; Gemini $4.99/$19.99/$99.99–199.99. API: GPT-6.2 Sol $2/$0.10/$10, Astra $8/$0.40/$40; Gemini Carbon $4/$20, Neon $3/$15, Hydrogen $1.5/$7.5. $20 anchor unchanged across all three."
+  },
+  {
+   "model": "DeepSeek-V4.1-Flash-1214 (12/14 release, price unchanged)",
+   "api_price_published": "2026-12-14",
+   "date": "2026-12-15",
+   "note": "Per million tokens: peak input ¥2 / output ¥8, off-peak input ¥1 / output ¥4, cache-hit price unchanged. MIT open weights (HF + ModelScope), 763B/16B, NVIDIA+Ascend 950DT. TB4.1 39.2→61.1, OSWorld 74.9→83.3, +Computer Use/parallel tools. Same deepseek-flash model name — no code change needed."
+  },
+  {
+   "model": "MiniMax M Plan × DeepSeek-V4.1-Flash (12/13 integration)",
+   "api_price_published": "2026-12-13",
+   "date": "2026-12-15",
+   "note": "API price identical to DeepSeek official list (off-peak ¥1 / peak ¥2 input, off-peak ¥4 / peak ¥8 output per million); M Plan adds several times the usage. DeepSeek Flash off-peak 50% covers all subscriptions and paid credit packs in any Agent tool; MiniMax own models 23:00-09:00 at 0.5x inside MiniMax Code only — two independent rule sets."
   }
  ],
  "upcoming_deadlines": [
@@ -8466,9 +8503,104 @@
    "event": "Alibaba Bailian ~200 legacy models stop new purchases (service ends 2027-03-01); Kingsoft Cloud kimi-k2.7-code stops 18:00",
    "status": "scheduled",
    "days_remaining": "16"
+  },
+  {
+   "date": "2026-12-15",
+   "event": "Tencent Token Plan 13-model promo + Hy4 5x points discount ends 12:00 (K3.1-Pro 6.5折/Hy4 5折/GLM-5.3 4折/GLM-5.4 8折/DS-V4.1-Flash-1017 3折)",
+   "status": "scheduled",
+   "days_remaining": "0"
+  },
+  {
+   "date": "2026-12-15",
+   "event": "Siliconflow Xing4.1-Preview free tier ends 23:59 (→ 2折 12/16-20); Tianyi 10亿 coupon closes 23:59; National Supercomputing Center flash sale ends",
+   "status": "scheduled",
+   "days_remaining": "0"
+  },
+  {
+   "date": "2026-12-15",
+   "event": "Anthropic ANT first lockup expiry ~3.03亿股 (pre-market -3% 12/14, Bloomberg)",
+   "status": "scheduled",
+   "days_remaining": "0"
+  },
+  {
+   "date": "2026-12-16",
+   "event": "Siliconflow Xing4.1-Preview 2折 window opens (to 12/20)",
+   "status": "scheduled",
+   "days_remaining": "1"
+  },
+  {
+   "date": "2026-12-18",
+   "event": "GitHub Copilot MAI-Code-1.1-Flash retires",
+   "status": "scheduled",
+   "days_remaining": "3"
+  },
+  {
+   "date": "2026-12-20",
+   "event": "iFlytek 10亿 token giveaway ends",
+   "status": "scheduled",
+   "days_remaining": "5"
+  },
+  {
+   "date": "2026-12-21",
+   "event": "Baidu Qianfan 双12 ends; Anthropic ANT joins Nasdaq-100 at open",
+   "status": "scheduled",
+   "days_remaining": "6"
+  },
+  {
+   "date": "2026-12-24",
+   "event": "Zhipu GLM-5.3-Flash 50% discount ends (Coding Plan, 2x allowance)",
+   "status": "scheduled",
+   "days_remaining": "9"
+  },
+  {
+   "date": "2026-12-30",
+   "event": "Kingsoft Cloud kimi-k2.7-code stops 18:00; Alibaba Bailian ~200 legacy models stop new purchases",
+   "status": "scheduled",
+   "days_remaining": "15"
+  },
+  {
+   "date": "2026-12-31",
+   "event": "Multiple promos close + Gemini 3.8/3.6 Flash intro pricing ends (doubles 2027-01-01)",
+   "status": "scheduled",
+   "days_remaining": "16"
   }
  ],
  "latest_news": [
+  {
+   "date": "2026-12-15",
+   "head": "MiniMax M Plan全档接入自部署DS-V4.1-Flash，按DeepSeek刊例价给数倍用量。",
+   "detail": "Announced evening 12-13 via official docs. API price = DeepSeek list (off-peak ¥1/peak ¥2 in, ¥4/¥8 out per million); M Plan adds several times usage. DeepSeek Flash off-peak 50% covers all subscriptions/paid credit packs and works in any Agent tool — separate from MiniMax own-model 0.5x (23:00-09:00 inside MiniMax Code only). End date TBA."
+  },
+  {
+   "date": "2026-12-15",
+   "head": "DeepSeek-V4.1-Flash-1214发布：不涨价、MIT开源、新增原生Computer Use。",
+   "detail": "Released 12-14, web/App/API switched, same deepseek-flash name and price (peak ¥2/¥8, off-peak ¥1/¥4). 763B/16B, NVIDIA+Ascend 950DT joint training. Official card: TB4.1 39.2→61.1, OSWorld 74.9→83.3, SWE 4.9→13.1, math 42.7→65.7, plus parallel tool calls. Weights MIT on HF + ModelScope. Benchmarks vendor self-test, third-party retest pending."
+  },
+  {
+   "date": "2026-12-15",
+   "head": "12/15四路同日收口：腾讯13模型/Hy4 5折12:00、硅基Xing4.1免费23:59、天翼10亿券、超算秒杀。",
+   "detail": "Tencent 13-model promo + Hy4 5x points discount end 12:00 (K3.1-Pro 6.5折 etc). Siliconflow Xing4.1-Preview free tier ends 23:59 → 2折 12/16-20. Tianyi 10亿 coupon closes 23:59. National Supercomputing flash sale ends. Move these off the in-sale comparison table."
+  },
+  {
+   "date": "2026-12-15",
+   "head": "横盘第56天：12家平台口径不变，百炼decision-model-preview停服删行。",
+   "detail": "12/15 morning report: no brand-new official promos in 24h; 12 core platforms unchanged. Alibaba Bailian decision-model-preview stopped 12-14 — migrate to decision-model. Siliconflow free models ≈11 (was 14) per dual third-party recheck 12-14. Tuesday DeepSeek back to weekday peak pricing 9-12/14-18."
+  },
+  {
+   "date": "2026-12-15",
+   "head": "Anthropic ANT解禁前夜盘前跌近3%，Claude标价仍一分未动。",
+   "detail": "Bloomberg 12-14: ~3.03亿股 lockup expires 12-15, ANT pre-market -3%, contrasted with positive reception of GPT-6.3 Astra. Nasdaq-100 inclusion 12-21 still on. Claude Max class action (9/10, misleading marketing) and 12-8 crypto-cracking use ban run in parallel. API/subscription prices unchanged since listing."
+  },
+  {
+   "date": "2026-12-15",
+   "head": "海外$20锚点12/14-15复核不变，Z.ai GLM Coding Lite登顶性价比榜。",
+   "detail": "MingjiaAI 12-15: ChatGPT Plus $20 / Claude Pro $20 ($200 annual) / Google AI Pro $19.99. agentplans.fyi 12-14: Z.ai GLM Coding Lite $12.60/mo (annual) Value× 9.5 (~$120 API-equivalent) ranks #1. Gemini 4 Hydrogen(free tier only)/Neon/Carbon, Ultra $99.99(5x)/$199.99(20x); Antigravity 2.40.0 (12-14, 7 partner plugins/enterprise controls/SSH auto-upgrade) + Ultra third-party Agent pilot to 2027-01-09."
+  },
+  {
+   "date": "2026-12-15",
+   "head": "Codex负责人Tibo辟谣GPT-6.3 Astra 3×用量对所有推理档位有效。",
+   "detail": "B站AI早报12.15 (12-14 21:00→12-15 07:30): Codex lead Tibo clarified the 3x Astra allowance applies to all reasoning tiers; Pro 100 monthly card gave out 600 copies. Confirms prior 12/14 GPT-6.3 Astra launch record."
+  },
   {
    "date": "2026-12-14",
    "head": "OpenAI launches GPT-6.3 Astra on 11th anniversary, 24 days after 6.2.",
@@ -11324,6 +11456,10 @@
   }
  ],
  "trends": [
+  {
+   "date": "2026-12-15",
+   "trend": "Flat-price day 56: competition moved to the \"subscription container\" and the \"expiry calendar\". Official pay-as-you-go prices unchanged, but two moves not on the price list: (1) subscriptions become multi-model containers — MiniMax M Plan adds self-hosted DS-V4.1-Flash at DeepSeek list price with several times usage, while DeepSeek 1214 strengthens the pay-as-you-go floor with no price rise + MIT weights; \"whose models a subscription can hold\" starts to matter more than unit price; (2) expiry dates reach the bill before launches do — 12/15 closes four lines at once (Tencent 13-model/Hy4 5x at 12:00, Siliconflow Xing4.1 free at 23:59, Tianyi 10亿 coupon, supercomputing flash sale) plus Bailian decision-model-preview retirement. Rule: in a flat period, first cross off today's expired promos, then see what remains in the subscription container. Z.ai GLM Coding Lite $12.60 (annual) topping the Value× board shows value is measured as \"how much per dollar\", not absolute price."
+  },
   {
    "date": "2026-12-14",
    "trend": "Flat-price day 55 saw 'more for the same price' executed by a flagship for the first time: GPT-6.3 Astra kept $8/$0.40/$40 unchanged while tripling Plus/Pro/Business Astra allowance and adding a public apology — competing on 'how much you can run for the same money' rather than unit price. The same week Copilot's six-model retirement produced a replacement table where cuts and doublings coexist (Fable/Haiku cheaper, Hydrogen doubled, Kimi K3 unbacked), confirming model swaps are now the default way to rewrite effective unit price beyond the monthly fee. Practical rule: judge a subscription on three lines at once — list price, allowance at that price, and the replacement model's cache price — and grep hardcoded model pins before retirement day."
