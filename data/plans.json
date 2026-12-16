@@ -1,10 +1,21 @@
 {
  "meta": {
   "title": "AI Coding Plan & Token Plan Tracker",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "cadence": "Daily 09:05",
   "currency": "USD unless noted",
   "sources": [
+   {
+    "date": "2026-12-16",
+    "items": [
+     "腾讯云Token Plan官方活动页12/15 23:02更新：13模型与Hy4 5折延期至12/16 12:00；新增DS-V4.1-Flash-1214 3折与Kimi K2.8 Preview 8折，均至12/31 12:00",
+     "火山方舟官方功能公告12/15：Coding Plan新增deepseek-v4.1-flash-1214，可用量与Agent Plan 3折抵扣期相当；Agent Plan Medium/Large/Max同日接入",
+     "GitHub官方changelog 12/15：Kimi K3.1 Pro经Fireworks AI在Copilot GA；Adaptive/Max code review与三类安全扫描GA；自动Adaptive审查30% off至12/31 PT；2027/1/14默认改Adaptive",
+     "阿里云官方公告12/14：12/18 00:00起DeepSeek闲时扩至工作日0-9、12-14、18-24与周末节假日全天，单价不变，覆盖按量与Token Plan个人/团队版",
+     "硅基流动/电信星辰12/16核验：Xing4.1-Preview免费窗口12/15 23:59收官，12/16-20转2折；硅基流动本身无官方订阅",
+     "OpenAI/Anthropic/Google官网价与limitdex/aiplantracker/whichaicoder 12/15-16复核：常驻订阅价未变；Codex/Claude/Google $20锚点不变"
+    ]
+   },
    {
     "date": "2026-12-15",
     "items": [
@@ -815,7 +826,7 @@
   {
    "name": "GitHub Copilot",
    "owner": "Microsoft",
-   "billing": "GitHub AI Credits (1 credit = $0.01), token-metered since 2026-06-01",
+   "billing": "GitHub AI Credits (1 credit = $0.01), token-metered; 2026-12-15 adds Kimi K3.1 Pro via Fireworks AI and GA Adaptive/Max code review",
    "plans": [
     {
      "tier": "Free",
@@ -857,7 +868,8 @@
      "subscribable": true
     }
    ],
-   "notes": "First full cycle closed 2026-06-30: heavy agentic seats saw 10x-50x bill surge ($600-3000/mo). Completions & Next Edit unlimited/free. Model menu spread ~60x. MAI-Code-1-Flash ($0.75/$4.50) cheapest, GA for Business/Enterprise. Grok 4.5 added 2026-07-28. Credits do not roll over. Cloud agent also consumes Actions minutes. Agent Skills went preview -> GA within a month. PROMO CREDITS DROPPED 2026-09-01 (CONFIRMED): Business 3000->1900 (-37%), Enterprise 7000->3900 (-44) credits/seat, base price $19/$39 unchanged - bill jump realized. Overage: GitHub says orgs 'choose whether to allow additional usage'; third parties read as opt-out default - admins must explicitly disable 'AI credits paid usage policy'. Sonnet 5 inside Copilot reverted to $3/$15 on 9/1. Code review now DOUBLE-METERED (AI Credits + Actions minutes). User-level budget controls GA. | 2026-09-24 (major governance change): On 2026-09-22 GitHub added Claude Opus 5.5 and OpenAI GPT-6 Sol/Luna to Copilot within hours of launch, and the changelogs state all three are 'billed at provider list pricing under usage-based billing' - NO premium-request multiplier, credit conversion or price is published. Implication: the seat fee buys model ACCESS, not tokens, so Business/Enterprise per-head cost now carries an uncapped variable component that buyers cannot compute from GitHub's own announcement. Default direction runs toward spend: 'under default model enablement, new models are automatically enabled unless an administrator has turned off the global default or explicitly disables this model' - an admin who does nothing has the most expensive frontier models switched on, metered, across the org. Tier repositioning: Opus 5.5 and GPT-6 Sol both stop at Pro+ (Pro+/Max/Business/Enterprise); only GPT-6 Luna reaches base Pro. Tier access: Opus 5.5 and GPT-6 Sol = Pro+/Max/Business/Enterprise; GPT-6 Luna = Pro/Pro+/Max/Business/Enterprise; Grok 4.7 = Pro/Pro+/Max/Business/Enterprise (Free excluded). Also shipped: OpenTelemetry export for the Copilot app via enterprise managed-settings.json (prompt/response content excluded by default). Model deprecation 2026-10-19: Gemini 3.7 Flash, GPT-5.5, GPT-5.4, GPT-5.4 mini, GPT-5 mini, Grok 4.5 retired across Chat, inline edits, ask, agent and completions (distinct from the 10/2 four-model switch and OpenAI-side 10/14 GPT-5.5 retirement). Recommended action: audit model policy + usage-based billing budgets immediately and complete pinned-model migration before 10/19. | 2026-09-28: 9/28 three changes took effect: unified experience across cloud agent / github.com Chat / Mobile Chat with chat data retention moving from 28 days to the life of the account (opting out forfeits Copilot access on github.com and GitHub Mobile), and code review default effort moving from Lite to Balanced with only explicit repo/org settings honoured. Separately GitHub announced a 'Default policy for new features' effective 10/22: unconfigured GA features and client capabilities inherit the admin default or GitHub's own default of Enabled, covering the Features & clients page plus the Copilot Code Review and MCP servers policies, with carve-outs for GHE.com data-residency / FedRAMP restrictions and 'Store local sessions in the Cloud'. Models-side out-of-scope list stays disabled regardless: pre-GA models, open-weight models (DeepSeek, Kimi K2.7 Code, Kimi K3) and models outside GitHub's data retention agreement (Claude Fable 5, Fable 5.1). Also: local sandboxing shipped in the 9/21 weekly releases (disclosed 9/25), and GitHub notes Opus 5.5 watermarks text output without changing meaning, tokens or cost. 2026-09-28/29: Claude Sonnet 5.5 GA for Pro and above, GPT-6.1 Sol GA for Pro+ / Max / Business / Enterprise; both billed at provider list pricing under usage-based billing and both enabled by default under the default model enablement policy (admins must use the model policy to disable). Rollout is incremental across VS Code, Visual Studio, Copilot CLI, coding agent, the Copilot app, github.com, GitHub Mobile, JetBrains, Xcode and Eclipse. | 10/08: four models retired on 2026-10-02 with no transition period (Gemini 3.5/3.6 Flash, Kimi K2.7 Code, Claude Opus 4.7); the code review REST and GraphQL API is live with published cost bands - Lite $0.05-$1 and Balanced $0.25-$5 per review, billed to the PR author rather than the org; prepaid seat billing took effect 10/01. Microsoft's 10/07 event adds local model inference inside Copilot before the end of October (automatic or forced-local), with local model calls NOT billed as inference, HydraFusion on-device experimental preview in late October, and MAI Code 1.1 Flash - a 3-bit 137B/6.8B model with 256K local context. | 2026-10-09 (Haiku 5.5 billing and access boundaries, checked 10/08): Copilot rate card is $0.10 uncached input / $0.01 cached input / $0.125 cache write / $0.50 output per MTok at or below 100,000 input tokens, and $0.50 / $0.05 / $0.625 / $2.50 above - the input threshold selects the output tier as well, so a 1M-token context is not a promise of the lowest rate throughout. Available on Pro, Pro+, Max, Business and Enterprise across VS Code, Visual Studio, Copilot CLI, the cloud agent, the Copilot app, github.com, iOS/Android, JetBrains, Xcode and Eclipse, though the 1M-context option is limited to VS Code and CLI and reasoning controls to those plus the cloud agent; minimum IDE/plugin versions remain TBD so keep clients current. Two traps: legacy annual Pro/Pro+ subscribers on request-based billing do not receive new models at all (the old Haiku 4.5 premium-request multiplier is not a Haiku 5.5 price), and Haiku 5.5 is not in the Auto-selection table, so default enablement only means selectable, not routable. Equal-token illustration (80,000 uncached input + 4,000 output): Haiku 5.5 $0.010, Haiku 4.5 $0.100, Sonnet 5.5 $0.200, i.e. 1, 10 and 20 AI Credits; Anthropic's new tokenizer adds about 30% tokens for identical text, so pilots must record real usage rather than projecting from old token counts. Seat allowances: Business 1,900 credits per seat, Enterprise 3,900, against Pro $10 = 1,500, Pro+ $39 = 7,000 and Max $100 = 20,000 credits. Model churn between 2026-09-01 and 10-19: 17 Copilot models retired and 8 added, every one billed at its own provider list rate - with Auto selection choosing models per request, the mix and therefore the bill can shift with nobody deciding it."
+   "notes": "First full cycle closed 2026-06-30: heavy agentic seats saw 10x-50x bill surge ($600-3000/mo). Completions & Next Edit unlimited/free. Model menu spread ~60x. MAI-Code-1-Flash ($0.75/$4.50) cheapest, GA for Business/Enterprise. Grok 4.5 added 2026-07-28. Credits do not roll over. Cloud agent also consumes Actions minutes. Agent Skills went preview -> GA within a month. PROMO CREDITS DROPPED 2026-09-01 (CONFIRMED): Business 3000->1900 (-37%), Enterprise 7000->3900 (-44) credits/seat, base price $19/$39 unchanged - bill jump realized. Overage: GitHub says orgs 'choose whether to allow additional usage'; third parties read as opt-out default - admins must explicitly disable 'AI credits paid usage policy'. Sonnet 5 inside Copilot reverted to $3/$15 on 9/1. Code review now DOUBLE-METERED (AI Credits + Actions minutes). User-level budget controls GA. | 2026-09-24 (major governance change): On 2026-09-22 GitHub added Claude Opus 5.5 and OpenAI GPT-6 Sol/Luna to Copilot within hours of launch, and the changelogs state all three are 'billed at provider list pricing under usage-based billing' - NO premium-request multiplier, credit conversion or price is published. Implication: the seat fee buys model ACCESS, not tokens, so Business/Enterprise per-head cost now carries an uncapped variable component that buyers cannot compute from GitHub's own announcement. Default direction runs toward spend: 'under default model enablement, new models are automatically enabled unless an administrator has turned off the global default or explicitly disables this model' - an admin who does nothing has the most expensive frontier models switched on, metered, across the org. Tier repositioning: Opus 5.5 and GPT-6 Sol both stop at Pro+ (Pro+/Max/Business/Enterprise); only GPT-6 Luna reaches base Pro. Tier access: Opus 5.5 and GPT-6 Sol = Pro+/Max/Business/Enterprise; GPT-6 Luna = Pro/Pro+/Max/Business/Enterprise; Grok 4.7 = Pro/Pro+/Max/Business/Enterprise (Free excluded). Also shipped: OpenTelemetry export for the Copilot app via enterprise managed-settings.json (prompt/response content excluded by default). Model deprecation 2026-10-19: Gemini 3.7 Flash, GPT-5.5, GPT-5.4, GPT-5.4 mini, GPT-5 mini, Grok 4.5 retired across Chat, inline edits, ask, agent and completions (distinct from the 10/2 four-model switch and OpenAI-side 10/14 GPT-5.5 retirement). Recommended action: audit model policy + usage-based billing budgets immediately and complete pinned-model migration before 10/19. | 2026-09-28: 9/28 three changes took effect: unified experience across cloud agent / github.com Chat / Mobile Chat with chat data retention moving from 28 days to the life of the account (opting out forfeits Copilot access on github.com and GitHub Mobile), and code review default effort moving from Lite to Balanced with only explicit repo/org settings honoured. Separately GitHub announced a 'Default policy for new features' effective 10/22: unconfigured GA features and client capabilities inherit the admin default or GitHub's own default of Enabled, covering the Features & clients page plus the Copilot Code Review and MCP servers policies, with carve-outs for GHE.com data-residency / FedRAMP restrictions and 'Store local sessions in the Cloud'. Models-side out-of-scope list stays disabled regardless: pre-GA models, open-weight models (DeepSeek, Kimi K2.7 Code, Kimi K3) and models outside GitHub's data retention agreement (Claude Fable 5, Fable 5.1). Also: local sandboxing shipped in the 9/21 weekly releases (disclosed 9/25), and GitHub notes Opus 5.5 watermarks text output without changing meaning, tokens or cost. 2026-09-28/29: Claude Sonnet 5.5 GA for Pro and above, GPT-6.1 Sol GA for Pro+ / Max / Business / Enterprise; both billed at provider list pricing under usage-based billing and both enabled by default under the default model enablement policy (admins must use the model policy to disable). Rollout is incremental across VS Code, Visual Studio, Copilot CLI, coding agent, the Copilot app, github.com, GitHub Mobile, JetBrains, Xcode and Eclipse. | 10/08: four models retired on 2026-10-02 with no transition period (Gemini 3.5/3.6 Flash, Kimi K2.7 Code, Claude Opus 4.7); the code review REST and GraphQL API is live with published cost bands - Lite $0.05-$1 and Balanced $0.25-$5 per review, billed to the PR author rather than the org; prepaid seat billing took effect 10/01. Microsoft's 10/07 event adds local model inference inside Copilot before the end of October (automatic or forced-local), with local model calls NOT billed as inference, HydraFusion on-device experimental preview in late October, and MAI Code 1.1 Flash - a 3-bit 137B/6.8B model with 256K local context. | 2026-10-09 (Haiku 5.5 billing and access boundaries, checked 10/08): Copilot rate card is $0.10 uncached input / $0.01 cached input / $0.125 cache write / $0.50 output per MTok at or below 100,000 input tokens, and $0.50 / $0.05 / $0.625 / $2.50 above - the input threshold selects the output tier as well, so a 1M-token context is not a promise of the lowest rate throughout. Available on Pro, Pro+, Max, Business and Enterprise across VS Code, Visual Studio, Copilot CLI, the cloud agent, the Copilot app, github.com, iOS/Android, JetBrains, Xcode and Eclipse, though the 1M-context option is limited to VS Code and CLI and reasoning controls to those plus the cloud agent; minimum IDE/plugin versions remain TBD so keep clients current. Two traps: legacy annual Pro/Pro+ subscribers on request-based billing do not receive new models at all (the old Haiku 4.5 premium-request multiplier is not a Haiku 5.5 price), and Haiku 5.5 is not in the Auto-selection table, so default enablement only means selectable, not routable. Equal-token illustration (80,000 uncached input + 4,000 output): Haiku 5.5 $0.010, Haiku 4.5 $0.100, Sonnet 5.5 $0.200, i.e. 1, 10 and 20 AI Credits; Anthropic's new tokenizer adds about 30% tokens for identical text, so pilots must record real usage rather than projecting from old token counts. Seat allowances: Business 1,900 credits per seat, Enterprise 3,900, against Pro $10 = 1,500, Pro+ $39 = 7,000 and Max $100 = 20,000 credits. Model churn between 2026-09-01 and 10-19: 17 Copilot models retired and 8 added, every one billed at its own provider list rate - with Auto selection choosing models per request, the mix and therefore the bill can shift with nobody deciding it.",
+   "note": " Updated in 2026-12-16 daily round."
   },
   {
    "name": "OpenAI Codex",
@@ -1344,7 +1356,7 @@
    "name": "Volcano Ark Coding Plan",
    "owner": "ByteDance (Volcengine)",
    "currency": "CNY",
-   "billing": "quota with per-model deduction multipliers",
+   "billing": "quota with per-model deduction multipliers; 2026-12-15 adds deepseek-v4.1-flash-1214 at Agent-Plan-equivalent 3x deduction",
    "plans": [
     {
      "tier": "Small / Lite",
@@ -1362,7 +1374,8 @@
     }
    ],
    "notes": "CORRECTED (Aug-11): package 25%-off ends 2026-08-27, NOT 11/8. GLM-5.2 deduction 25%-off ended 2026-08-08 23:59. Two promos were previously conflated. Quota refresh: 5h rolls from first request; weekly resets Mon 00:00; monthly on sub-month day 1. RED LINE: quota valid only inside AI coding tools. | 2026-09-24 (official doc read 9/23): New deduction-coefficient promotions - (1) 2026-09-23 00:00 to 10-30 18:00: deepseek-v4.1-flash gets an ADDITIONAL 50% off its Coding Plan deduction coefficient; (2) 2026-09-18 00:00 to 09-30 23:59: Kimi-K2.8-Preview usable volume in Coding Plan equals the Agent Plan 60%-deduction campaign period; (3) 2026-06-10 18:00 to 11-08 23:59: Auto mode deduction coefficient in Coding Plan is 1. RED LINE RESTATED verbatim: 'using the Base URL and API Key corresponding to Ark Coding Plan benefits in non-AI-coding tools may be identified as abuse/violation, leading to subscription suspension or account ban.' Required Base URLs: https://ark.cn-beijing.volces.com/api/coding/v3 (OpenAI-compatible) or https://ark.cn-beijing.volces.com/api/coding (Anthropic-compatible); other Base URLs will not draw on plan quota and may incur extra API charges. Plans: Coding Plan Lite CNY 40/mo (first two months CNY 9.9), Pro CNY 200/mo (first two months CNY 49.9); Agent Plan Small/Medium/Large/Max from CNY 40 (Medium CNY 200/mo, first month CNY 49.9). The 2.5-off plan-price promo official end remains 2026-11-08 23:59:59, limited quota first-come-first-served, max two months per account. | 2026-09-28: Coding Plan is CNY 40/mo Lite (quarterly CNY 120; first month ~CNY 9.9) and CNY 200/mo Pro (quarterly CNY 600; first two months ~CNY 49.9) on a request-count basis rather than tokens: Lite about 1,200/5h, 9,000/week, 18,000/month and Pro about 6,000/45,000/90,000, across 13 models plus Auto, restricted to coding tools with API scripts prohibited. Agent Plan spans Small/Medium/Large/Max at CNY 40/200/500/1,000 with 20k/100k/250k/500k AFP credits per month covering text, image, video, vector and speech plus a dedicated Harness; Small excludes video generation. Active promotions: deepseek-v4.1-flash at half the existing deduction coefficient in Coding Plan until 10/30, Kimi-K2.8-Preview at Agent Plan-equivalent 6x value until 9/30, Auto mode at coefficient 1 until 11/8, and the 2.5x off campaign to 11/8. The ban on using Coding Plan Base URL / API keys in non-AI-coding tools remains — it can be flagged as abuse and lead to suspension or account ban.",
-   "deadline": "2026-11-08"
+   "deadline": "2026-11-08",
+   "note": " Updated in 2026-12-16 daily round."
   },
   {
    "name": "Volcano Ark Agent Plan",
@@ -4540,8 +4553,8 @@
   {
    "name": "Tencent Cloud Token Plan 13-model 6.5折 (12/10 backfill)",
    "owner": "Tencent Cloud",
-   "billing": "new round 6.5折 on 13 models; kimi-k3.1-pro reduced from prior 9折 to 6.5折, ends 2026-12-15 12:00; general tiers CNY39/99/299/599, Hy activity CNY28/78/238/468",
-   "note": "Backfilled 12/10; kimi-k3.1-pro discount deepens rather than expiring — rare move by Tencent during flat-price period."
+   "billing": "updated 2026-12-15 23:02: campaign extended to 2026-12-16 12:00; DS-V4.1-Flash-1214 3x and Kimi K2.8 Preview 20% off run to 2026-12-31 12:00",
+   "note": "Backfilled 12/10; kimi-k3.1-pro discount deepens rather than expiring — rare move by Tencent during flat-price period. Updated in 2026-12-16 daily round."
   },
   {
    "name": "Anthropic Claude pricing 12/9 recheck (Fable 5.2 / Sonnet 4.6 selector)",
@@ -4572,6 +4585,12 @@
    "owner": "DeepSeek",
    "billing": "List price unchanged: peak input ¥2 / output ¥8 per million, off-peak ¥1 / ¥4, cache-hit price retained; call name deepseek-flash unchanged",
    "note": "Released 12-14, web/App/API switched simultaneously, MIT weights on Hugging Face + ModelScope. 763B total / 16B active, jointly trained by NVIDIA + Ascend 950DT (first time dual-architecture named in a flagship release note). Official model card: Terminal-Bench 4.1 39.2→61.1, OSWorld V2.1 74.9→83.3, SWE-sweep 4.9→13.1, THU-ResearchMath 42.7→65.7; adds native Computer Use + parallel tool calls. Benchmarks are vendor self-tests (coding via Claude Code harness); third-party retest pending. Source: 腾讯云开发者社区/同花顺/CSDN/新浪财经/AGI Pulse 12-14."
+  },
+  {
+   "name": "Aliyun Bailian DeepSeek off-peak expansion (2026-12-18)",
+   "owner": "Alibaba Cloud",
+   "billing": "API pay-as-you-go and Token Plan personal/team; unit prices unchanged",
+   "note": "From 2026-12-18 00:00 UTC+8: peak weekdays 09-12 and 14-18; off-peak weekdays 00-09, 12-14, 18-24 plus weekends/public holidays."
   }
  ],
  "model_token_prices_per_MTok": [
@@ -5450,6 +5469,60 @@
   }
  ],
  "upcoming_deadlines": [
+  {
+   "date": "2027-01-14",
+   "event": "GitHub Copilot默认code review档位改Adaptive",
+   "status": "scheduled",
+   "days_remaining": "29"
+  },
+  {
+   "date": "2026-12-31",
+   "event": "腾讯DS-V4.1-Flash-1214 3折与Kimi K2.8 Preview 8折结束",
+   "status": "scheduled",
+   "days_remaining": "15"
+  },
+  {
+   "date": "2026-12-31",
+   "event": "GitHub自动Adaptive code review 30%优惠结束",
+   "status": "scheduled",
+   "days_remaining": "15"
+  },
+  {
+   "date": "2026-12-24",
+   "event": "智谱GLM-5.3-Flash 5折结束",
+   "status": "scheduled",
+   "days_remaining": "8"
+  },
+  {
+   "date": "2026-12-21",
+   "event": "百度千帆双十二活动收官",
+   "status": "scheduled",
+   "days_remaining": "5"
+  },
+  {
+   "date": "2026-12-20",
+   "event": "硅基流动Xing4.1-Preview 2折结束",
+   "status": "scheduled",
+   "days_remaining": "4"
+  },
+  {
+   "date": "2026-12-18",
+   "event": "Kimi Code K3/K3-256k 20:00下线",
+   "status": "scheduled",
+   "days_remaining": "2"
+  },
+  {
+   "date": "2026-12-18",
+   "event": "阿里百炼DeepSeek闲时范围扩大生效",
+   "status": "scheduled",
+   "days_remaining": "2"
+  },
+  {
+   "date": "2026-12-16",
+   "event": "腾讯Token Plan 13模型活动与Hy4 5折截止（官方延期至12/16 12:00）",
+   "status": "scheduled",
+   "days_remaining": "0"
+  },
   {
    "date": "2026-12-04",
    "event": "Google Black Friday new-subscriber AI Pro 119.99/yr (pay 60%) ends",
@@ -8567,6 +8640,31 @@
  ],
  "latest_news": [
   {
+   "date": "2026-12-16",
+   "head": "硅基流动Xing4.1-Preview免费结束，12/16-20转2折。",
+   "detail": "Free window closed 2026-12-15 23:59. Discount requires real-name verification; quota and final price subject to current price page. SiliconFlow itself has no official Coding/Token subscription."
+  },
+  {
+   "date": "2026-12-16",
+   "head": "阿里百炼12/18起扩大DeepSeek闲时窗口，单价不变。",
+   "detail": "Peak becomes weekdays 09-12 and 14-18. Off-peak becomes weekdays 00-09, 12-14, 18-24 plus weekends/public holidays. Covers API pay-as-you-go and Token Plan personal/team; no code change."
+  },
+  {
+   "date": "2026-12-16",
+   "head": "GitHub Copilot接入Kimi K3.1 Pro；code review五项能力GA，自动Adaptive审查7折至年底。",
+   "detail": "Kimi K3.1 Pro is hosted on Fireworks AI and metered in AI Credits at Moonshot list rates; usage-based plans only, Business/Enterprise off by default. Adaptive/Max and three scans GA. Automatic Adaptive reviews 30% off through 2026-12-31 PT. Default changes Balanced to Adaptive on 2027-01-14."
+  },
+  {
+   "date": "2026-12-16",
+   "head": "火山Coding Plan新增deepseek-v4.1-flash-1214，享Agent Plan同级3折抵扣。",
+   "detail": "Official feature release 12/15. Agent Plan Medium/Large/Max also added the model. Existing Auto 0.5 to 2027-03-31, MiniMax M4 1.6 to 12-21, GLM-5.4 3.6 and Kimi K3.1 Pro 0.7 to 2027-01-31 remain."
+  },
+  {
+   "date": "2026-12-16",
+   "head": "腾讯Token Plan 13模型活动延期至12/16 12:00，并新增1214 3折与K2.8 8折至12/31。",
+   "detail": "Official page updated 2026-12-15 23:02. Corrects prior report of 12/15 expiry. New DS-V4.1-Flash-1214: input 6/output 24/cached 0.12 points per MTok. Kimi K2.8 Preview: 104/432/27.2 points per MTok."
+  },
+  {
    "date": "2026-12-15",
    "head": "MiniMax M Plan全档接入自部署DS-V4.1-Flash，按DeepSeek刊例价给数倍用量。",
    "detail": "Announced evening 12-13 via official docs. API price = DeepSeek list (off-peak ¥1/peak ¥2 in, ¥4/¥8 out per million); M Plan adds several times usage. DeepSeek Flash off-peak 50% covers all subscriptions/paid credit packs and works in any Agent tool — separate from MiniMax own-model 0.5x (23:00-09:00 inside MiniMax Code only). End date TBA."
@@ -11456,6 +11554,10 @@
   }
  ],
  "trends": [
+  {
+   "date": "2026-12-16",
+   "trend": "Flat-price day 57: the actionable changes are calendar and eligibility changes rather than list-price changes. Tencent extended its 13-model/Hy4 campaign to Dec 16 noon and added two Dec 31 model discounts; Volcengine added DS-Flash-1214 at Agent-Plan-equivalent 3x deduction; GitHub added Kimi K3.1 Pro and made Adaptive review GA with a temporary 30% credit discount; Aliyun will widen DeepSeek off-peak hours from Dec 18 without changing unit prices. Rule: re-check official activity pages before deleting expired rows, because same-day revisions can move deadlines."
+  },
   {
    "date": "2026-12-15",
    "trend": "Flat-price day 56: competition moved to the \"subscription container\" and the \"expiry calendar\". Official pay-as-you-go prices unchanged, but two moves not on the price list: (1) subscriptions become multi-model containers — MiniMax M Plan adds self-hosted DS-V4.1-Flash at DeepSeek list price with several times usage, while DeepSeek 1214 strengthens the pay-as-you-go floor with no price rise + MIT weights; \"whose models a subscription can hold\" starts to matter more than unit price; (2) expiry dates reach the bill before launches do — 12/15 closes four lines at once (Tencent 13-model/Hy4 5x at 12:00, Siliconflow Xing4.1 free at 23:59, Tianyi 10亿 coupon, supercomputing flash sale) plus Bailian decision-model-preview retirement. Rule: in a flat period, first cross off today's expired promos, then see what remains in the subscription container. Z.ai GLM Coding Lite $12.60 (annual) topping the Value× board shows value is measured as \"how much per dollar\", not absolute price."
