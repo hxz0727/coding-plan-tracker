@@ -1,10 +1,22 @@
 {
  "meta": {
   "title": "AI Coding Plan & Token Plan Tracker",
-  "updated": "2026-12-16",
+  "updated": "2026-12-18",
   "cadence": "Daily 09:05",
   "currency": "USD unless noted",
   "sources": [
+   {
+    "date": "2026-12-18",
+    "items": [
+     "智谱 12/12 发布 GLM-5（744B/40B激活、28.5T预训练、开源SOTA、Coding逼近Opus4.5）并对 GLM Coding Plan 涨价≥30%、取消首购优惠、老用户价格不变（目录¥118/538/1078，现价约8折94.4/430.4/862.4）",
+     "OpenAI 12/14 起 Plus/Pro/Business 的 ChatGPT 与 Codex 共用一份按token计量的统一额度池，仅 Instant 纯文字聊天免扣，语音/生图/高effort同池（生图≈3-5倍），Pro 获一次免费重置，2200+回帖抗议隐性降配；价格未变；12/23 旧 GPT-5.6 Sol/Terra 退役",
+     "Google 12/16 首卖 Gemini Team：Standard $20/席/月（年付，月付$25）、Premium $100（月付$125，5×），≤200席，Claude模型默认关需预付credits；Workspace账号三条合规路径；12/15 gemini-4-argon 强制路由至 carbon；2027/1/12 起 Gemini 4 隐式缓存写入按基础输入价1.25×计费",
+     "Anthropic Claude Duet 12/10 起每周 $500 推广额度（Pro/Max/Ultra 与付费Team，24h或封顶$75、周清零，仅补Duet自身任务，至2027/1/8 PT），Claude标价未动；12/7起购买的用量积分12个月到期；ANT 12/17 收$138.85 +5.67% 创新高、较$83发行+67%、12/21 纳入 Nasdaq-100",
+     "MiniMax 12/17 起 M Plan 全档（Go/Explore/Build/Scale）新增 DeepSeek-V4.1-Flash，与M4一样只计周限额无5h限制，官方测算token成本降约72%、同额度约3×任务；12/18 20:00 Kimi K3/k3-256k 从 Kimi Code Plan 下线迁 K3.1 Pro，Copilot 与火山方舟同步下架K3",
+     "阿里云百炼 12/18 00:00 起 DeepSeek 闲时范围扩至工作日 0-9/12-14/18-24 及周末节假日全天，忙时压缩到工作日 9-12/14-18，单价不变、无需改代码，覆盖 deepseek-v4.1-flash-1017/v4.1-flash/v4-pro-0813/v4-flash-0731（含1214），API按量与Token Plan个人/团队版同步",
+     "公众号「AI 模型优惠速报」12/18 凌晨档 303 条（横盘第59天、近24h零新增国内活动、无到期删行）：腾讯个人版优惠活动1 于12/16 12:00到期、Qoder Bot限免12/17/ TRAE中国版M4新注册限免12/16收官；火山minimax-m4 8折12/21、智谱Flash 5折12/24、千帆双12 12/21、百炼新客5折与Copilot Fusion/Adaptive 30% 12/31到期"
+    ]
+   },
    {
     "date": "2026-12-16",
     "items": [
@@ -4591,6 +4603,48 @@
    "owner": "Alibaba Cloud",
    "billing": "API pay-as-you-go and Token Plan personal/team; unit prices unchanged",
    "note": "From 2026-12-18 00:00 UTC+8: peak weekdays 09-12 and 14-18; off-peak weekdays 00-09, 12-14, 18-24 plus weekends/public holidays."
+  },
+  {
+   "name": "智谱 GLM Coding Plan 涨价 + GLM-5 (2026-12-12)",
+   "owner": "Zhipu AI",
+   "billing": "List price Lite ¥118 / Pro ¥538 / Max ¥1,078 per month (site ~20% off: 94.4/430.4/862.4); quarterly 80% / annual 70% off retained; first-purchase discount CANCELLED; existing subscribers keep old price",
+   "note": "GLM-5 (744B total / 40B active, 28.5T pretraining, open-source SOTA, Coding near Claude Opus 4.5) launched 12/12; Coding Plan price raised ≥30% same day — first outright price hike by a leading domestic vendor during the 59-day flat-price run."
+  },
+  {
+   "name": "OpenAI ChatGPT + Codex unified shared allowance (2026-12-14)",
+   "owner": "OpenAI",
+   "billing": "Prices unchanged: Free $0 / Go $8 / Plus $20 / Pro $100, $200, $500 / Business $25 per seat ($20 annual)",
+   "note": "From 12/14 Plus/Pro/Business ChatGPT (Chat+Work) and Codex share one token-metered allowance; only Instant text chat is exempt; voice, image generation, higher reasoning and Codex draw from same pool (image ≈3-5x a no-image turn); Pro gets one free reset; 2,200+ forum replies protest \"hidden downgrade\" for dual-use Plus; 12/23 legacy GPT-5.6 Sol/Terra retire."
+  },
+  {
+   "name": "Google Gemini Team plans (2026-12-16)",
+   "owner": "Google",
+   "billing": "Team Standard $20/seat/month billed annually ($25 monthly); Team Premium $100/seat/month ($125 monthly, 5x usage); up to 200 seats",
+   "note": "First sale of Gemini Team on Antigravity pricing page 12/16; per-seat independent quota (~1x / 5x Pro); Claude models off by default and require prepaid credits; Workspace accounts can log in via three compliant paths (zero-GCP Gemini Team / Workspace prepaid PAYG / GCP Gemini Enterprise). Personal tiers unchanged (Pro $19.99, Ultra $99.99/$199.99, AI Plus $4.99)."
+  },
+  {
+   "name": "Anthropic Claude Duet promotion credit (2026-12-10)",
+   "owner": "Anthropic",
+   "billing": "$500/week promotion credit for Pro/Max/Ultra and paid Team with Duet enabled; capped at $75 per 24h, resets weekly, expires 2027-01-08 23:59 PT",
+   "note": "Credit applies only to Duet's own tasks; Claude Code sessions, Cowork, Fast mode and Fable on standard Pro/Team seats started by Duet are excluded. Claude list prices unchanged. Usage credits purchased from 12/7 expire 12 months (Japan 6 months; Canada/Taiwan no expiry)."
+  },
+  {
+   "name": "MiniMax M Plan full-tier DeepSeek-V4.1-Flash integration (2026-12-17)",
+   "owner": "MiniMax",
+   "billing": "All M Plan tiers (Go ¥49 / Explore ¥119 / Build ¥469 / Scale ¥1,299) gain DeepSeek-V4.1-Flash; weekly-only quota, no 5h limit",
+   "note": "From 12/17 all tiers add DeepSeek-V4.1-Flash alongside M4 (M4 plans/reviews, DS handles retrieval/coding/tests); official estimates ~72% token cost reduction, ~3x tasks per allowance. M4 + DS-Flash two rule sets."
+  },
+  {
+   "name": "Kimi K3 / k3-256k retirement (2026-12-18)",
+   "owner": "Moonshot AI",
+   "billing": "Migration to k3.1-pro; Kimi tiers unchanged (Go ¥49 / Plus ¥99 / Pro ¥199 / Max ¥699 / Ultra ¥1,399)",
+   "note": "K3 and k3-256k retire from Kimi Code Plan at 20:00 UTC+8 on 12/18; Copilot and Volcengine Ark also deprecated K3. K3.1 Pro unlocks 1M context and Highspeed from Pro tier."
+  },
+  {
+   "name": "Alibaba Bailian DeepSeek off-peak expansion (effective 2026-12-18)",
+   "owner": "Alibaba Cloud",
+   "billing": "Off-peak ~half of peak price, unchanged; off-peak expanded to weekdays 00-09/12-14/18-24 + weekends/holidays, peak weekdays 09-12/14-18; no code changes",
+   "note": "Effective 00:00 UTC+8 12/18; covers deepseek-v4.1-flash-1017, v4.1-flash, v4-pro-0813, v4-flash-0731 (incl. 1214); applies to API PAYG and Token Plan personal/team editions across all regions. Practical equivalent: weekday noon/evening and all weekend become half-price."
   }
  ],
  "model_token_prices_per_MTok": [
@@ -5466,6 +5520,18 @@
    "api_price_published": "2026-12-13",
    "date": "2026-12-15",
    "note": "API price identical to DeepSeek official list (off-peak ¥1 / peak ¥2 input, off-peak ¥4 / peak ¥8 output per million); M Plan adds several times the usage. DeepSeek Flash off-peak 50% covers all subscriptions and paid credit packs in any Agent tool; MiniMax own models 23:00-09:00 at 0.5x inside MiniMax Code only — two independent rule sets."
+  },
+  {
+   "model": "智谱 GLM-5 (2026-12-12 launch, subscription-only)",
+   "api_price_published": "Not published (no standalone PAYG API)",
+   "date": "2026-12-18",
+   "note": "744B total / 40B active, 28.5T pretraining tokens, open-source SOTA, Coding near Claude Opus 4.5, #1 open-source on BrowseComp/MCP-Atlas/tau2-Bench; GLM Coding Plan raised ≥30% same day (list ¥118/538/1078, site ~8-fold 94.4/430.4/862.4), first-purchase discount cancelled, existing subscribers unchanged; no standalone per-million-token API price or weights published yet."
+  },
+  {
+   "model": "Google Gemini 4 Argon forced route to Carbon (2026-12-15)",
+   "api_price_published": "2026-12-01",
+   "date": "2026-12-18",
+   "note": "Cloud API from 12/15 forces gemini-4-argon requests to gemini-4-carbon at $4 input / $0.20 cached / $20 output per million; from 2027-01-12 Gemini 4 implicit cache writes billed at 1.25x base input price (default on; opt out with cache_control: off)."
   }
  ],
  "upcoming_deadlines": [
@@ -8636,6 +8702,54 @@
    "event": "Multiple promos close + Gemini 3.8/3.6 Flash intro pricing ends (doubles 2027-01-01)",
    "status": "scheduled",
    "days_remaining": "16"
+  },
+  {
+   "date": "2026-12-18",
+   "event": "Kimi K3 / k3-256k 20:00 从 Kimi Code Plan 下线（迁 K3.1 Pro）；Copilot 同步下架 K3",
+   "status": "scheduled",
+   "days_remaining": "0"
+  },
+  {
+   "date": "2026-12-20",
+   "event": "硅基 Xing4.1-Preview 2 折结束；讯飞 Spark-X2.6 10 亿额度截止",
+   "status": "scheduled",
+   "days_remaining": "2"
+  },
+  {
+   "date": "2026-12-21",
+   "event": "火山 minimax-m4 8 折与百度千帆双12 收官；Anthropic 纳入 Nasdaq-100（开盘前）",
+   "status": "scheduled",
+   "days_remaining": "3"
+  },
+  {
+   "date": "2026-12-23",
+   "event": "OpenAI 旧 GPT-5.6 Sol / Terra 退役，迁移 GPT-6.2 Sol",
+   "status": "scheduled",
+   "days_remaining": "5"
+  },
+  {
+   "date": "2026-12-24",
+   "event": "智谱 GLM-5.3-Flash 5 折结束",
+   "status": "scheduled",
+   "days_remaining": "6"
+  },
+  {
+   "date": "2026-12-31",
+   "event": "Claude Duet 每周 $500 推广额度结束（2027/1/8）；Gemini 4 缓存写入 1.25×（2027/1/12）；Copilot 默认审查档改 Adaptive（2027/1/14）；火山 GLM-5.4/K3.1 Pro/DS 3 折到期（2027/1/31）",
+   "status": "scheduled",
+   "days_remaining": "13"
+  },
+  {
+   "date": "2027-01-08",
+   "event": "Anthropic Claude Duet 每周 $500 推广额度结束（23:59 PT）",
+   "status": "scheduled",
+   "days_remaining": "21"
+  },
+  {
+   "date": "2027-01-12",
+   "event": "Google Gemini 4 隐式缓存写入按基础输入价 1.25× 计费",
+   "status": "scheduled",
+   "days_remaining": "25"
   }
  ],
  "latest_news": [
@@ -11551,9 +11665,48 @@
    "date": "2026-12-10",
    "head": "Time-of-day discount map: MiniMax 0.5x night, Qoder Qwen3.8-Max 4折, Zhipu off-peak 5折, Qianfan 4/5折; DeepSeek peak pricing as usual on Thursday.",
    "detail": "MiniMax M Plan 23:00–09:00 language models at 0.5x subscription allowance (third-party tools/credit packs excluded, no end date). Qoder Qwen3.8-Max 22:00–08:00 at 4折 Credits to 12-31. Zhipu off-peak 5折 + idle tasks free. Qianfan night 22:00+ Qwen 4折/DeepSeek 5折. DeepSeek weekday peak 9–12/14–18 doubled — move batch jobs after 22:00."
+  },
+  {
+   "date": "2026-12-18",
+   "head": "智谱 12/12 发布 GLM-5（744B）并对 Coding Plan 涨价 ≥30%、取消首购优惠，老用户不变。",
+   "detail": "List Lite ¥118 / Pro ¥538 / Max ¥1,078 (site ~20% off 94.4/430.4/862.4); quarterly 8-fold / annual 7-fold retained; GLM-5 open-source SOTA, Coding near Claude Opus 4.5. First outright price hike by a leading domestic vendor during the 59-day flat-price run; stock opened +8.77% on 12/12."
+  },
+  {
+   "date": "2026-12-18",
+   "head": "OpenAI 12/14 起 Chat 与 Codex 共用一份 token 池，仅 Instant 文字免扣。",
+   "detail": "Plus/Pro/Business unified allowance; Enterprise beta; voice/image/higher-reasoning/Codex all draw from same pool (image ≈3-5x a no-image turn); Pro gets one free reset; 2,200+ forum replies protest hidden downgrade for dual-use Plus; prices unchanged; 12/23 legacy Sol/Terra retire."
+  },
+  {
+   "date": "2026-12-18",
+   "head": "Google 12/16 首卖 Gemini Team（$20/$100 每席年付），Workspace 账号三条路径打通。",
+   "detail": "Team Standard $20/seat/month annual ($25 monthly), Premium $100 ($125 monthly, 5x); up to 200 seats, per-seat quota, Claude off by default requiring prepaid credits; 12/15 Argon forced route to Carbon; 2027/1/12 Gemini 4 cache writes billed 1.25x."
+  },
+  {
+   "date": "2026-12-18",
+   "head": "Anthropic Claude Duet 每周 $500 推广额度（至 2027/1/8），ANT 12/17 创新高。",
+   "detail": "Weekly $500 for Pro/Max/Ultra and paid Team with Duet enabled, capped $75/24h, reset weekly, only Duet own tasks; Claude list prices unchanged; ANT closed $138.85 (+5.67%) 12/17, +67% vs $83 IPO, Nasdaq-100 inclusion 12/21."
+  },
+  {
+   "date": "2026-12-18",
+   "head": "MiniMax 12/17 全档接入 DS-V4.1-Flash；Kimi K3 12/18 20:00 退场迁 K3.1 Pro。",
+   "detail": "All M Plan tiers gain DeepSeek-V4.1-Flash with weekly-only quota and no 5h limit; official ~72% token cost reduction. K3/k3-256k retire from Kimi Code Plan, Copilot and Volcengine Ark also deprecate K3."
+  },
+  {
+   "date": "2026-12-18",
+   "head": "百炼 DeepSeek 闲时扩容今日 00:00 生效，单价不变。",
+   "detail": "Off-peak expanded to weekdays 00-09/12-14/18-24 + weekends/holidays; peak compressed to weekdays 09-12/14-18; covers four DeepSeek models incl. 1214; API PAYG and Token Plan personal/team; no code changes needed."
+  },
+  {
+   "date": "2026-12-18",
+   "head": "横盘第 59 天：12/18 速报 303 条、近 24h 零新增国内活动、无到期删行。",
+   "detail": "Tencent personal Token Plan promo 1 ended 12/16 12:00; Qoder Bot free 12/17 and TRAE China M4 new-user free 12/16 wrapped up; Volcengine minimax-m4 8-fold 12/21, Zhipu Flash 5-fold 12/24, Qianfan Double-12 12/21, Bailian new-user 5-fold and Copilot Fusion/Adaptive 30% 12/31."
   }
  ],
  "trends": [
+  {
+   "date": "2026-12-18",
+   "trend": "Flat-price day 59 interrupted by the first outright domestic price hike, while overseas competition moved from unit price to \"who shares one allowance pool\". (1) Zhipu launched GLM-5 (744B, open-source SOTA) on 12/12 and raised GLM Coding Plan ≥30% same day (cancelling first-purchase discount, existing subscribers unchanged) — the \"hike spreads from overseas to domestic\" prediction finally realized by a leading domestic vendor, justified by demand and compute cost, not monopoly. (2) OpenAI merged Chat+Work+Codex into one token pool on 12/14 (only Instant text exempt, 2,200+ protests), Google first-sold Gemini Team ($20/$100 per seat, Claude off by default) on 12/16, Anthropic gave Duet $500/week for Duet-only tasks — all kept the $20 anchor and changed who shares the pool and what it contains. (3) Actionable: distinguish new vs existing subscribers on hikes (Zhipu existing keep old price); check the exempt boundary of shared pools (only Instant text is free at OpenAI); prioritize handoffs over launches (MiniMax all-tier DS-Flash integration at -72%, Kimi K3 retirement to K3.1 Pro, Bailian off-peak expansion) — these never enter comparison tables yet are what actually change the bill."
+  },
   {
    "date": "2026-12-16",
    "trend": "Flat-price day 57: the actionable changes are calendar and eligibility changes rather than list-price changes. Tencent extended its 13-model/Hy4 campaign to Dec 16 noon and added two Dec 31 model discounts; Volcengine added DS-Flash-1214 at Agent-Plan-equivalent 3x deduction; GitHub added Kimi K3.1 Pro and made Adaptive review GA with a temporary 30% credit discount; Aliyun will widen DeepSeek off-peak hours from Dec 18 without changing unit prices. Rule: re-check official activity pages before deleting expired rows, because same-day revisions can move deadlines."
