@@ -1,7 +1,7 @@
 # AI Coding Plan & Token Plan 动态追踪
 
 > 跟踪主流 AI 编程工具（Coding Plan）与按 Token 计费方案（Token Plan）的最新动态、厂商套餐、价格与订阅方式。
-> **最新更新：2026-12-18** ｜ 更新频率：每日 09:05（自动化）
+> **最新更新：2026-12-21** ｜ 更新频率：每日 09:05（自动化）
 > 数据来源：各厂商官方定价页 / 官方文档 / 官方博客 + 第三方价格追踪（截至 2026-09-08 交叉验证；aipricing.guru / llmreference / codingplan.org 每日快照核验；9/8 新增：OpenAI GPT-6 Astra 发布（9/3，央视/财联社/ET）、GitHub Copilot 9/1–9/4 changelog（GPT-6 Astra + Fable 5.1 入模型选择器、四模型退役、PR approval、9/3 重开注册）、Anthropic IPO 时间线（Nasdaq/鉅亨/百度百科，S-1 9 月下旬公开、10 月路演、11 月上市、$2T）、Moonshot/Kimi 港股递表（9/3，晚点/新浪/36氪，估值 $50B）、天猫「AI 空间站」国产 Token 上架（9/2–9/3，财闻/同花顺）、智谱 GLM-5.3-Flash 夜间畅用 + 5 折 9/9 截止、史佚Agent 9/4 国内 Token Plan 横评；9/10 新增：DeepSeek V4.1 Flash 发布（9/10 12:00 起 Flash 系列峰谷降价，闲时缓存命中 ¥0.02/百万，V4 Pro 请求自动路由至 V4.1 Flash）+ DeepSeek 科创板 IPO 筹备（中信证券，年内启动，两轮累计募资超 1000 亿元）；9/11 新增：DeepSeek V4.1 Flash 规格与计费细则补全 + 9/14 12:00 北京 V4 Pro→V4.1 Flash 自动路由硬截止确认（Yotta Labs / TokenCost / eeselAI 9/11 核验：552B 参数、1M 上下文、原生多模态、思考默认开、峰谷 UTC 窗口）、Anthropic IPO 窗口后移（Reuters 9/5：S-1 9 月下旬公开、路演最早 10 月中旬、上市 10 月下旬、拟设 $15B 循环信贷）；9/14 新增：DeepSeek V4.1 Flash GA 正式铺开 + V4 Pro 9/14 12:00 北京硬路由退役正式生效（deepseek.com 官方新闻页 / 百度百科 / Pandaily 9/14 核验：552B Causal-Encoder-Decoder MoE、原生多模态、9/10 峰谷价生效、WorkBuddy/CodeBuddy + OpenCode 官方合作伙伴全量接入）、Cursor 被 SpaceX 以 $60B 收购 8/14 交割（SpaceXAI 部门，overpayingforai 9/12：Continue 被 Cursor 收购、Roo Code 归档、Auto 按所选模型 API list price 计费）、阿里云百炼 Token Plan 个人版升级（新增 12 项 Harness 权益 + 超额 88 折 + 覆盖 18+ 旗舰模型 + 新增 HappyHorse1.1/DeepSeek-V4-Pro）+ Qwen3.8-Max 首发 5 折（¥6/¥12 每百万）；9/15 新增：Anthropic 公开 S-1「9/8 当周」窗口正式落空、现锚定 9 月下旬披露（Reuters 经 Calcalistech 9/15 复核：路演不早于 10 月中旬、上市 11 月中期选举前、$15B 循环信贷）、智谱天猫官方旗舰店四档 GLM Coding Plan 细节（网易/21 世纪经济报道 9/14：Lite ¥118/Pro ¥538/Max ¥1,078/团队版 ¥598、年销量 100+、粉丝近 5,000）、DeepSeek V4.1 Pro 截至 9/15 仍未发布（ai-indeed/orcarouter/Yotta Labs 9/11–9/15 多源 corroboration：官方仅确认「开发中、时间待定」）；9/16 新增：GitHub Copilot 9/14–9/15 changelog（auto 模型选择支持成本/质量配置、custom properties 建议）、OpenAI 拟 11/12 终止向 Cursor 直供模型（8/28 通知、post-SpaceX 收购、aibesttool 9/2 核验）、Codex \$200 Pro 档新订阅因 Astra 需求暂停（Tibo ~9/11）、智谱 GLM Coding Plan 积分制+高峰 3× 扣减细节（smzdm/知乎 9 月）；9/17 新增：OpenAI 拟 10/14 退役 GPT-5.5（ChatGPT/Codex 全档、API 不受影响、迁移 GPT-5.6-Sol、oday-bakkour 9/16 复核）、DeepSeek V4 Pro→V4.1 Flash 自动路由 9/11 撤回未生效（V4 Pro 仍正常服务、闲时 $0.66/$1.98，OrcaRouter 9/17 双重复核）、Claude Code 2.1.273 巨量更新（9/16 代码审查+产物发布修复、Cowork 并入主聊天+Design/Slides/Docs 接入 Claude Code）、GitHub Copilot「3-in-1」行内补全统一模型（9/16）、Bolt.new Bolt Forge+$9/月 Bolt Lite（9/17）、Amp 自带入算力/模型 Key 免费（9/13）、Cognition SWE-2 编程模型（FrontierCode 1.1 50%、比 Fable 5.1 低 64% 成本）、Anthropic IPO 截至 9/16 EDGAR 仍无公开 S-1（Nvidia 基石最高 $10B、OpenAI IPO 推迟至 2027、DeepSeek $71B 投前估值融资+拟任首位 CFO；9/24 新增：**Claude Opus 5.5 正式发布**（9/22，\$4/\$20、cache read 降至 \$0.20、1M 上下文、SWE-bench Pro 89.9%、Terminal-Bench 4.0 66.4%；API id `claude-opus-5-5`；**Fable 5.2 最终未发布——9/19–9/20 的「5.2 灰度」实为 Opus 5.5**，同日进入 Claude Code v2.1.280 默认与 GitHub Copilot 四档）、**OpenAI GPT-6 Sol/Luna 永久降价 50%**（Sol \$2/\$10、Luna \$0.10/\$0.50，1.05M 上下文、缓存读 90% 折扣、`gpt-6-sol`/`gpt-6-luna`，同日进 Copilot）、**GitHub Copilot 三款前沿模型「默认自动开启 + 按供应商列表价计费、不公示倍率」**（固定席位费转为不可控变动成本，治理/预算风险）、**Copilot 10/19 退役清单明确**（Gemini 3.7 Flash / GPT-5.5 / GPT-5.4 / GPT-5.4 mini / GPT-5 mini / Grok 4.5，覆盖 Chat / inline edits / ask / agent / completions）、**Anthropic IPO 由 10 月推迟至 11 月**（WSJ 9/18；9/24 更报道「推迟至中期选举后」，截至 9/24 仍无公开 S-1）、**智谱 ZCode 整改闭环**（v3.14.0 移除 RepoWiki 与仓库快照生成/上传路径、代码 9/21 GitHub 开源 Apache-2.0、信通院+绿盟核查确认阿里云 OSS 数据对象已删除、承明科技撤回函件；股价三日累计跌逾 16%）、**火山方舟 9/23–10/30 deepseek-v4.1-flash 在 Coding Plan 抵扣系数 5 折** + 9/18–9/30 Kimi-K2.8-Preview 可用量相当于 Agent Plan 6 折 + 非编程工具使用套餐的封号红线重申、**腾讯云 WorkBuddy / CodeBuddy 均 198 元/月**（9/23 深圳国际通用 AI 博览会）、**Kimi K3.1 传 10 月发布**（Low/High/Max 三档推理 + 1M 上下文 + Agent/Swarm）、**OpenCode 1.18.32 接入 Grok 4.7 与 DeepSeek V4.1 Flash**、**DeepSeek V4.1 Flash 周用量 +483.62%**（AGI Market Watch，9/10 降价后由第 9 升至第 2）；9/28 新增：GitHub Copilot 9/28 三端合一 + Balanced 默认生效与 **9/24 changelog 「功能默认启用」策略（10/22 生效）**（github.blog / highcircl / ai.wain / ainewsbank / dev.to 9/24–9/26）、**9/25 Copilot app 本地沙箱**（GitHub changelog 9/25）、**OpenAI 暂停前沿模型工具调用训练（9/25 技术报告）**（光明网/证券时报/第一财经/IBTimes/Straits Times 9/26–9/27）、**Sonnet 5.5 误传澄清**（Startup Fortune 9/26 + AIBase 9/27 + Anthropic 模型页）、**Anthropic S-1 截至 9/26 EDGAR 仍空**（forkast.news / cvj.ai / Saxo 9/25 / Times of India）、**OpenAI DevDay 9/29 + ChatGPT Pro Max \$500 泄露**（eyestech / tmtpost / orcarouter / php.cn / HuggingNews 9/24–9/27）、**Google Gemini 4 post-training + Gemini 3.8 Flash TTS**（ET CIO / The Information AI Agenda Live Summit）、**智谱 GLM Coding Plan 国际 9 月调价 + 9/25–10/7 全天非高峰价**（felloai / usagepricing.com / Z.ai subscribe 页）、**国内 Token Plan 价目速查**（h89.cn / 阿里云开发者社区 9 月）、**MiniMax 9/5 暂停 Token Plan for Teams 新购**（usagepricing.com）、**DeepSeek V4.1 Pro 至 9/27 仍无发布**（OrcaRouter 9/27 复核）；9/30 新增：OpenAI DevDay 2026 落地（9/29，GPT-6.1 Sol \$2/\$10/缓存 \$0.10、\$500 Pro 500、\$200 Pro 额度腰斩、Astra Ultrafast \$60/\$300、GPT-6.1 Astra 因安全无限期搁置）（Business Insider / Engadget / Firstpost / pivotnews / eesel.ai / letsdatascience / 香港经济日报 / 腾讯新闻 9/29–9/30）、火山方舟官方文档 9/30 复核（Agent Plan 抵扣系数活动：Auto 0.5 至 11/08、deepseek-v4.1-flash 5 折 9/15–10/30、kimi-k2.8-preview 6 折 9/17–10/14）、SegmentFault / 博客园「9 家 Token Plan 横评」（阿里/腾讯/七牛/百度/火山）、阿里云开发者社区 1766840（百炼 Coding Plan 仅 Pro 档）、aipricing.guru 9/29 快照、DeepSeek 官方定价页 9/30 复核。；9/30 补充（本问触发）：百度千帆 Token Plan 个人版官方文档（9/24 口径：四档 Token / 积分双额度、积分制与 Token 制定义差异、国庆畅享 9/24–10/7、梯度折扣工作日白天 2 折 / 夜间 0.5 折 / 周末 1 折、企业版席位价 ¥149/419/989/1398）、百度智能云 9/24–10/7「Token 畅享四重礼」活动页（6 折活动价：DeepSeek-V4-Pro-0813 忙闲双档 ¥0.18/5.4/16.2 与 ¥0.09/2.7/8.1、DeepSeek-V4.1-Flash、GLM-5.3 全天 ¥1.2/4.8/16.8）、IT之家 / AI123 9/15「千帆 Token Plan 秋季焕新」（积分制 + GLM-5.3 上线 + 7 天重置卡）、小米 MiMo 官方 Token Plan 文档（V2.6 三款模型、Credits 扣减规则表、10/21 10:00 `mimo-v2.5-pro` / `mimo-v2.5` 下线、团队版 2 席起购）、mimo.mi.com/docs/price/token-plan、agentplans.fyi 9/22 + tokenplan.vip + aiqicha + yfarmx + tabbit.ai + tokenharbor.ai（MiMo V2.6 费率、缓存杠杆与 V2.5 退场复核）、h89.cn/archives/728（国产 Token Plan 速查 9 月版）、cnblogs / CSDN 9 月「9 家 Token Plan 横评」，本地验算：千帆 Token 制权益倍数 0.40×–5.16×、小米 Credits 恒定 1.05×–1.24×（1 Credit = ¥1e-8 与 API 1:1 交叉验证）。；9/30 再核（**积分制 vs Token 制**）：百度千帆 Token Plan 个人版官方文档 **2026-09-24 版原文**（Token 制 / 积分制定义原文、四档 10,000,000 / 42,000,000 / 230,000,000 / 700,000,000 token 与 1,400 / 6,600 / 45,000 / 165,000 积分、积分抵扣官方示例 DeepSeek-V4-Pro 853 / 10,240 / 427 = 11,520→3 积分、迁移单向与余量占比折算、积分制 5h/7d「限时取消」、7 天重置卡、升配不可降配、专属 API Key 与 OpenAI+Anthropic 双协议 Base URL、专属错误码清单）、cloud.baidu.com 定价页（首购 ¥4.9/19.9/99.9/299.9、全时段梯度折扣、新增「夜享 Tokens 加赠计划」入口——细则仅控制台可见，待核实）、极客公园（企业版四档席位与每日 21:00–08:00 指定模型 2 折积分）、CSDN 2026-09-20 四家折算（其积分系数表取自**企业版**并自述「假设个人版一致」，**本报告仅作敏感性参考、不作依据**）；本地验算：千帆两制打平阈值 Mini 7,143 / Lite 6,364 / Pro 5,111 / Max 4,242 token per credit，积分制反超所需缓存命中占比 86.1%–95.0%（档位越高门槛越低）。
 > **12/18 定时轮新增数据源**：智谱 GLM-5 发布与 Coding Plan 涨价 ≥30%（阿斯达克财经 / 第一财经 / 经济通 12/12，744B/40B 激活、28.5T 预训练、取消首购优惠、老用户不变）；OpenAI 12/14「Chat and Work are now in one place」官方更新与 SessionWatcher / 虎嗅 12/17 复核（Chat+Work+Codex 一份 token 池、仅 Instant 免扣、生图≈3–5×、2,200+ 抗议、12/23 Sol/Terra 退役）；Google 12/16 Antigravity 定价页（Gemini Team Standard \$20/Premium \$100 每席年付、≤200 席、Claude 默认关、Workspace 三条合规路径）+ 12/15 Argon→Carbon 强制路由 + 2027/1/12 缓存写入 1.25×；Anthropic 数位时代 / 官方说明中心 12/10（Claude Duet 每周 \$500 推广额度、24h 或封顶 \$75、至 2027/1/8 PT）+ Investing.com 12/17（ANT 收 \$138.85 +5.67%、较发行 +67%、12/21 纳指纳入）；阿里云百炼官方产品动态 12/15（新增 DS-V4.1-Flash-1214 夜间 5 折）+ IT之家/腾讯新闻 12/14（12/18 00:00 DeepSeek 闲时扩容、四款模型、单价不变）；MiniMax 12/17 全档接入 DS-V4.1-Flash（什么值得买 / 官方 docs，仅周限额、无 5h、成本降约 72%）+ Kimi 12/18 20:00 K3 下线（Kimi 官方编程套餐指南 / 火山 12/15 公告）；GitHub Copilot 官方 changelog 12/16（12/14 五模型退役、12/18 Kimi K3 退役、Fusion 30% 至 12/31、2027/1/14 默认 Adaptive）；公众号「AI 模型优惠速报」12/18 凌晨档 303 条（横盘第 59 天、零新增活动、无删行）。
 
@@ -50,7 +50,84 @@
 
 > **12/11 新增数据源**：公众号「AI 模型优惠速报」12/11 凌晨档 304 条（横盘第 52 天、近 24h 零新活动；补录智谱「拼好模」受邀新购首单 95 折）+ 智谱官方 GLM Coding Plan 活动页（12/11 核验：Lite/Pro/Max 现价 94.4/430.4/862.4，连续包季 8 折与包年 7 折重新可见；全档支持 GLM-5.4/5.3/5.3-Flash；受邀新购首单 95 折由官方活动入口与多源规则核对，叠加与否以结算页为准）+ 阿里云官方个人版文档（12/8 更新：新客 Lite 19.5/Essential 39.5 有效期延至 2027-01-01 00:00，而非此前速报的 12/31；四档 39/79/139/312 对应 2/4.5/8/20 万 Credits，用量包 100 元/2 万）+ 腾讯云官方活动页（12/10 15:31 更新：12/4–12/15 12:00 共 13 模型活动，Hy4 5 折、K3.1-Pro 6.5 折、GLM-5.3 4 折、GLM-5.4 8 折、DS-V4.1-Flash-1017 3 折）+ 火山官方折扣页与 Agent Plan 活动页（12/11 核验：统一活动页明确 Agent/Coding 个人版均适用，glm-5.4 系数 3.6 延至 2027-01-31，旧功能发布页的 12/7 截止已过时；Agent Small/Medium 官方活动页仍挂「限时 9.9 元起、最高 2 个月折扣」，纠正 12/9「已结束」判断；邀请首订额外 9.5 折）+ Copilot 12/14 退役公告多源复核（OneHuman / Solo Operator Stack / WhichAICoder：Fable 5→5.2 输入输出 -20%、Haiku 4.5→5.5 ≤100K -90%、3.8 Flash→Hydrogen 2×、Argon→Carbon 同价、Grok 4.6→4.7 同价、Kimi K3 替代未定）。
 
-## ⭐ 本期新增动态（2026-12-18）
+> **12/21 定时轮新增数据源**：GitHub 官方 changelog 12/18（Gemini Helium GA、MAI-Code-1.1-Flash/Kimi K3 退役）；Google Gemini API release notes 12/18（Helium 全个人计划与 API 免费层、付费 $1.50/$7.50）；OpenAI 模型发布说明（12/23 Sol/Terra 退役、GPT-6.3 Astra API）；智谱致歉信经阿斯达克/KrASIA 12/18 转述（Lite/Pro 可申请退款、GLM-5 分档灰度）；Vercel Token Pass 12/18 双档（AICoder 12/19 转述）；火山官方折扣页与 AI 套餐额度雷达 12/20 变动记录（DS-1214 替换、M4 8 折今晚收官）；公众号「AI 模型优惠速报」12/21 凌晨档 302 条（横盘第 62 天、零新上线国内活动、清理四条到期项）；纳斯达克 12/3/12/11 公告（ANT 12/21 开盘前纳入 Nasdaq-100）。
+
+## ⭐ 本期新增动态（2026-12-21）
+
+> 覆盖 12/18→12/21 窗口；**官方按量价横盘第 62 天。本期主线是「模型层换血 + 订阅服务重构 + 今日两项活动收官」**：Google/Copilot 同一天接入 Helium，Vercel 把 Token Pass 改成 $5/$20 双档，智谱为 GLM-5 灰度与升级机制致歉；国内常驻价未动，但千帆双十二与火山 M4 8 折均于今晚 23:59 结束。
+
+### 🔥 本期核心变化
+
+1. **🧠 Gemini Helium 发布，Copilot 同日 GA**：12/18 Google 发布 **Gemini Helium**，所有 Gemini 个人计划（含免费档）可用，API 免费层可用、付费 **$1.50/$7.50 每百万 token**；同日 GitHub Copilot 宣布 Helium GA，覆盖 Pro/Pro+/Max/Business/Enterprise **用量计费型**，按供应商列表价扣 AI Credits，年付仍走 premium requests 的旧订阅不含。Google 新模型上架与 Copilot 渠道扩展同步发生。
+2. **🛰️ Vercel Token Pass 重构为 $5/$20 双档**：12/18 21:30 UTC 起 **Token Pass $5/月**（最高 $100 等效额度，每 5 小时最多消耗月度额度 20%）与 **Token Pass Plus $20/月**（最高 $200、无 5h 限制）；覆盖 GLM 5.3/5.3 Flash、DeepSeek V4.1 Flash（1017/1214）、Kimi K3/K3.1 Pro、Amazon Ergo 1.0，默认 ZDR。**12/21 后 Kimi K3 已从套餐下线，新配置应直接用 K3.1 Pro**。$10 假期组合包含首月 Vercel Pro + Token Pass，至 2027/1/3。
+3. **🙏 智谱就 GLM Coding Plan 改版致歉**：12/18 官方致歉信承认**规则透明度不足、GLM-5 灰度太慢、老用户升级机制粗糙**。Max 已全量开放；Pro 已开放但高峰可能限流；Lite 将在节后非高峰逐步开放。**受影响 Lite/Pro 用户可自主申请退款**。这是继 12/12 涨价 ≥30% 后，智谱首次公开给出补偿与分档恢复路径；套餐价未因此回调。
+4. **🔁 火山支持模型切换到 DS-1214**：12/20 官方概览把 `deepseek-v4.1-flash` 更新为 **`deepseek-v4.1-flash-1214`**，旧 K3 已不在支持表；Coding ¥40/200、Agent ¥40/200/500/1,000 目录价不变。**MiniMax M4 8 折（系数 1.6）今晚 23:59 收官**；DS-1214 3 折、K3.1 Pro 5 折、GLM-5.4 8 折继续至 2027/1/31。
+5. **🧩 MiniMax M Plan 规则进一步写明**：12/20 核验确认 Go/Explore/Build 中**仅耗周额度**的模型范围扩为「M4、DeepSeek V4.1 Flash、图片和视频」；Scale 仍为全模型仅周限。国内月付 ¥49/119/469/1,299、年付买 10 送 2；旧 Token Plan 停新购。
+6. **⏰ 今日 23:59 两项活动收官**：**百度千帆双十二新客首购 5 折与老客首次续费 6 折**（Mini 4.9 / Lite 19.9 / Standard 49.9 / Pro 99.9 / Max 299.9）今晚结束；**火山 minimax-m4 8 折**今晚结束。千帆 Mini 4.9 元特惠另有页面写至 12/31，与「全档双十二首购 5 折」不是同一活动，明日应以官方现页分开确认。
+7. **🧹 四条到期项清理**：讯飞 Spark-X2.6 10 亿额度、福州鼓楼词元惠企双12 已于 12/20 收官；智谱 ZCode 本轮 1 亿 GLM-5.4 周末包 12/21 09:00 清零；硅基流动 Xing4.1-Preview 2 折 12/20 到期。Kimi App/Code 12/18 已下架 K3，但开放平台 K3 API 截至 12/21 **仍无下线通告**，不要与 Code Plan 停用混为一谈。
+8. **📈 Anthropic 今日纳入 Nasdaq-100**：纳斯达克官方确认 Fast Entry 纳入**12/21 开盘前生效**；JPMorgan 估算被动跟踪资金约需买入 **$127 亿**。第三方行情显示 ANT 12/21 收 **$155.07（+12.78%）**（该行情为非官方源，仅作市场背景）。Claude 订阅与 API 标价本期未动；**12/23 OpenAI 旧 Sol/Terra 退役**进入两天倒计时。
+9. **📉 常驻价目表仍横盘**：OpenAI、Claude、Google、Copilot、智谱、腾讯、百炼、火山、MiniMax、Kimi、MiMo 目录价本期均未调整。真正的变化集中在**新模型可用范围、旧模型退出、限时抵扣、灰度准入与退款机制**。
+
+### 📊 厂商套餐、价格与可订阅状态（2026-12-21 快照）
+
+> 原币标注；未注明为常驻月付目录价。活动价、新客价与常规价分开列，购买前以官方结算页为准。
+
+| 厂商/产品 | 套餐与价格 | 额度/模型要点 | 是否可订阅 |
+|---|---|---|---|
+| OpenAI Codex/ChatGPT | Free $0；Go $8；Plus $20；Pro $100/$200/$500；Business $25/席（年付 $20） | Chat+Work+Codex 共享额度；Pro/Business Premium 仅周限；12/23 旧 Sol/Terra 退役 | 可订阅 |
+| Anthropic Claude | Free $0；Pro $20（年付 $200）；Max $100；Ultra $200；Team $25/$125 每席 | Max 5×+$100 API；Ultra 周 10×、无 5h+$200 API；Duet 主动任务只占周限 | 可订阅 |
+| Google Gemini/Antigravity | Free $0；AI Plus $4.99；Pro $19.99；Ultra $99.99/$199.99；Team $20/$100（年付） | Helium 全个人计划；Team 月付 $25/$125、≤200 席、Claude 默认关 | 可订阅；地区不同 |
+| GitHub Copilot | Free $0；Pro $10/1,500；Pro+ $39/7,000；Max $100/20,000；Business $19/Enterprise $39 每席 | Helium GA（仅用量计费）；Kimi K3/MAI Flash 12/18 退役；1 credit=$0.01 | 可订阅 |
+| Vercel Token Pass | $5/月（最高 $100）；Plus $20/月（最高 $200） | $5 档每 5h 最多用月度额度 20%；Plus 无 5h；GLM/DS/K3.1/Ergo、ZDR | 可订阅；$10 组合至 1/3 |
+| 智谱 GLM Coding | Lite ¥118；Pro ¥538；Max ¥1,078（现价约 8 折 94.4/430.4/862.4） | GLM-5 分档灰度；Lite/Pro 可申请退款；Flash 5 折至 12/24 | 可订阅； Lite 灰度中 |
+| 阿里百炼 Token Plan | Lite ¥39（新客 ¥19.5）；Essential ¥79（新客 ¥39.5）；Standard ¥139；Pro ¥312 | 20K/45K/80K/200K Credits；DS 闲时已扩容；新客 5 折至 12/31，限时价页面至 1/1 | 可订阅；同一实名限一份 |
+| 阿里百炼 Coding Plan | Pro ¥200/月，新客首月 ¥39.9 | 90K/月、45K/周、6K/5h；Lite 停售停续；每日 09:30 补名额 | 可订阅但限量 |
+| 腾讯 Token Plan | 通用 ¥39/99/299/599；Hy ¥28/78/238/468 | 每账号 1 通用+1 Hy；DS-1214 3 折、K2.8 8 折至 12/31 12:00 | 可订阅 |
+| 腾讯 Coding Plan | Lite ¥40（首月 ¥7.9）；Pro ¥200 | Lite 1,200/5h、9K/周、18K/月；Pro 6K/45K/90K | 可订阅 |
+| 火山 Agent Plan | Small ¥40；Medium ¥200；Large ¥500；Max ¥1,000 | Small/Medium 首两月 2.5 折至 2027/3/31；Team 两席 ¥240/1,200/3,000/6,000 | 可订阅 |
+| 火山 Coding Plan | Lite ¥40；Pro ¥200 | DS-1214 3 折至 2027/1/31；**M4 8 折今晚收官**；Auto 0.5 至 3/31 | 可订阅 |
+| MiniMax M Plan | Go ¥49；Explore ¥119；Build ¥469；Scale ¥1,299；年付付 10 个月 | DS-Flash 在 Go/Explore/Build 仅耗周额度；Scale 全模型仅周限 | 可订阅；旧 Token Plan 停新购 |
+| Kimi Code/会员 | Go ¥49；Plus ¥99；Pro ¥199；Max ¥699；Ultra ¥1,399 | Code 侧 K3 已下线迁 K3.1 Pro；开放平台 K3 API 未公告下线；Batch 6 折 | 可订阅 |
+| 百度千帆 Token Plan | Mini ¥9.9；Lite ¥39；Standard ¥100；Pro ¥200；Max ¥600 | **双十二首购 5 折/老客 6 折今晚收官**；夜间 2 折至 12/31 | 可订阅；Mini 4.9 另页至 12/31 |
+| 小米 MiMo Token | Lite ¥39；Standard ¥99；Pro ¥329；Max ¥659；年付 88 折 | 60M/200M/700M/1,600M Credits；无 5h/周限；00:00–08:00 0.8× | 可订阅 |
+| 硅基流动 SiliconFlow | 无官方订阅；按量 API | Xing4.1 2 折已于 12/20 到期；免费模型以现页为准 | 无订阅，仅按量 |
+| 阿里 Qoder CN | 新客首订 ¥19.9/2,000 Credits | 签到 30 天再送 3,000；夜间 4 折至 12/31 | 可订阅 |
+| 七牛云 | OPC 菁英 Coding Plan ¥79/月；1,000 万 Token 新客 ¥19.9 | 年终囤货季至 12/31；资源包 6 个月有效期；推理/全模态包 5–6 折 | 可订阅；新客秒杀 |
+| Meta Muse Code | Everyday $5；High $15；Power $50；Maximum $200 | Muse Ember 1.1；Wonder API $4/$20 | 可订阅 |
+| xAI Grok Build | Free $0；$8/$30/$100/$200 | 与 X 订阅合并；第三方模型按 API 价另购 | 可订阅 |
+
+### 🧾 本期主要来源
+
+- [GitHub Changelog：Gemini Helium in GitHub Copilot（12/18）](https://github.blog/changelog/2026-12-18-gemini-helium-in-github-copilot/)
+- [Google Gemini API release notes（12/18 Helium）](https://ai.google.dev/gemini-api/docs/changelog)
+- [OpenAI 模型发布说明：12/23 Sol/Terra 退役](https://help.openai.com/zh-hans-cn/articles/9624314-model-release-notes)
+- [智谱致歉信（阿斯达克 12/18 转述）](https://www.aastocks.com/tc/stocks/news/aafn-con/NOW.1504037/top-news)
+- [Vercel Token Pass 双档与 $10 假期组合包](https://aicoder.com/zh/news/news-20261219-vercel-token-pass-5-20-tiers-holiday-bundle)
+- [火山官方 Agent/Coding Plan 模型抵扣活动](https://docs.volcengine.com/docs/ark/agent-plan-personal-model-discount)
+- [AI 套餐额度雷达：12/20 火山/MiniMax/百炼变动记录](https://taocanleida.com/changes)
+- [Nasdaq：Anthropic 12/21 纳入 Nasdaq-100](https://www.nasdaq.com/press-release/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual-december)
+
+### ⏰ 未来 7 天关键节点
+
+- **12/21 23:59**：千帆双十二首购 5 折/老客 6 折、火山 M4 8 折收官；Qoder 国际站 Ultimate 档免费结束。
+- **12/23**：OpenAI ChatGPT 停用 GPT-5.6 Sol；Work/Codex 停用 Sol 与 Terra（Daybreak Blue 与阿联酋驻留例外）。
+- **12/24**：智谱 GLM-5.3-Flash 5 折结束。
+- **12/30 18:00**：金山云 kimi-k2.7-code 停服；**12/30** Copilot code review 默认组织计费。
+- **12/31**：Copilot Fusion/Adaptive 30%、百炼新客 5 折、腾讯 DS-1214 3 折/K2.8 8 折与 Hy4 按量 5 折、千帆夜间 2 折、七牛年终活动等多线关窗。
+- **2027/1/1**：阿里新客限时价页面到期；Gemini 3.8/3.6 Flash 介绍价结束并翻倍。
+- **2027/1/3**：Vercel $10 假期组合包结束；**1/8** Claude Duet $500 推广额度结束；**1/14** Copilot 默认审查改 Adaptive；**1/31** 火山三类模型折扣到期。
+
+### ✅ 本期可操作结论
+
+1. **千帆/火山 M4 用户**：今晚 23:59 是最后窗口，明日把折扣从预算中移除；千帆 Mini 4.9 是否延续到 12/31 需单独核对，不能套用全档首购 5 折规则。
+2. **智谱 Lite/Pro 用户**：若 GLM-5 灰度或升级体验受影响，走官方「我的套餐」申请退款；Lite 尚在逐步开放，不要把它当作已全量可用的旗舰订阅。
+3. **Copilot 管理员**：Helium 默认随新模型启用且按供应商列表价扣费；年付 premium requests 用户不包含，先确认计费方式再开重 Agent 工作负载。
+4. **Kimi 用户**：Code Plan/App 的 K3 已下线，切 `k3.1-pro` 或 `kimi-for-coding`；开放平台 API 状态另查，不因 Code 端退役盲目迁移生产 API。
+5. **OpenAI 用户**：12/23 前清理硬编码 Sol/Terra；共池后把生图、语音、推理与 Codex 当作同一预算池安排。
+
+---
+
+## ⭐ 本期新增动态（2026-12-18，前次）
 
 > 覆盖 12/16→12/18 窗口；**官方按量价横盘第 59 天。本期主线是「容器边界重画 + 国内第一次真涨价」**：OpenAI 12/14 把 Chat 与 Work/Codex 合并为一份 token 共享额度（仅 Instant 文字免扣），Google 首卖 Gemini Team（\$20/\$100 每席年付）并把 Workspace 账号接入三条合规路径，Anthropic 给 Duet 每周 \$500 推广额度；国内则是智谱 12/12 发布 GLM-5（744B）并把 GLM Coding Plan 涨价 ≥30%、取消首购优惠——这是本轮横盘期里唯一在价目表上真涨的一家。
 
@@ -1956,7 +2033,7 @@ OpenAI 模型页 + Amazon Bedrock 同步确认：$4/$20 为**限时促销，至�
 | 🆕 **国内低价档的「官网替代路径」（10/14）** | **阿里云百炼（Coding Plan → Token Plan / 节省计划）** | **Coding Plan 仅剩 Pro ¥200/月（约 9 万次/月请求），每天 9:30 限量；Token Plan 个人版 ¥39/79/139/499** | 🚨 **Lite 已下架、首月优惠已停**（已购用户可续费）；**官方替代路径：抢不到 Pro 则买 Token Plan 团队版或 AI 大模型节省计划**；🚨 **必须用专属 `sk-sp-` Key 与专属 Base URL，通用 Key 无法抵扣；Token Plan 与按量付费混用会产生意外账单；额度是 7 天滚动限额而非自然周** |
 | 🆕 **一次调用省 45.5%（10/13）** | **Copilot CLI v1.0.96 的沙箱前置声明** | **沙箱设置会在保存前提示可能的环境密钥并允许遮蔽主机** | **把「先泄露再发现」改成「进沙箱前先声明」**；配套 **`/add-dir` 授予会话级目录访问、Timeline 标明每项权限决策由谁做出**——**治理能力不额外收费** |
 
-## 一、近期主要动态（2026 年 6–8 月 + 9/1–12/18 落点）
+## 一、近期主要动态（2026 年 6–8 月 + 9/1–12/21 落点）
 - **12/18 落点（最新）**：📌🏷️🔁 **本期最该记住的一句是：横盘第 59 天，价目表第一次出现「国内真涨价」——智谱 12/12 发布 GLM-5（744B）同日把 Coding Plan 涨价 ≥30%、取消首购优惠（老用户不变），而海外三家把竞争挪到「容器边界」——OpenAI 把 Chat 与 Codex 并成一份 token 池、Google 首卖 Gemini Team（\$20/\$100 每席）、Anthropic 给 Duet 每周 \$500。** 三条依据：**① 涨价的账**——GLM-5 开源 SOTA、Coding 逼近 Opus 4.5，智谱据此把 Lite/Pro/Max 目录价抬到 ¥118/538/1,078、现价 8 折 94.4/430.4/862.4，取消首购优惠但保留季/年 8/7 折、已订阅用户价格不变，这是横盘 59 天里唯一在价目表上真涨的一家；**② 容器的账**——OpenAI 12/14 起 Plus/Pro/Business 的 Chat+Work+Codex 共用一份 token 池、仅 Instant 文字免扣（2,200+ 回帖抗议双栖 Plus「隐性降配」），Google 12/16 首卖 Team Standard \$20/Premium \$100 每席年付、Workspace 账号三条路径打通但 Claude 默认关，Anthropic Duet 每周 \$500 仅补 Duet 自身任务至 2027/1/8；**③ 到期与接棒的账**——12/17 MiniMax 全档接入 DS-V4.1-Flash（仅周限额、成本降约 72%），12/18 20:00 Kimi K3 退场迁 K3.1 Pro，百炼 DeepSeek 闲时今日扩容（工作日午间/傍晚+周末全天半价、单价不变），ANT 12/17 收 \$138.85 创新高、12/21 纳指纳入而 Claude 标价未动。📌 **一句可操作的话：新用户别再按 12/12 前的智谱价预算、老用户按现价续费不受影响；双栖 Plus 把生图/高 effort 推理错峰跑；K3 硬编码今晚前迁 K3.1 Pro；百炼批量任务直接挪进新扩的闲时窗口。**
 - **12/15 落点（前次）**：📌🚀⏰ **本期最该记住的一句是：牌价横盘第 56 天，价目表零变动，但「同一份订阅能装多少种模型」与「关窗日」同时成为主线——DeepSeek 1214 不涨价开源、MiniMax 把 DS-Flash 塞进 M Plan、而 12/15 一天关掉四条促销线。** 三条依据：**① 迭代的账**——V4.1-Flash-1214 网页/API 同步切换、MIT 开源、TB4.1 39.2→61.1、+Computer Use，价格一分不动，继续用 `deepseek-flash`；**② 打通的账**——MiniMax M Plan 全档接入自部署 DS-V4.1-Flash、按 DeepSeek 刊例价 + 数倍用量，DS Flash 闲时五折覆盖所有订阅与积分包、任意 Agent 可用，与 MiniMax 自家模型两套规则；**③ 关窗的账**——腾讯 13 模型/Hy4 5 折 12:00 收官、硅基 Xing4.1 免费 23:59 收口转 2 折、天翼 10 亿券与超算秒杀同日截止，百炼 decision-model-preview 停服删行，ANT 3.03 亿股解禁盘前跌近 3%。📌 **一句可操作的话：今天先把四条到期从对比表划掉，12:00 前后腾讯模型不是同一档；Flash 重度用户把批量任务挪到闲时段并在 M Plan 内跑。**
 - **12/14 落点（前次）**：📌🚀🔴 **本期最该记住的一句是：牌价横盘第 55 天，但同一周里「一次旗舰发布」与「一次批量退役」同时落地——OpenAI 用 GPT-6.3 Astra 的「标价不动、订阅额度 3×、速度 +25%」为 6.2 的口碑事故收尾，Copilot 则在 12/14 当天让六模型真正退役。** 三条依据：**① 发布的账**——GPT-6.3 Astra 距 6.2 仅 24 天、只更 Astra 不更 Sol，API \$8/\$0.40/\$40 一分未动，变的是 Plus/Pro/Business 的 Astra 额度翻到 **3×**、速度 +25%、原生音视频理解与「持续模式」（可连续工作超一天），Terminal-Bench 4.1 67.3% 超 Fable 5.2、单任务 \$4.4 不到其 1/10，但幻觉率 64% 上升 5pp、AA 编码榜仅第 5——**奥特曼罕见公开致歉，用「加量不加价」而非降价来修复口碑**；**② 退役的账**——Copilot 六模型 12/14 全界面生效，Fable 5→5.2（-20%/缓存 -80%）、Haiku 4.5→5.5（≤100K -90%）真降价，而 3.8 Flash→Hydrogen 输入输出翻倍、Kimi K3 替代空缺，年付个人保留 Haiku 4.5、Business/Enterprise 默认换替代——**本周立刻 grep 硬编码模型名，静默失效的是 pin 不是模型**；**③ 到期与资本的账**——国内 12 家平台口径不变、Qoder M4 限免 12/12 收官、百炼 decision-model-preview 12/14 停服，而 Anthropic 12/11 收 \$121.64（+4.68%）、九家券商首次覆盖全「买入」目标 \$148–175、12/15 解禁 3.03 亿股、12/21 纳指纳入——**Claude 标价仍一行未动**。📌 **一句可操作的话：这一期别为「旗舰换新」单独升档——6.3 Astra 标价没动、换的是同价能跑多少；真正要动手的是两件事——grep 掉 Copilot 退役型号的硬编码 pin，以及把 12/14、12/15 两个关窗日落到任务单上。**

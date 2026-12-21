@@ -1,10 +1,25 @@
 {
  "meta": {
   "title": "AI Coding Plan & Token Plan Tracker",
-  "updated": "2026-12-18",
+  "updated": "2026-12-21",
   "cadence": "Daily 09:05",
   "currency": "USD unless noted",
   "sources": [
+   {
+    "date": "2026-12-21",
+    "items": [
+     "GitHub 12/18：Gemini Helium GA，Pro/Pro+/Max/Business/Enterprise用量计费型可用，按供应商列表价计费；年付premium requests旧订阅不含；Kimi K3与MAI-Code-1.1-Flash退役",
+     "Google 12/18：Gemini Helium发布，所有个人计划含免费档可用，API免费层可用、付费$1.50/$7.50每百万；Copilot同日GA",
+     "Vercel 12/18重构Token Pass为$5/$20双档：最高$100/$200等效额度，$5档每5h最多消耗月度额度20%，Plus无5h；覆盖GLM/DS/Kimi K3.1/Ergo、ZDR；$10假期组合包至2027/1/3",
+     "智谱12/18就GLM Coding Plan致歉：规则透明度不足、GLM-5灰度慢、老用户升级机制粗糙；Max全量、Pro高峰可能限流、Lite节后非高峰逐步开放；受影响Lite/Pro可申请退款",
+     "火山12/20：Coding/Agent Plan支持模型由deepseek-v4.1-flash更新为deepseek-v4.1-flash-1214，K3移出支持表；目录价不变；M4 8折12/21 23:59收官，DS-1214 3折/K3.1 Pro 5折/GLM-5.4 8折至2027/1/31",
+     "MiniMax 12/20：M Plan Go/Explore/Build仅耗周额度的模型扩为M4、DeepSeek V4.1 Flash、图片和视频；Scale全模型仅周限；四档49/119/469/1299",
+     "12/21 23:59千帆双十二新客首购5折与老客首次续费6折收官；火山minimax-m4 8折收官；讯飞10亿/福州鼓楼双12/ZCode周末包/Xing4.1 2折四条到期项清理",
+     "Kimi App与Code 12/18下架K3，开放平台K3 API截至12/21仍无下线通告；K3.2 Flash仅海外爆料早期测试、未官宣未定价，不进价目表",
+     "Anthropic 12/21开盘前纳入Nasdaq-100（Nasdaq官方Fast Entry）；第三方行情ANT收$155.07 +12.78%；Claude标价未动；OpenAI旧Sol/Terra 12/23退役",
+     "公众号AI模型优惠速报12/21凌晨档302条：官方按量价横盘第62天，零新上线国内活动；Qoder国际站Ultimate档免费12/21 23:59结束；七牛OPC Coding ¥79/月至12/31"
+    ]
+   },
    {
     "date": "2026-12-18",
     "items": [
@@ -4645,6 +4660,27 @@
    "owner": "Alibaba Cloud",
    "billing": "Off-peak ~half of peak price, unchanged; off-peak expanded to weekdays 00-09/12-14/18-24 + weekends/holidays, peak weekdays 09-12/14-18; no code changes",
    "note": "Effective 00:00 UTC+8 12/18; covers deepseek-v4.1-flash-1017, v4.1-flash, v4-pro-0813, v4-flash-0731 (incl. 1214); applies to API PAYG and Token Plan personal/team editions across all regions. Practical equivalent: weekday noon/evening and all weekend become half-price."
+  },
+  {
+   "name": "Vercel Token Pass",
+   "owner": "Vercel",
+   "billing": "$5/month up to $100 equivalent model credits; 20% monthly cap per 5h. Token Pass Plus $20/month up to $200, no 5h cap",
+   "note": "Launched/reworked 2026-12-18. GLM 5.3/5.3 Flash, DeepSeek V4.1 Flash 1017/1214, Kimi K3/K3.1 Pro, Amazon Ergo 1.0; ZDR. $10 first-month Vercel Pro + Token Pass bundle through 2027-01-03. K3 has retired on Code Plan; use K3.1 Pro.",
+   "subscribable": true
+  },
+  {
+   "name": "Gemini Helium",
+   "owner": "Google",
+   "billing": "API free tier available; paid $1.50 input / $7.50 output per 1M tokens",
+   "note": "Released 2026-12-18 on every Gemini personal plan including Free and API free tier; GA in GitHub Copilot usage-based plans on 2026-12-18, provider list pricing; annual premium-request subscriptions excluded.",
+   "subscribable": true
+  },
+  {
+   "name": "Zhipu GLM Coding Plan refund window",
+   "owner": "Zhipu AI",
+   "billing": "Plan prices unchanged: Lite ¥118 / Pro ¥538 / Max ¥1,078; website current ~80% prices ¥94.4/430.4/862.4",
+   "note": "2026-12-18 apology: opaque rules, slow GLM-5 rollout, poor legacy upgrade design. Max fully open; Pro open with possible peak throttling; Lite gradual off-peak rollout after holiday. Affected Lite/Pro users may apply for refunds.",
+   "subscribable": true
   }
  ],
  "model_token_prices_per_MTok": [
@@ -8750,6 +8786,54 @@
    "event": "Google Gemini 4 隐式缓存写入按基础输入价 1.25× 计费",
    "status": "scheduled",
    "days_remaining": "25"
+  },
+  {
+   "date": "2026-12-21",
+   "event": "百度千帆双十二新客首购5折与老客首次续费6折收官",
+   "status": "ending_today",
+   "days_remaining": "0"
+  },
+  {
+   "date": "2026-12-21",
+   "event": "火山 minimax-m4 Coding/Agent Plan 8折（系数1.6）23:59收官",
+   "status": "ending_today",
+   "days_remaining": "0"
+  },
+  {
+   "date": "2026-12-21",
+   "event": "Qoder国际站Pro/Pro+/Ultra Ultimate模型档免费结束",
+   "status": "ending_today",
+   "days_remaining": "0"
+  },
+  {
+   "date": "2026-12-23",
+   "event": "OpenAI ChatGPT退役GPT-5.6 Sol；Work/Codex退役Sol与Terra",
+   "status": "scheduled",
+   "days_remaining": "2"
+  },
+  {
+   "date": "2026-12-24",
+   "event": "智谱GLM-5.3-Flash订阅内5折结束",
+   "status": "scheduled",
+   "days_remaining": "3"
+  },
+  {
+   "date": "2026-12-30",
+   "event": "GitHub Copilot code review默认组织计费生效",
+   "status": "scheduled",
+   "days_remaining": "9"
+  },
+  {
+   "date": "2027-01-01",
+   "event": "Gemini 3.8/3.6 Flash介绍价结束；阿里百炼新客限时价页面到期",
+   "status": "scheduled",
+   "days_remaining": "11"
+  },
+  {
+   "date": "2027-01-03",
+   "event": "Vercel $10假期组合包结束",
+   "status": "scheduled",
+   "days_remaining": "13"
   }
  ],
  "latest_news": [
@@ -11700,6 +11784,11 @@
    "date": "2026-12-18",
    "head": "横盘第 59 天：12/18 速报 303 条、近 24h 零新增国内活动、无到期删行。",
    "detail": "Tencent personal Token Plan promo 1 ended 12/16 12:00; Qoder Bot free 12/17 and TRAE China M4 new-user free 12/16 wrapped up; Volcengine minimax-m4 8-fold 12/21, Zhipu Flash 5-fold 12/24, Qianfan Double-12 12/21, Bailian new-user 5-fold and Copilot Fusion/Adaptive 30% 12/31."
+  },
+  {
+   "date": "2026-12-21",
+   "head": "横盘第62天：Helium双平台可用、Vercel Token Pass改双档、智谱致歉退款；千帆双十二与火山M4 8折今晚收官。",
+   "detail": "Google Helium on all personal plans and API free tier; Copilot Helium GA only usage-based billing. Vercel Token Pass $5/$20. Zhipu affected Lite/Pro refunds. Volcengine model ID updated to DS-1214. MiniMax weekly-only scope expanded. ANT joins Nasdaq-100; OpenAI Sol/Terra retire 12/23. Four expired domestic promos removed."
   }
  ],
  "trends": [
@@ -12291,6 +12380,10 @@
   {
    "date": "2026-12-10",
    "trend": "Flat-price day 51: with 'new launches' at a standstill and the price list shrinking for a second straight round, real pricing moves hide in backfilled discounts and time-of-day windows. (1) Split every activity as limited-term / long-term / two-document — kimi-k3.1-pro 0.7 to 2027-01-31, kimi-k2.8-preview 0.96 'long-term', glm-5.4 Coding side extended to 2027-01-31 while Agent side 3.6 already ended: same model, two documents, two conclusions, only console display is authoritative. (2) Draw a 24-hour discount map — MiniMax 0.5x 23:00–09:00, Qoder Qwen3.8-Max night 4折, Zhipu off-peak 5折, Qianfan night 4折/5折, while DeepSeek weekday peak 9–12/14–18 doubles; moving heavy jobs to night beats switching vendors. (3) Do not treat capital news as a price signal — ANT $118.47 +42.73% with 12/15 lockup and 12/21 Nasdaq-100, while all three vendors' 12/9 pages kept the USD20 anchor unchanged; only entitlements and boundaries moved (Sonnet 4.6 out of chat/Cowork selector, Fable 5.2 Max/Ultra only, three billing channels independent)."
+  },
+  {
+   "date": "2026-12-21",
+   "trend": "Flat-price day 62: competition moves from headline subscription prices to model availability and eligibility boundaries. (1) Same-day Helium availability across Google and Copilot still differs by billing type; annual premium-request Copilot users are excluded. (2) Vercel turns token resale into explicit $5/$20 products with a 5h spend cap on the cheaper tier. (3) Zhipu apology makes gray rollout and refunds part of the product, not just launch PR. (4) Separate permanent catalog price, new-user price, time-limited model discount and grandfathered rights in every comparison."
   }
  ]
 }
