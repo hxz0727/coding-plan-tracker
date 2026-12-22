@@ -1,10 +1,21 @@
 {
  "meta": {
   "title": "AI Coding Plan & Token Plan Tracker",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "cadence": "Daily 09:05",
   "currency": "USD unless noted",
   "sources": [
+   {
+    "date": "2026-12-22",
+    "items": [
+     "Anthropic 12/21 发布 Claude Opus 5.6 与 Sonnet 5.6：维持上代 API 定价（Opus $4/$20、Sonnet $2/$10 每百万），Sonnet 5.6 成免费用户默认模型、新增 3D 建模；FrontierCode 2.0 Opus 57.6%（+10.3pp、领先 GPT-6.3 Astra 44.1%）、Sonnet 52.1%，AA 智能指数 Opus 65 超 Fable 5.2(62)/GPT-6.3 Astra(61)/Gemini 4 Neon(59)；因加强安全推迟 Opus 5.6 全面发布并呼吁 AI 研发放慢",
+     "Claude 假期双倍额度：12/21 11:00 PT 至 2027/1/3 16:00 PT，12/21 10:00 PT 前创建的合格个人账号用量按半计（等效 2x）；Fable 不含订阅额度需另购 credits、Duet 无需候补（EEA/UK/CH 除外）；Claude Pro $20（年付 $200）含 Opus 5.6/Sonnet 5.6/Haiku 5.5",
+     "ANT 12/21 纳入 Nasdaq-100 首日利多出尽：收 $148.50（-4.24%）、盘中低 $136.66、终结六连涨；上周五收 $155.07 市值破 $2 万亿、较 $83 发行价 +66%~87%；JPM 估权重约 2.78%、约 $128 亿被动买盘；12/15 解禁约 3.03 亿股、2027/2/2 前另三波约 10 亿股；Nscale $450 亿数据中心本月部分结构坍塌停工；限制前沿预训练研究引发英伟达/马斯克/Yann LeCun/HuggingFace CEO 批评与 Declaude 抵制；Claude 标价未动",
+     "OpenAI 12/23 退役 GPT-5.6 Sol/Terra：Sol→GPT-6.2 Sol、Terra→GPT-6.1 Terra，旧会话下次发消息自动切换；Daybreak Blue 与阿联酋推理驻留工作区例外；仅影响 ChatGPT 账号登录的 Codex，OpenAI API 与 API key 登录不受影响",
+     "公众号 AI 模型优惠速报 12/22 凌晨档 296 条（横盘第 63 天、零全新上线国内活动）：火山 minimax-m4 8 折与千帆双十二 Lite/Standard/Pro/Max 首购 5 折/老客 6 折 12/21 23:59 收官删行；千帆活动三 Mini 4.9 经官方文档确认延至 12/31（1400 积分+1000 次搜索、失效日须在 2027-1-31 前）；Qoder Flova 创作挑战赛今日截止；周二 DeepSeek 峰谷价照常",
+     "产品动态（不进价目表）：Kimi App/Code 12/18 下架 K3（客户端侧），开放平台 K3 API 截至 12/22 仍无下线通告；Kimi 首款 Flash 模型 K3.2 Flash 12/19 海外博主爆料早期测试、未上线未定价；国家超算 MaaS 12/21 媒体披露新增 1214/GLM-5.4/M4 热点模型、0.1 元 1 亿与客户端每日 3000 万词元，经核与既有口径一致未新增行"
+    ]
+   },
    {
     "date": "2026-12-21",
     "items": [
@@ -4681,6 +4692,30 @@
    "billing": "Plan prices unchanged: Lite ¥118 / Pro ¥538 / Max ¥1,078; website current ~80% prices ¥94.4/430.4/862.4",
    "note": "2026-12-18 apology: opaque rules, slow GLM-5 rollout, poor legacy upgrade design. Max fully open; Pro open with possible peak throttling; Lite gradual off-peak rollout after holiday. Affected Lite/Pro users may apply for refunds.",
    "subscribable": true
+  },
+  {
+   "name": "Anthropic Claude Opus 5.6",
+   "owner": "Anthropic",
+   "billing": "API pricing unchanged from Opus 5.5 ($4 input / $20 output per million); included in Pro $20 / Max $100 / Ultra $200 subscriptions; Fable requires separate usage credits",
+   "note": "Released 12/21 by Anthropic; FrontierCode 2.0 57.6% (+10.3pp vs 5.5, beats GPT-6.3 Astra 44.1%), Sonnet 5.6 52.1%; AA Intelligence Index 65 above Fable 5.2 (62), GPT-6.3 Astra (61), Gemini 4 Neon (59); new 3D modeling; full release delayed for safety; company calls for slower AI R&D."
+  },
+  {
+   "name": "Anthropic Claude Sonnet 5.6",
+   "owner": "Anthropic",
+   "billing": "API pricing unchanged from Sonnet 5.5 ($2 input / $10 output per million); becomes default model for Claude Free users",
+   "note": "Released 12/21; FrontierCode 2.0 52.1%; included in paid subscription plans; holiday offer halves counted usage for eligible accounts 12/21-1/3."
+  },
+  {
+   "name": "Anthropic Claude holiday double usage (12/21-1/3)",
+   "owner": "Anthropic",
+   "billing": "Promotional: eligible personal accounts created before 12/21 10:00 PT have usage count half toward plan limits from 2026-12-21 11:00 PT to 2027-01-03 16:00 PT",
+   "note": "Effectively 2x allowance; Fable excluded from subscription allowance (separate usage credits); Duet without waitlist in supported countries (excl EEA/UK/CH); one-time reset has separate terms; price list unchanged."
+  },
+  {
+   "name": "Kimi K3.2 Flash (early test, unpriced)",
+   "owner": "Moonshot AI",
+   "billing": "Not officially launched; no published price as of 2026-12-22",
+   "note": "12/19 overseas blogger leak of early testing; first Kimi Flash model; product dynamic only, not in price table; main-table K3.1 Pro quotes unaffected; open-platform K3 API still has no retirement notice as of 12/22."
   }
  ],
  "model_token_prices_per_MTok": [
@@ -5568,6 +5603,18 @@
    "api_price_published": "2026-12-01",
    "date": "2026-12-18",
    "note": "Cloud API from 12/15 forces gemini-4-argon requests to gemini-4-carbon at $4 input / $0.20 cached / $20 output per million; from 2027-01-12 Gemini 4 implicit cache writes billed at 1.25x base input price (default on; opt out with cache_control: off)."
+  },
+  {
+   "model": "Anthropic Claude Opus 5.6 (12/21 launch)",
+   "api_price_published": "2026-12-21",
+   "date": "2026-12-22",
+   "note": "Per million tokens: input $4 / output $20, unchanged from Opus 5.5. FrontierCode 2.0 57.6% (+10.3pp, beats GPT-6.3 Astra 44.1%); AA Intelligence Index 65. New 3D modeling; full release delayed for safety; included in subscriptions while Fable requires separate credits."
+  },
+  {
+   "model": "Anthropic Claude Sonnet 5.6 (12/21 launch)",
+   "api_price_published": "2026-12-21",
+   "date": "2026-12-22",
+   "note": "Per million tokens: input $2 / output $10, unchanged from Sonnet 5.5. Becomes default model for Claude Free users; FrontierCode 2.0 52.1%; holiday offer halves counted usage 12/21-1/3 for eligible accounts."
   }
  ],
  "upcoming_deadlines": [
@@ -8834,9 +8881,64 @@
    "event": "Vercel $10假期组合包结束",
    "status": "scheduled",
    "days_remaining": "13"
+  },
+  {
+   "date": "2026-12-23",
+   "event": "OpenAI 停用 GPT-5.6 Sol/Terra（ChatGPT/Work/Codex，Sol→6.2 Sol、Terra→6.1 Terra；Daybreak Blue 与阿联酋驻留例外；仅影响 ChatGPT 账号登录 Codex，API/API key 不受影响）",
+   "status": "scheduled",
+   "days_remaining": "1"
+  },
+  {
+   "date": "2026-12-24",
+   "event": "智谱 GLM-5.3-Flash Coding Plan 五折收官（按原系数 50%、额度×2）",
+   "status": "scheduled",
+   "days_remaining": "2"
+  },
+  {
+   "date": "2026-12-31",
+   "event": "千帆 Mini 4.9「活动三」关窗（1400 积分+1000 次搜索、失效日须在 2027-1-31 前）；双十二 5/6 折已于 12/21 收官",
+   "status": "scheduled",
+   "days_remaining": "9"
+  },
+  {
+   "date": "2027-01-03",
+   "event": "Claude 假期双倍额度（用量半计=2×）结束；Vercel $10 假期组合包结束",
+   "status": "scheduled",
+   "days_remaining": "12"
+  },
+  {
+   "date": "2027-01-08",
+   "event": "Claude Duet 每周 $500 推广额度结束",
+   "status": "scheduled",
+   "days_remaining": "17"
   }
  ],
  "latest_news": [
+  {
+   "date": "2026-12-22",
+   "head": "Anthropic 12/21 发布 Claude Opus 5.6 与 Sonnet 5.6，定价不动、Sonnet 5.6 成免费默认。",
+   "detail": "API prices unchanged (Opus $4/$20, Sonnet $2/$10 per million). FrontierCode 2.0 Opus 57.6% (+10.3pp, beats GPT-6.3 Astra 44.1%), Sonnet 52.1%; AA Intelligence Index Opus 65 above Fable 5.2 (62), GPT-6.3 Astra (61), Gemini 4 Neon (59). New 3D modeling; full release delayed for safety."
+  },
+  {
+   "date": "2026-12-22",
+   "head": "Claude 假期双倍额度：12/21–1/3 合格账号用量半计（等效 2×）。",
+   "detail": "Eligible personal accounts created before 12/21 10:00 PT have usage count half toward limits from 12/21 11:00 PT to 1/3 16:00 PT. Fable excluded from subscription allowance (separate credits); Duet without waitlist in supported countries. Price list unchanged."
+  },
+  {
+   "date": "2026-12-21",
+   "head": "ANT 纳入 Nasdaq-100 首日利多出尽，收 $148.50（-4.24%）。",
+   "detail": "Intraday low $136.66, ended six-day winning streak; Friday close $155.07 with market cap over $2T; JPMorgan estimates ~2.78% weight and ~$12.8B passive buying. Nscale $45B data center partial structural collapse; research-restriction controversy and Declaude boycott. Claude subscription and API prices unchanged."
+  },
+  {
+   "date": "2026-12-22",
+   "head": "OpenAI 将于 12/23 退役 GPT-5.6 Sol/Terra。",
+   "detail": "Sol maps to GPT-6.2 Sol, Terra to GPT-6.1 Terra; affected old sessions auto-switch on next message. Daybreak Blue and UAE inference-residency workspaces excepted. Only affects ChatGPT-account Codex login; OpenAI API and API-key login unaffected."
+  },
+  {
+   "date": "2026-12-22",
+   "head": "12/22 速报清理六行到期项，横盘第 63 天、零全新上线国内活动。",
+   "detail": "Volcano minimax-m4 8-off and Qianfan double-12 5/6-off closed 12/21 23:59 and removed; Qianfan activity-3 Mini 4.9 extended to 12/31 (official doc); Qoder Flova challenge ends today. 296 items collected. Kimi K3.2 Flash early-test leak unpriced, not in table; open-platform K3 API still no retirement notice."
+  },
   {
    "date": "2026-12-16",
    "head": "硅基流动Xing4.1-Preview免费结束，12/16-20转2折。",
@@ -12384,6 +12486,10 @@
   {
    "date": "2026-12-21",
    "trend": "Flat-price day 62: competition moves from headline subscription prices to model availability and eligibility boundaries. (1) Same-day Helium availability across Google and Copilot still differs by billing type; annual premium-request Copilot users are excluded. (2) Vercel turns token resale into explicit $5/$20 products with a 5h spend cap on the cheaper tier. (3) Zhipu apology makes gray rollout and refunds part of the product, not just launch PR. (4) Separate permanent catalog price, new-user price, time-limited model discount and grandfathered rights in every comparison."
+  },
+  {
+   "date": "2026-12-22",
+   "trend": "Flat-price day 63: competition moves entirely off the price table. (1) Anthropic launches Opus 5.6/Sonnet 5.6 at unchanged API prices, makes Sonnet 5.6 the free default, and halves counted usage (=2x) over the holidays 12/21-1/3. (2) OpenAI retires GPT-5.6 Sol/Terra on 12/23 (API-key login unaffected). (3) Six expiring items cleared: Volcano minimax-m4 8-off and Qianfan double-12 5/6-off ended 12/21; Qianfan Mini 4.9 separately extended to 12/31. Actionable: unchanged sticker price does not mean unchanged usable volume - watch the denominator, closure dates, and login type; ANT Nasdaq-100 debut -4.24% is not a price signal."
   }
  ]
 }
