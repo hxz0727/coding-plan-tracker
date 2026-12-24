@@ -1,10 +1,23 @@
 {
  "meta": {
   "title": "AI Coding Plan & Token Plan Tracker",
-  "updated": "2026-12-22",
+  "updated": "2026-12-24",
   "cadence": "Daily 09:05",
   "currency": "USD unless noted",
   "sources": [
+   {
+    "date": "2026-12-24",
+    "items": [
+     "Anthropic official holiday promotion: 2x counted-usage offer runs through 2027-01-03 16:00 PT; one manual reset must be used by 2026-12-24 23:59 PT (2026-12-25 15:59 Beijing). API/credits and several enterprise categories excluded.",
+     "Google Antigravity v2.43.0 (12/22) opens Remote Agents to all personal Google Account plans; v2.43.1 (12/24) restores the returning-user Language setting. No plan price change verified.",
+     "Volcengine official model deprecation notice: GLM-5.3 closes to new plan buyers who never used it from 12/22 10:00 and retires 2027-01-05 14:00; Kimi K2.8 Preview and DeepSeek V4 Flash follow on 12/23 and retire 2027-01-06 14:00.",
+     "Volcengine official discount page adds kimi-k3.2-flash at coefficient 0.75 from 2026-12-23 through 2027-01-05 23:59; GLM-5.4, DS-1214 and K3.1 Pro campaigns still run to 2027-01-31.",
+     "Kimi K3.2 Flash officially launched 12/22 (1M context, image/video input). Moonshot announced on 12/23 that legacy plans lose weekly limits and all subscribers receive a one-week quota reset, as reported by IT之家/Phoenix from the official announcement.",
+     "Zhipu official Coding Plan overview: GLM-5.3-Flash 50% deduction promotion runs 11/24-12/24; normal coefficients resume afterward. Exact cutoff time not published.",
+     "OpenAI official release notes: GPT-5.6 Sol/Terra retirement scheduled for 12/23 in ChatGPT/Work/Codex; Daybreak Blue and UAE inference-residency exceptions remain; API unaffected.",
+     "Subscription status recheck: Qianfan Coding Plan closed to new purchase since 2026-07-13; MiniMax legacy Token Plan closed to new purchase, M Plan available; DeepSeek has no official subscription."
+    ]
+   },
    {
     "date": "2026-12-22",
     "items": [
@@ -4712,10 +4725,10 @@
    "note": "Effectively 2x allowance; Fable excluded from subscription allowance (separate usage credits); Duet without waitlist in supported countries (excl EEA/UK/CH); one-time reset has separate terms; price list unchanged."
   },
   {
-   "name": "Kimi K3.2 Flash (early test, unpriced)",
+   "name": "Kimi K3.2 Flash",
    "owner": "Moonshot AI",
-   "billing": "Not officially launched; no published price as of 2026-12-22",
-   "note": "12/19 overseas blogger leak of early testing; first Kimi Flash model; product dynamic only, not in price table; main-table K3.1 Pro quotes unaffected; open-platform K3 API still has no retirement notice as of 12/22."
+   "billing": "Included in Kimi membership shared credit pool; Volcengine Agent/Coding Plan coefficient 0.75 from 2026-12-23 to 2027-01-05",
+   "note": "Officially launched 2026-12-22 with 1M context and native image/video input. Kimi announced on 12/23 that legacy-plan weekly limits are removed and all subscribers receive a one-week quota reset. Current official help: Kimi Code has rolling 5-hour limits, no weekly limit, and shares the monthly pool; Go excludes Code."
   }
  ],
  "model_token_prices_per_MTok": [
@@ -8911,6 +8924,30 @@
    "event": "Claude Duet 每周 $500 推广额度结束",
    "status": "scheduled",
    "days_remaining": "17"
+  },
+  {
+   "date": "2026-12-24",
+   "event": "智谱 GLM-5.3-Flash 抵扣五折结束（具体时刻未公布）",
+   "status": "ends_today",
+   "days_remaining": "0"
+  },
+  {
+   "date": "2026-12-24",
+   "event": "Claude 假期一次性额度重置 23:59 PT 截止（北京 12/25 15:59）",
+   "status": "ends_today",
+   "days_remaining": "0"
+  },
+  {
+   "date": "2027-01-05",
+   "event": "火山 GLM-5.3 14:00 停服；Kimi K3.2 Flash 0.75 系数活动 23:59 结束",
+   "status": "scheduled",
+   "days_remaining": "12"
+  },
+  {
+   "date": "2027-01-06",
+   "event": "火山 Kimi K2.8 Preview 与 DeepSeek V4 Flash 14:00 停服",
+   "status": "scheduled",
+   "days_remaining": "13"
   }
  ],
  "latest_news": [
@@ -11891,6 +11928,26 @@
    "date": "2026-12-21",
    "head": "横盘第62天：Helium双平台可用、Vercel Token Pass改双档、智谱致歉退款；千帆双十二与火山M4 8折今晚收官。",
    "detail": "Google Helium on all personal plans and API free tier; Copilot Helium GA only usage-based billing. Vercel Token Pass $5/$20. Zhipu affected Lite/Pro refunds. Volcengine model ID updated to DS-1214. MiniMax weekly-only scope expanded. ANT joins Nasdaq-100; OpenAI Sol/Terra retire 12/23. Four expired domestic promos removed."
+  },
+  {
+   "date": "2026-12-24",
+   "head": "Claude 假期一次性重置今天截止；Google 远程 Agent 全个人档开放。",
+   "detail": "Claude manual reset deadline is 12/24 23:59 PT (12/25 15:59 Beijing), separate from the 2x offer ending 1/3. Antigravity v2.43.0 opens Remote Agents to all personal plans; v2.43.1 fixes language settings. No subscription price change verified."
+  },
+  {
+   "date": "2026-12-24",
+   "head": "火山三款旧模型进入退出倒计时，Kimi K3.2 Flash 75 折上线。",
+   "detail": "GLM-5.3 closed to new plan buyers who never used it from 12/22; Kimi K2.8 Preview and DeepSeek V4 Flash from 12/23. Retirement is 2027-01-05 and 01-06 14:00 respectively. Kimi K3.2 Flash coefficient 0.75 runs 12/23 to 2027-01-05."
+  },
+  {
+   "date": "2026-12-24",
+   "head": "Kimi K3.2 Flash 正式发布，老套餐周限取消并统一重置一周额度。",
+   "detail": "K3.2 Flash launched 12/22 with 1M context and image/video input. Official 12/23 announcement removes legacy weekly limits and resets one week for all subscribers. Current rules: rolling 5-hour limit, no weekly limit, shared monthly pool; Go has no Code."
+  },
+  {
+   "date": "2026-12-24",
+   "head": "智谱 Flash 抵扣五折今天结束；OpenAI 旧 Sol/Terra 已到退役生效日。",
+   "detail": "Zhipu GLM-5.3-Flash 50% deduction offer runs 11/24-12/24; exact cutoff time unpublished. OpenAI 12/23 Sol/Terra retirement is now effective per schedule; API and named regional/channel exceptions remain. No new official list-price changes found."
   }
  ],
  "trends": [
@@ -12490,6 +12547,10 @@
   {
    "date": "2026-12-22",
    "trend": "Flat-price day 63: competition moves entirely off the price table. (1) Anthropic launches Opus 5.6/Sonnet 5.6 at unchanged API prices, makes Sonnet 5.6 the free default, and halves counted usage (=2x) over the holidays 12/21-1/3. (2) OpenAI retires GPT-5.6 Sol/Terra on 12/23 (API-key login unaffected). (3) Six expiring items cleared: Volcano minimax-m4 8-off and Qianfan double-12 5/6-off ended 12/21; Qianfan Mini 4.9 separately extended to 12/31. Actionable: unchanged sticker price does not mean unchanged usable volume - watch the denominator, closure dates, and login type; ANT Nasdaq-100 debut -4.24% is not a price signal."
+  },
+  {
+   "date": "2026-12-24",
+   "trend": "Flat list prices day 65, but five non-price variables changed at once: Zhipu Flash half-deduction ends, Kimi legacy weekly limits are removed, Volcengine schedules three model retirements, Antigravity opens Remote Agents to all personal plans, and Claude reset expires. Procurement checklists must add current deduction coefficient, quota window, and model retirement date; comparing monthly price alone misstates usable volume."
   }
  ]
 }
