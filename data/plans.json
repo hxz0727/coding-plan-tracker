@@ -1,10 +1,24 @@
 {
  "meta": {
   "title": "AI Coding Plan & Token Plan Tracker",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "cadence": "Daily 09:05",
   "currency": "USD unless noted",
   "sources": [
+   {
+    "date": "2026-12-25",
+    "items": [
+     "Anthropic official holiday promotion: one manual reset expires 2026-12-24 23:59 PT (2026-12-25 15:59 Beijing); 2x usage stays through 2027-01-03 16:00 PT.",
+     "Google Antigravity head Varun Mohan announced 12/24 14:51 PT a Christmas Gemini quota reset without changing the original weekly refresh time; plan prices unchanged.",
+     "Tencent Hunyuan released and open-sourced Hy4.1 flash on 12/24 at unchanged API prices (CNY 0.5 input / 2 output / 0.02 cached per million); TokenHub silently upgraded hy4-flash; WorkBuddy free until 2027-01-31.",
+     "Zhipu official Coding Plan overview corrects GLM-5.3-Flash 50% deduction promotion to 2026-11-24 through 2027-01-31 (previous 12/24 cutoff was a stale page).",
+     "Tencent TokenHub official discount page splits into activity 1 (13 models, 12/21 12:00-12/31 12:00), activity 2 (Kimi K2.8 Preview 8折, 12/14-12/31 12:00), activity 3 (DS-V4.1-Flash-1214 3折, 12/15-12/31 12:00); Hy4 flash 5折 moved to past activities (11/16-12/3).",
+     "Volcengine official discount page confirms deepseek-v4.1-flash-1214 3折 (coefficient 2.5->0.75, through 2027-01-31); conflict on deepseek-v4.1-flash-economy (console 1.0/5折 vs saibodan 0.6/3折); kimi-k3.2-flash 75折 through 2027-01-05 and excluded from overage billing.",
+     "Baidu Qianfan points-based New Year promo: Lite/Standard/Pro/Max first month CNY 19.9/49.9/99.9/299.9 plus up to 19,800 bonus points through 2027-01-14 23:59.",
+     "aipickguides 12/25 official price recheck: ChatGPT Plus $20, Claude Pro $20, Google AI Pro $19.99 unchanged; Anthropic closed 12/24 at $157.05 (+2.71%), intraday $161.87 record high.",
+     "codingplan.fyi/updates 12/25: TRAE CN new-user K3.2 Flash free trial ends 12/26 00:00; Qoder Step 5 0.18x and renewal credits; techmaplive 12/25 lists 12/28 Google and 12/31 Mistral/Z.ai/Microsoft model retirements."
+    ]
+   },
    {
     "date": "2026-12-24",
     "items": [
@@ -4733,6 +4747,12 @@
  ],
  "model_token_prices_per_MTok": [
   {
+   "model": "Tencent Hy4.1 flash (12/24 launch, open weights)",
+   "api_price_published": "2026-12-24",
+   "date": "2026-12-25",
+   "note": "Per million tokens: input CNY 0.5 / cached input CNY 0.02 / output CNY 2 (~$0.035/$0.141), unchanged from Hy4 flash. ~220B total / ~12B active, 1M context, native text+image; OSWorld 2.1 74.9% (+6.8pp), +25% speed, >30% fewer tokens. TokenHub hy4-flash silently upgraded; WorkBuddy free until 2027-01-31."
+  },
+  {
    "model": "OpenAI GPT-6.3 Astra (12/11 launch)",
    "api_price_published": "2026-12-11",
    "date": "2026-12-14",
@@ -5632,6 +5652,54 @@
  ],
  "upcoming_deadlines": [
   {
+   "date": "2026-12-25",
+   "event": "Claude假期一次性手动重置15:59北京过期（12/24 23:59 PT）",
+   "status": "scheduled",
+   "days_remaining": "0"
+  },
+  {
+   "date": "2026-12-26",
+   "event": "TRAE国内版新用户Kimi K3.2 Flash限免00:00结束",
+   "status": "scheduled",
+   "days_remaining": "1"
+  },
+  {
+   "date": "2026-12-28",
+   "event": "Google四款预览模型关停（Gemini 3.1 Flash Lite Preview/Nano Banana 2/Nano Banana Pro/Gemini 2.5 Pro Preview 06-05）",
+   "status": "scheduled",
+   "days_remaining": "3"
+  },
+  {
+   "date": "2026-12-31",
+   "event": "Codestral 2508、GLM 4.5/4.5V、Phi 4关停",
+   "status": "scheduled",
+   "days_remaining": "6"
+  },
+  {
+   "date": "2027-01-07",
+   "event": "腾讯通用Token Plan Kimi K2.7 Code计划下线",
+   "status": "scheduled",
+   "days_remaining": "13"
+  },
+  {
+   "date": "2027-01-14",
+   "event": "百度千帆积分制元旦首购加赠活动（最高赠19,800积分）23:59结束",
+   "status": "scheduled",
+   "days_remaining": "20"
+  },
+  {
+   "date": "2027-01-22",
+   "event": "Claude Opus 4.5计划退役",
+   "status": "scheduled",
+   "days_remaining": "28"
+  },
+  {
+   "date": "2027-01-31",
+   "event": "腾讯WorkBuddy Hy4.1 flash限免结束（同日智谱Flash五折与火山多模型折扣到期）",
+   "status": "scheduled",
+   "days_remaining": "37"
+  },
+  {
    "date": "2027-01-14",
    "event": "GitHub Copilot默认code review档位改Adaptive",
    "status": "scheduled",
@@ -5650,10 +5718,10 @@
    "days_remaining": "15"
   },
   {
-   "date": "2026-12-24",
-   "event": "智谱GLM-5.3-Flash 5折结束",
+   "date": "2027-01-31",
+   "event": "智谱GLM-5.3-Flash 5折结束（官方延至1/31，12/25更正）",
    "status": "scheduled",
-   "days_remaining": "8"
+   "days_remaining": "37"
   },
   {
    "date": "2026-12-21",
@@ -8951,6 +9019,26 @@
   }
  ],
  "latest_news": [
+  {
+   "date": "2026-12-25",
+   "head": "Claude 假期一次性手动重置今天 15:59（北京）过期；Antigravity 圣诞重置 Gemini 额度且周刷新不变。",
+   "detail": "Anthropic reset must be used by 12/24 23:59 PT (12/25 15:59 Beijing); 2x usage runs to 2027/1/3 16:00 PT. Google Antigravity head Varun Mohan announced a Christmas Gemini quota reset on 12/24 14:51 PT, explicitly stating it does not alter the original weekly refresh time. No official plan price changes."
+  },
+  {
+   "date": "2026-12-25",
+   "head": "腾讯混元 12/24 发布并开源 Hy4.1 flash，API 价不变，TokenHub 静默升级 hy4-flash。",
+   "detail": "CNY 0.5 input / 2 output / 0.02 cached per million tokens; ~220B total / ~12B active, 1M context, OSWorld 2.1 74.9% (+6.8pp), +25% speed, >30% fewer tokens. WorkBuddy personal plan replaces Hy4 flash and offers Hy4.1 flash free until 2027-01-31."
+  },
+  {
+   "date": "2026-12-25",
+   "head": "智谱 GLM-5.3-Flash 抵扣五折官方延至 2027/1/31；百度千帆积分制元旦首购上线。",
+   "detail": "Zhipu docs.bigmodel.cn current page states 11/24-2027/1/31 50% deduction (previous 12/24 cutoff was stale), stackable with off-peak 50%. Baidu Qianfan New Year promo: Lite/Standard/Pro/Max first month CNY 19.9/49.9/99.9/299.9 plus up to 19,800 bonus points through 2027-01-14 23:59."
+  },
+  {
+   "date": "2026-12-25",
+   "head": "腾讯云优惠活动三项拆分、火山补录 DS-1214 三折；海外 $20 锚点复核不动。",
+   "detail": "Tencent activity 1 (13 models, to 12/31 12:00), activity 2 (K2.8 Preview 8折), activity 3 (DS-1214 3折); Hy4 flash 5折 moved to past activities. Volcengine DS-1214 3折 (coefficient 2.5->0.75) through 2027/1/31; economy coefficient conflict (1.0 vs 0.6). aipickguides 12/25: ChatGPT Plus $20, Claude Pro $20, Google AI Pro $19.99 unchanged; Anthropic closed 12/24 at $157.05 record high."
+  },
   {
    "date": "2026-12-22",
    "head": "Anthropic 12/21 发布 Claude Opus 5.6 与 Sonnet 5.6，定价不动、Sonnet 5.6 成免费默认。",
@@ -12551,6 +12639,10 @@
   {
    "date": "2026-12-24",
    "trend": "Flat list prices day 65, but five non-price variables changed at once: Zhipu Flash half-deduction ends, Kimi legacy weekly limits are removed, Volcengine schedules three model retirements, Antigravity opens Remote Agents to all personal plans, and Claude reset expires. Procurement checklists must add current deduction coefficient, quota window, and model retirement date; comparing monthly price alone misstates usable volume."
+  },
+  {
+   "date": "2026-12-25",
+   "trend": "Christmas quota resets and a key deadline correction show that during a flat-price stretch, allowance rights move faster than list prices and must be checked against current official activity pages rather than old countdowns. Flat list prices day 66: Claude manual reset expires today 15:59 Beijing, Antigravity Christmas reset preserves the original weekly refresh, Tencent Hy4.1 flash launches open-weight at unchanged API price and silently replaces hy4-flash, Zhipu Flash half-deduction is officially extended to 2027-01-31 (overturning the 12/24 end-date misread), and Baidu Qianfan launches a New Year first-month promo. Procurement checklists should add reset entitlements, current official activity dates, and coefficient conflicts; hidden billing risks such as Claude 5.6 non-conforming JSON Schema output still being charged also matter."
   }
  ]
 }
