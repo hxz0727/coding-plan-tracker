@@ -1,10 +1,21 @@
 {
  "meta": {
   "title": "AI Coding Plan & Token Plan Tracker",
-  "updated": "2026-12-25",
+  "updated": "2026-12-28",
   "cadence": "Daily 09:05",
   "currency": "USD unless noted",
   "sources": [
+   {
+    "date": "2026-12-28",
+    "items": [
+     "WeChat AI model discount daily 2026-12-28 (morning edition): 12 vendors checked, 334 main-table rows, 7 expired rows removed (Alipay AI Welfare Club 5 rows, Zhipu ZCode Christmas 100M GLM-5.4 gift expiring 09:00, LibTV Christmas promo 23:59:59); official Baidu Qianfan Token Plan personal doc (updated 2026-12-22) corrects activity 2 (new-user 50% first purchase and existing-user 60% first renewal) to 2027-01-14 23:59, overturning the 12/21 cutoff misread; new Baidu Qianfan AI general savings plan (3-month prepay, monthly commitment CNY 500/1000/5000, class A as low as 3.8折); Volcengine AFP rate additions (CUA 2折 62.5 AFP/CU/hour, doubao-seed-evolving 2.5->2); economy coefficient convergence to 0.6.",
+     "Baidu Qianfan official doc cloud.baidu.com/doc/qianfan/s/Dmrabu8b6 (updated 2026-12-22): activity 1 referral rewards (invitee 10 CNY voucher with >=20 CNY first points-plan payment, inviter 20 CNY per referral, uncapped, 90-day validity), activity 2 points-plan new-user 50% CNY 4.9/19.9/49.9/99.9/299.9 (11/06 00:00-2027/01/14 23:59) and existing-user first renewal 60% CNY 39/69.9/139.9/459.9 (11/23 23:59-2027/01/14 23:59, renewable plan must expire before 2028-12-31 23:59), activity 3 Mini CNY 4.9 through 12/31 23:59; 5h/7d points limits temporarily lifted.",
+     "inference360.ai deprecations and Ant Digital DTMaaS 12/22 notice: 12/28 Google retires four previews (Gemini 2.5 Pro Preview 06-05, Gemini 3.1 Flash Lite Preview, Nano Banana 2, Nano Banana Pro); DTMaaS retires five models at 2026-12-28 00:00 (Qwen3.5-397B-A17B, MiniMax-M2.5, minimax-m2.7, kimi-k2.6, kimi-k2.7-code) with replacement mapping.",
+     "saibodan 2026-12-28 verification: iFlytek Spark MaaS DeepSeek-V4.1-Flash 1017/1214 50% off (CNY 1 input / 4 output / 0.02 cached per million, Batch included, until 12/31 10:00); SenseTime SenseNova Token Plan Free beta CNY 0/month (6.9 Flash + U1.6 Lite, up to 20 API keys, 120K credits/5h and 1.2M/week); Volcengine economy coefficient 0.6 (3折, long-term).",
+     "aiclub.center, aipickguides and gravity.fast 12/27-12/28 price checks: US official list prices unchanged day-over-day (ChatGPT Plus 20, Claude Pro 20, Google AI Pro 19.99; 96/96 vendor prices confirmed at gravity.fast); LLMPrices 12/28 snapshot shows 33 OpenRouter catalog moves (11 cuts, 22 increases, 3 new models) which are aggregator/routing changes, not vendor list-price changes.",
+     "codingplan.org/en/deals December offers, ofox.ai Christmas 15% off API (through 12/31 23:59 UTC+8), corebyte cloud-channel discounts (through 2027-02-01), GitHub changelog 12/25-12/27 (Copilot for JetBrains cron/MCP elicitation, secret scanning Anthropic/Baseten detectors), zaelix.tech 12/27 (Copilot CLI 1.0.129 stable / 1.0.130-12 prerelease), ai-trend.me 12/27 (DeepSeek Harness v0.4.0-rc.1)."
+    ]
+   },
    {
     "date": "2026-12-25",
     "items": [
@@ -4743,6 +4754,54 @@
    "owner": "Moonshot AI",
    "billing": "Included in Kimi membership shared credit pool; Volcengine Agent/Coding Plan coefficient 0.75 from 2026-12-23 to 2027-01-05",
    "note": "Officially launched 2026-12-22 with 1M context and native image/video input. Kimi announced on 12/23 that legacy-plan weekly limits are removed and all subscribers receive a one-week quota reset. Current official help: Kimi Code has rolling 5-hour limits, no weekly limit, and shares the monthly pool; Go excludes Code."
+  },
+  {
+   "name": "百度千帆 Token Plan 活动二官方更正（2026-12-28）",
+   "owner": "Baidu Qianfan",
+   "billing": "Points-plan new-user 50% first purchase CNY 4.9/19.9/49.9/99.9/299.9 (Mini/Lite/Standard/Pro/Max) 2026-11-06 00:00 to 2027-01-14 23:59; existing-user first renewal 60% CNY 39/69.9/139.9/459.9 from 2026-11-23 23:59 to 2027-01-14 23:59",
+   "note": "Official doc updated 2026-12-22 overturns the previous 12/21 cutoff misread; standard/pro/max first-month bonus 1760/4500/19800 credits (+8% to +12%); renewable plan must expire before 2028-12-31 23:59; activity 1 referral 10/20 CNY vouchers (uncapped, 90 days) and activity 3 Mini 4.9 through 12/31 run in parallel; 5h/7d points limits temporarily lifted."
+  },
+  {
+   "name": "百度千帆 AI 通用型节省计划",
+   "owner": "Baidu Qianfan",
+   "billing": "3-month full prepay, monthly commitment CNY 500/1000/5000; class A as low as 3.8折",
+   "note": "Added 2026-12-26; metered prepay savings plan distinct from Token Plan personal subscription; applies to general AI inference usage."
+  },
+  {
+   "name": "商汤日日新 SenseNova Token Plan Free 公测",
+   "owner": "SenseTime",
+   "billing": "Free beta CNY 0/month; Lite/Pro paid tiers not yet launched",
+   "note": "Verified 2026-12-28: SenseNova 6.9 Flash and U1.6 Lite, up to 20 API keys, general pool 120K credits/5h and 1.2M/week; OpenAI-compatible endpoint token.sensenova.cn/v1; beta end date unpublished, strict 429 QPS limits; do not treat as long-term free."
+  },
+  {
+   "name": "讯飞星辰 DeepSeek-V4.1-Flash 限时 5 折",
+   "owner": "iFlytek Spark",
+   "billing": "Metered 50% off: CNY 1 input / 4 output / 0.02 cached per million tokens, Batch API same price; original 2/8/0.04; ends 2026-12-31 10:00 Beijing",
+   "note": "Verified 2026-12-28 via official model-list interface; applies to deepseek-v4.1-flash-1214 and -1017; no coupon needed; GLM-5.4, MiniMax-M4 and Kimi-K3.1-Pro on the same platform have no discount."
+  },
+  {
+   "name": "火山方舟 AFP 套餐内新增费率（12/28）",
+   "owner": "Volcengine Ark",
+   "billing": "Computer Use Agent 2折 from 312.5 to 62.5 AFP/CU/hour; doubao-seed-evolving coefficient 2.5->2 (~8折)",
+   "note": "Official AFP deduction rules current page captured 2026-12-28; CUA hourly billing belongs to Agent Plan package deductions, not metered API price; doubao-seed-evolving cutoff date unpublished; deepseek-v4.1-flash-economy coefficient converges to 0.6 (3折 long-term), still verify in console."
+  },
+  {
+   "name": "蚂蚁数科 DTMaaS Token Plan",
+   "owner": "Ant Digital Technologies",
+   "billing": "Free 0 CNY/7 days; Trial 9.9; Basic 39.9; Advanced 99.9; Premium 199.9 CNY/month (5h Prompt 100/500/1500/4000)",
+   "note": "Official token-plan doc; upgrade-only (no downgrade); five legacy models retired 2026-12-28 00:00 with migration mapping; Huabei AI Compute Marketplace lists exploration 24 CNY and preferred 59 CNY plus 3%-10% Huabei gold rebate (not direct token credit)."
+  },
+  {
+   "name": "腾讯云 TokenHub 新人体验包",
+   "owner": "Tencent Cloud",
+   "billing": "One-time 1M free tokens per language/multimodal-understanding model, valid 1 year; claim window ends 2026-12-31",
+   "note": "Verified 2026-12-28; main-account shared quota across all keys; auto-claimed on first call if enabled; stops when exhausted unless pay-as-you-go enabled."
+  },
+  {
+   "name": "ofox.ai 圣诞 API 85 折",
+   "owner": "Ofox (third-party channel)",
+   "billing": "15% off listed rates for 28 GPT models plus Gemini 4 Hydrogen text input/output, 2026-12-16 to 2026-12-31 23:59 UTC+8",
+   "note": "Third-party aggregated channel, not vendor subscription price cut; applies only to marked supply channels; GPT Image 2.6 Flare/Sunburst and Gemini 3 excluded."
   }
  ],
  "model_token_prices_per_MTok": [
@@ -9016,6 +9075,48 @@
    "event": "火山 Kimi K2.8 Preview 与 DeepSeek V4 Flash 14:00 停服",
    "status": "scheduled",
    "days_remaining": "13"
+  },
+  {
+   "date": "2026-12-28",
+   "event": "支付宝「AI 福利社」全场关窗（5 行）；智谱 ZCode 圣诞 1 亿 GLM-5.4 礼包 09:00 失效；LibTV 圣诞促销 23:59:59 关窗",
+   "status": "ended",
+   "days_remaining": "0"
+  },
+  {
+   "date": "2026-12-28",
+   "event": "Google 四款预览模型停服（Gemini 2.5 Pro Preview 06-05、3.1 Flash Lite Preview、Nano Banana 2、Nano Banana Pro）；蚂蚁 DTMaaS 五款历史模型 00:00 停服",
+   "status": "ended",
+   "days_remaining": "0"
+  },
+  {
+   "date": "2026-12-30",
+   "event": "千问办公 0.01 元月卡兑换码激活截止；18:00 金山云 kimi-k2.7-code 停服",
+   "status": "scheduled",
+   "days_remaining": "2"
+  },
+  {
+   "date": "2026-12-31",
+   "event": "讯飞星辰 DeepSeek-V4.1-Flash 5 折 10:00 截止；腾讯云活动 1/2/3 12:00 截止；百度 Mini 4.9 与夜间 2 折、超算年终、Copilot Fusion 30%、ofox 圣诞 85 折、七牛云 Conatus Free、TokenHub 新人体验包 23:59 截止",
+   "status": "scheduled",
+   "days_remaining": "3"
+  },
+  {
+   "date": "2027-01-14",
+   "event": "百度千帆 Token Plan 活动二新客 5 折与老客首续 6 折 23:59 截止（12/28 官方更正）",
+   "status": "scheduled",
+   "days_remaining": "17"
+  },
+  {
+   "date": "2027-02-01",
+   "event": "corebyte 云渠道模型采购最高 50% off 00:47 截止",
+   "status": "scheduled",
+   "days_remaining": "35"
+  },
+  {
+   "date": "2027-03-31",
+   "event": "火山 Auto 0.5 系数与 Agent Plan Small/Medium 首两月 2.5 折 23:59 截止",
+   "status": "scheduled",
+   "days_remaining": "93"
   }
  ],
  "latest_news": [
@@ -12036,6 +12137,36 @@
    "date": "2026-12-24",
    "head": "智谱 Flash 抵扣五折今天结束；OpenAI 旧 Sol/Terra 已到退役生效日。",
    "detail": "Zhipu GLM-5.3-Flash 50% deduction offer runs 11/24-12/24; exact cutoff time unpublished. OpenAI 12/23 Sol/Terra retirement is now effective per schedule; API and named regional/channel exceptions remain. No new official list-price changes found."
+  },
+  {
+   "date": "2026-12-28",
+   "head": "百度千帆 Token Plan 活动二官方更正：新客 5 折/老客首续 6 折延至 2027/1/14，恢复 Lite ¥19.9/¥39 两行。",
+   "detail": "Official doc updated 2026-12-22 shows both promotions remain active through 2027-01-14 23:59, overturning the 12/21 cutoff misread. Activity 1 referral vouchers (10/20 CNY, uncapped, 90 days) and activity 3 Mini 4.9 (to 12/31) run independently. New Baidu Qianfan AI general savings plan (3-month prepay, monthly commitment CNY 500+, class A as low as 3.8折) also recorded."
+  },
+  {
+   "date": "2026-12-28",
+   "head": "12/28 到期清理 7 行，Google 四预览模型与蚂蚁 DTMaaS 五模型同日停服。",
+   "detail": "Alipay AI Welfare Club closed all 5 entries; Zhipu ZCode Christmas 100M GLM-5.4 gift expired 09:00; LibTV Christmas promo closes 23:59:59. Google retires Gemini 2.5 Pro Preview 06-05, Gemini 3.1 Flash Lite Preview, Nano Banana 2 and Nano Banana Pro; Ant DTMaaS retires Qwen3.5-397B-A17B, MiniMax-M2.5, minimax-m2.7, kimi-k2.6 and kimi-k2.7-code at 00:00 with replacement mapping."
+  },
+  {
+   "date": "2026-12-28",
+   "head": "火山 AFP 补录 CUA 2 折与 doubao-seed-evolving 降系数；economy 系数收敛为 0.6。",
+   "detail": "Official AFP deduction rules: Computer Use Agent 312.5 -> 62.5 AFP/CU/hour (2折); doubao-seed-evolving coefficient 2.5 -> 2 (~8折, cutoff unpublished). The 12/25 conflict on deepseek-v4.1-flash-economy (1.0 vs 0.6) converges to 0.6 (3折 long-term) in 12/28 trackers; still verify in console."
+  },
+  {
+   "date": "2026-12-28",
+   "head": "低价入口扩展：商汤公测 ¥0/月、讯飞星辰 DS 5 折、腾讯云 TokenHub 每模型 100 万 Token。",
+   "detail": "SenseTime SenseNova Token Plan Free beta (6.9 Flash + U1.6 Lite, up to 20 keys, strict 429 limits, paid tiers not launched); iFlytek Spark MaaS DeepSeek-V4.1-Flash 1017/1214 50% off (CNY 1/4/0.02 per million, until 12/31 10:00); Tencent TokenHub newcomer pack 1M free tokens per model until 12/31; Alibaba Bailian AI general savings plan new-user 10 CNY for 20 CNY credit."
+  },
+  {
+   "date": "2026-12-28",
+   "head": "海外 $20 锚点复核零变动；OpenRouter 目录 33 项波动属聚合口径而非原厂调价。",
+   "detail": "aiclub.center, aipickguides and gravity.fast confirm ChatGPT Plus $20, Claude Pro $20, Google AI Pro $19.99 unchanged (96/96 vendor prices confirmed at gravity.fast). LLMPrices 12/28 reports 11 cuts and 22 increases plus 3 new models in OpenRouter's catalog (GLM 5.1 roughly doubled, Kimi K3.1 Pro TEE +35%, DS V4.1 Flash 1017 input +145%), driven by routing/source changes rather than official vendor repricing."
+  },
+  {
+   "date": "2026-12-27",
+   "head": "GitHub Copilot JetBrains cron/MCP elicitation 与 DeepSeek Harness 候选版发布，均不调价。",
+   "detail": "Copilot for JetBrains 12/25 adds automation cron triggers, inline chat handoff, remote session start and MCP elicitation; secret scanning adds Anthropic/Baseten detectors 12/27; CLI stable 1.0.129 with 1.0.130-12 prerelease. Gemini Helium is GA in Copilot for usage-based paid plans; Fusion 30% off runs through 12/31. DeepSeek Harness v0.4.0-rc.1 adds full-session search, per-task auxiliary model and multi-folder workspace."
   }
  ],
  "trends": [
@@ -12643,6 +12774,10 @@
   {
    "date": "2026-12-25",
    "trend": "Christmas quota resets and a key deadline correction show that during a flat-price stretch, allowance rights move faster than list prices and must be checked against current official activity pages rather than old countdowns. Flat list prices day 66: Claude manual reset expires today 15:59 Beijing, Antigravity Christmas reset preserves the original weekly refresh, Tencent Hy4.1 flash launches open-weight at unchanged API price and silently replaces hy4-flash, Zhipu Flash half-deduction is officially extended to 2027-01-31 (overturning the 12/24 end-date misread), and Baidu Qianfan launches a New Year first-month promo. Procurement checklists should add reset entitlements, current official activity dates, and coefficient conflicts; hidden billing risks such as Claude 5.6 non-conforming JSON Schema output still being charged also matter."
+  },
+  {
+   "date": "2026-12-28",
+   "trend": "Flat list prices day 69, and for the second time in 72 hours an official current activity page overturns an earlier end-date reading: Baidu Qianfan activity 2 (new-user 50% first purchase / existing-user 60% first renewal) runs through 2027-01-14 23:59 rather than ending 12/21, following the 12/25 Zhipu Flash correction. Meanwhile 7 expired promo rows are cleared, Google and Ant DTMaaS retire nine models on 12/28, Volcengine adds two AFP rate discounts and converges the economy coefficient to 0.6, and new low-cost on-ramps appear (SenseTime free beta, iFlytek 50% off, Tencent free token pack). Overseas $20 anchors stay unchanged; OpenRouter catalog swings are aggregator noise, not vendor repricing. Procurement checklist should pin down official current activity pages, expiry cleanup, model-retirement migration maps, and list-vs-aggregator price separation."
   }
  ]
 }
