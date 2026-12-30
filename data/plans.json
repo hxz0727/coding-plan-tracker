@@ -1,10 +1,25 @@
 {
  "meta": {
   "title": "AI Coding Plan & Token Plan Tracker",
-  "updated": "2026-12-28",
+  "updated": "2026-12-30",
   "cadence": "Daily 09:05",
   "currency": "USD unless noted",
   "sources": [
+   {
+    "date": "2026-12-30",
+    "items": [
+     "WeChat AI model discount daily 2026-12-30: 335 rows, 12 vendors checked, flat official metered list-price day 71; Kimi K3.2 Flash domestic API officially opened (unchanged CNY 2/8/0.04, min top-up CNY 10 and positive balance), Qiniu Conatus Free added (CNY 0实名 100M/day, 1B/day after any single settled >CNY 100 top-up, ends 12/31 23:59 with service retirement and no migration), Qianwen Office CNY 0.01 monthly card code expired 00:00, Volcengine economy off-peak cutoff corrected from 12/30 to long-term.",
+     "Kingsoft Cloud official notice (ksyun.com/ns/notice/detail/579): kimi-k2.7-code and kimi-k2.7-code-highspeed retire at 2026-12-30 18:00 Beijing, migrate to kimi-k3 / kimi-k3.1-pro; Moonshot docs list K2 series full retirement by end of December 2026.",
+     "GitHub Changelog (effective 2026-12-30): Copilot code review billing defaults to the repository organization for paid-license members when unset (requires AI Credits paid usage); Copilot CLI 1.0.130-5/-7/-10/-15/-17 on 12/29 and copilot-sdk v2.0.17-preview.18 on 12/30; prices unchanged.",
+     "aftergradient plans tracker (checked 12/29-12/30, 57 listings): Claude Code for nonprofits $8/user/mo (Nonprofit Standard) and $3/user/mo (access for low/middle income countries); OpenCode Zen PAYG 4.6% + $0.31 processing fee per credit purchase; OpenCode Go $10/mo with 3/6/12-month terms $28.50/$55.50/$108.",
+     "aipricing.guru 12/30 full subscription matrix (106 plans across 17 providers, no new repricing) and Z.ai GLM Coding Team Plan (Standard $88/seat/mo or $950.4/yr = $79.2/mo, Premium $188/seat/mo or $2030.4/yr = $169.2/mo, 2-seat minimum, 15K/66K and 35K/155K credits per 5h/week, Flash 50% to 2027-01-31).",
+     "aiclub.center 12/30: 96 tracked official US list prices all 0% day change (ChatGPT Plus $19.99, Claude Pro $20, Google AI Pro $19.99); card-market and relay movements are third-party channel pricing, not vendor repricing.",
+     "LLMPrices 12/29: 18 OpenRouter catalog moves (5 cuts, 13 increases, 5 removals including four Google previews and Claude Opus 4.1 batch), 42 >=3x moves held for verification; aggregator routing/source changes, not official list repricing.",
+     "codingplan.fyi 12/29 iFlytek: personal Token Plan CNY 50/200/800 per 31 days (5K/20K/80K credits), Coding Plan high-efficiency CNY 199/mo (538/quarter, 2388/yr; 6K/5h, 45K/week, 90K/month requests) and speed CNY 999/mo (30K requests/month, TPM 2M) both waitlisted; team Token Plan CNY 200/600/2000.",
+     "tokenrate.dev 12/29 overseas comparison: Copilot Pro $10/1,500 credits ($15 value), Pro+ $39/7,000 ($70), Max $100/20,000 ($200); Claude Pro $20, Max $100, Ultra $200; ChatGPT Plus $20, Pro $100/$200/$500; Grok Build Plus $8 / Premium $30 / Super $100 / Ultra $200.",
+     "Google 12/29 annual 60-announcements retrospective (Gemini Helium >40% fewer output tokens than Hydrogen, 20-30% lower live-coding cost in internal tests, no price change) and Claude Opus 5.6 / Sonnet 5.6 listed in Google Cloud Model Garden on 12/29."
+    ]
+   },
    {
     "date": "2026-12-28",
     "items": [
@@ -4802,6 +4817,48 @@
    "owner": "Ofox (third-party channel)",
    "billing": "15% off listed rates for 28 GPT models plus Gemini 4 Hydrogen text input/output, 2026-12-16 to 2026-12-31 23:59 UTC+8",
    "note": "Third-party aggregated channel, not vendor subscription price cut; applies only to marked supply channels; GPT Image 2.6 Flare/Sunburst and Gemini 3 excluded."
+  },
+  {
+   "name": "Kimi K3.2 Flash 国内开放平台 API（12/30 解锁）",
+   "owner": "Moonshot AI (Kimi)",
+   "billing": "CNY 2 input / 8 output / 0.04 cached hit per million tokens, cache write 5min CNY 2 or 1h CNY 4, 1M context, native image/video input, reasoning_effort 5 levels; min top-up CNY 10 and account balance required",
+   "note": "Status corrected from published-price-no-API to generally callable on 12/30; price unchanged from 12/22 launch; weights still closed; international site excluded."
+  },
+  {
+   "name": "七牛云 Conatus Free（12/30 补录）",
+   "owner": "Qiniu Cloud",
+   "billing": "Free CNY 0; 100M tokens/day for real-name verified accounts, 1B tokens/day after any single settled top-up >CNY 100 (multiple top-ups do not stack; resource packs/subscriptions excluded)",
+   "note": "qiniu/conatus-free fused anonymous model, 1M context / 128K output, input+output counted including cached hits, shared across all keys, resets 00:00 no carryover; quota exhaustion rejects requests without charging or model fallback; 10/24-12/31 23:59 then service retires with no migration. Existing omission corrected, not a new launch."
+  },
+  {
+   "name": "Claude Code for nonprofits (Team plan, 12/30 核验)",
+   "owner": "Anthropic",
+   "billing": "Nonprofit Standard $8/user/month; Nonprofit access $3/user/month for eligible low/middle-income country nonprofits",
+   "note": "Aftergradient 12/30 verified nonprofit team tier; separate from standard Team $25/$125 per seat; eligibility required."
+  },
+  {
+   "name": "Z.ai GLM Coding Team Plan（12/30 核验）",
+   "owner": "Z.ai / Zhipu",
+   "billing": "Standard $88/seat/month or $950.4/seat/year ($79.2/mo); Premium $188/seat/month or $2030.4/seat/year ($169.2/mo); 2-seat minimum",
+   "note": "15,000/66,000 and 35,000/155,000 credits per 5h/week respectively; GLM-5.4/5.3/5.3-Flash; Flash 50% credit consumption through 2027-01-31; limited-time 10% off API list prices; no mixed seat types."
+  },
+  {
+   "name": "OpenCode Zen 按量（12/30 核验）",
+   "owner": "OpenCode",
+   "billing": "Pay-as-you-go per published per-million-token prices plus 4.6% + $0.31 processing fee per credit purchase; optional auto-recharge",
+   "note": "Workspace and per-member monthly spend caps; limited-time free models; distinct from OpenCode Go $10/month subscription (3/6/12-month terms $28.50/$55.50/$108)."
+  },
+  {
+   "name": "讯飞个人 Token Plan 与 Coding Plan 等候名单（12/29 核验）",
+   "owner": "iFlytek (Xingchen MaaS)",
+   "billing": "Personal Token Plan CNY 50/200/800 per 31 days (5K/20K/80K credits); Coding Plan high-efficiency CNY 199/mo, 538/quarter, 2388/yr; speed CNY 999/mo, 2997/quarter, 11988/yr; team Token Plan CNY 200/600/2000",
+   "note": "High-efficiency 6K/5h, 45K/week, 90K/month requests; speed 30K requests/month and TPM 2M; both Coding Plan tiers waitlisted; six MaaS metered discounts end 12/31 10:00."
+  },
+  {
+   "name": "GitHub Copilot code review 默认组织计费（12/30 生效）",
+   "owner": "GitHub (Microsoft)",
+   "billing": "No list-price change: unset billing choice switches from member entitlement to repository-organization billing on 2026-12-30; requires AI Credits paid usage",
+   "note": "Explicit Member or Organization choices are preserved; accounts without paid AI Credits, with billing lock, or without billable customer remain Member; organizations wanting member billing must explicitly select Member in Settings > Copilot > Policies."
   }
  ],
  "model_token_prices_per_MTok": [
@@ -5707,6 +5764,12 @@
    "api_price_published": "2026-12-21",
    "date": "2026-12-22",
    "note": "Per million tokens: input $2 / output $10, unchanged from Sonnet 5.5. Becomes default model for Claude Free users; FrontierCode 2.0 52.1%; holiday offer halves counted usage 12/21-1/3 for eligible accounts."
+  },
+  {
+   "model": "Moonshot Kimi K3.2 Flash (domestic API opened 12/30, unchanged price)",
+   "api_price_published": "2026-12-22",
+   "date": "2026-12-30",
+   "note": "CNY 2 input / 8 output / 0.04 cached hit per million tokens, cache write 5min CNY 2 or 1h CNY 4; 1M context, native image and video input, reasoning_effort 5 levels; domestic api.moonshot.cn API formally opened on 12/30 (min top-up CNY 10, account balance required), status corrected from published-price-no-API; weights not released."
   }
  ],
  "upcoming_deadlines": [
@@ -9117,6 +9180,42 @@
    "event": "火山 Auto 0.5 系数与 Agent Plan Small/Medium 首两月 2.5 折 23:59 截止",
    "status": "scheduled",
    "days_remaining": "93"
+  },
+  {
+   "date": "2026-12-30",
+   "event": "金山云星流 18:00 下线 kimi-k2.7-code 与 kimi-k2.7-code-highspeed，迁 kimi-k3 / kimi-k3.1-pro",
+   "status": "scheduled",
+   "days_remaining": "0"
+  },
+  {
+   "date": "2026-12-30",
+   "event": "GitHub Copilot code review 未设置计费选择默认改由组织承担（需 AI Credits）",
+   "status": "scheduled",
+   "days_remaining": "0"
+  },
+  {
+   "date": "2026-12-31",
+   "event": "七牛云 Conatus Free 23:59 关窗并停服不迁移（实名 1 亿/日、充值 >100 元升 10 亿/日）",
+   "status": "scheduled",
+   "days_remaining": "1"
+  },
+  {
+   "date": "2026-12-31",
+   "event": "国家超算 11.11 年终钜惠 23:59 收官（Token Plan ¥27/106/278/821、1 亿新人量包、优惠券礼包）",
+   "status": "scheduled",
+   "days_remaining": "1"
+  },
+  {
+   "date": "2027-01-05",
+   "event": "腾讯混元 Hy4.1 flash 百亿 Demo 征集截止（评选制、每人限投 1 次、入选赠 100 亿 API Token）",
+   "status": "scheduled",
+   "days_remaining": "6"
+  },
+  {
+   "date": "2027-01-18",
+   "event": "千问 Go! 年终加油季邀新赠额截止（每邀 1 位新用户 1 亿、最多 10 亿，以 3000 积分发放、限产品内）",
+   "status": "scheduled",
+   "days_remaining": "19"
   }
  ],
  "latest_news": [
@@ -12167,6 +12266,41 @@
    "date": "2026-12-27",
    "head": "GitHub Copilot JetBrains cron/MCP elicitation 与 DeepSeek Harness 候选版发布，均不调价。",
    "detail": "Copilot for JetBrains 12/25 adds automation cron triggers, inline chat handoff, remote session start and MCP elicitation; secret scanning adds Anthropic/Baseten detectors 12/27; CLI stable 1.0.129 with 1.0.130-12 prerelease. Gemini Helium is GA in Copilot for usage-based paid plans; Fusion 30% off runs through 12/31. DeepSeek Harness v0.4.0-rc.1 adds full-session search, per-task auxiliary model and multi-folder workspace."
+  },
+  {
+   "date": "2026-12-30",
+   "head": "Kimi K3.2 Flash 国内开放平台 API 正式开放，¥2/¥8/¥0.04 价格不变（最低充值 ¥10、需余额）；金山云星流今晚 18:00 停服 kimi-k2.7-code 系列。",
+   "detail": "Domestic Moonshot docs now give the full kimi-k3.2-flash API spec (1M context, native image/video input, unified CNY 2/8/0.04 pricing, cache write 5min 2 / 1h 4, reasoning_effort 5 levels); previously published price was not callable. Weight release pending. Kingsoft Cloud official notice retires kimi-k2.7-code and highspeed at 18:00 Beijing, recommending kimi-k3 / kimi-k3.1-pro; Kimo K2 series expected full retirement by end of December."
+  },
+  {
+   "date": "2026-12-30",
+   "head": "补录七牛云 Conatus Free：实名每日 1 亿 Token、单笔 >¥100 到账充值升 10 亿，12/31 23:59 结束后停服不迁移。",
+   "detail": "Official page verified 12/30: qiniu/conatus-free, 1M context / 128K output, input+output metered including cached hits, shared across all API keys, 00:00 reset without carryover; exhaustion rejects requests without charging, resource-pack/subscription/credit deduction or automatic model fallback. Existing omission, not a new launch."
+  },
+  {
+   "date": "2026-12-30",
+   "head": "GitHub Copilot 代码审查默认计费今日切至组织；CLI 1.0.130-17 与 SDK v2.0.17-preview.18 发布，均未调价。",
+   "detail": "Organizations/enterprises with no saved billing choice now bill paid-license members' Copilot code reviews to the repository organization (requires AI Credits paid usage); explicit Member/Organization choices unchanged. CLI 12/29 releases fix cold starts, MCP token scoping and WebSocket 400 errors; SDK 12/30 removes outside-workspace approval requests for Fusion reviews. Fusion/Adaptive 30% discount continues to 12/31."
+  },
+  {
+   "date": "2026-12-30",
+   "head": "海外 12/30 全量核验零调价：96 项官方美区标价日涨跌全 0%，补录 Claude Code 非营利 $8/$3、Z.ai GLM Team $88/$188、OpenCode Zen 手续费。",
+   "detail": "aipricing.guru verified 106 plans across 17 providers with no new repricing; aiclub.center 96 official US list prices all flat day-over-day. Newly detailed entries: Claude Code for nonprofits $8/user/mo ($3 in eligible low/middle-income countries), Z.ai GLM Coding Team Standard $88/seat/mo and Premium $188/seat/mo (annual $79.2/$169.2, 2-seat minimum), OpenCode Zen PAYG 4.6% + $0.31 per credit purchase. Card-market median and relay price swings remain third-party channel data."
+  },
+  {
+   "date": "2026-12-30",
+   "head": "国内官方按量价横盘第 71 天：千问办公 0.01 元月卡 0:00 删行，火山 economy 闲时截止更正为长期，12/31 多线集中关窗。",
+   "detail": "WeChat daily 12/30 checks 12 core vendors, 335 rows, no official list-price cuts since Qwen3.8-Flash CNY 0.8 on 10/20. Qianwen Office CNY 0.01 monthly card redemption expired at 00:00; Volcengine deepseek-v4.1-flash-economy off-peak cutoff corrected from 12/30 to long-term. Upcoming 12/31 closures include Tencent activity 1/2 (12:00), iFlytek DS 50% off (10:00) and year-end promo (24:00), Baidu Mini CNY 4.9 and night 2x, SCNet year-end, Qiniu Conatus Free, TokenHub free-pack claim channel, Volcengine 9.5折 invite, Copilot Fusion 30%, ofox 85% off."
+  },
+  {
+   "date": "2026-12-29",
+   "head": "讯飞个人与团队套餐口径补全；LLMPrices 18 项 OpenRouter 目录波动属聚合口径非原厂调价。",
+   "detail": "codingplan.fyi 12/29: iFlytek personal Token Plan CNY 50/200/800 per 31 days (5K/20K/80K credits), Coding Plan high-efficiency CNY 199/mo and speed CNY 999/mo both waitlisted, team Token Plan CNY 200/600/2000. LLMPrices 12/29 logs 18 OpenRouter catalog moves (5 cuts, 13 increases, 5 removals including four Google previews and Claude Opus 4.1 batch) and 42 held >=3x moves; no domestic or overseas official list repricing confirmed."
+  },
+  {
+   "date": "2026-12-29",
+   "head": "Google 年度 60 项发布回顾重申 Gemini Helium 输出 token 少 40%+；Claude Opus 5.6 / Sonnet 5.6 上架 Google Cloud Model Garden。",
+   "detail": "Google 12/29 retrospective says Gemini Helium produces over 40% fewer output tokens than Hydrogen with 20-30% lower internal live-coding cost estimates, rolling out via Gemini API, AI Studio, Antigravity and business; no subscription or API price change. Google developer forum 12/29 confirms Claude Opus 5.6 and Sonnet 5.6 on Model Garden with no published pricing change."
   }
  ],
  "trends": [
@@ -12778,6 +12912,10 @@
   {
    "date": "2026-12-28",
    "trend": "Flat list prices day 69, and for the second time in 72 hours an official current activity page overturns an earlier end-date reading: Baidu Qianfan activity 2 (new-user 50% first purchase / existing-user 60% first renewal) runs through 2027-01-14 23:59 rather than ending 12/21, following the 12/25 Zhipu Flash correction. Meanwhile 7 expired promo rows are cleared, Google and Ant DTMaaS retire nine models on 12/28, Volcengine adds two AFP rate discounts and converges the economy coefficient to 0.6, and new low-cost on-ramps appear (SenseTime free beta, iFlytek 50% off, Tencent free token pack). Overseas $20 anchors stay unchanged; OpenRouter catalog swings are aggregator noise, not vendor repricing. Procurement checklist should pin down official current activity pages, expiry cleanup, model-retirement migration maps, and list-vs-aggregator price separation."
+  },
+  {
+   "date": "2026-12-30",
+   "trend": "Flat official list-price day 71, with real movement concentrated in API availability, free-quota backfill and bill ownership rather than price tags. (1) Kimi K3.2 Flash domestic API became callable at unchanged CNY 2/8/0.04 (min top-up CNY 10), while Qiniu Conatus Free (100M/day, 1B/day after >CNY 100 settled top-up, retiring after 12/31) became the largest available free quota; (2) GitHub Copilot switched default code-review billing to the repository organization on 12/30 with no list-price change, so the payer changed rather than the rate; (3) overseas 12/30 verification found 0% day change across 96 official US list prices while adding Claude Code nonprofits $8/$3, Z.ai GLM Team $88/$188 and OpenCode Zen 4.6%+$0.31; (4) 12/31 quarter-end closures concentrate across Tencent, iFlytek, Baidu, SCNet, Qiniu, Volcengine and Copilot. Procurement checklists must now add two columns: whether the API is actually callable, and who is billed (personal vs organization), alongside coefficient, time window and model retirement date."
   }
  ]
 }
